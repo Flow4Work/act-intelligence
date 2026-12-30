@@ -1,0 +1,215 @@
+{
+  "checkedAt": "2026-12-29",
+  "ownId": "act",
+  "title": {
+    "benchmark": {
+      "en": "Product Benchmark",
+      "ko": "제품 벤치마크"
+    }
+  },
+  "benchmark": {
+    "columns": [
+      {
+        "id": "act",
+        "name": "Act",
+        "own": true
+      },
+      {
+        "id": "simular",
+        "name": "Simular"
+      },
+      {
+        "id": "sesame",
+        "name": "Sesame"
+      },
+      {
+        "id": "taskade",
+        "name": "Taskade"
+      }
+    ],
+    "rows": [
+      {
+        "id": "in-your-chats",
+        "label": "No new app needed",
+        "labelKo": "새 앱 없이 사용",
+        "cells": {
+          "act": {
+            "v": "yes",
+            "note": "io lives on iMessage, WhatsApp and its own app, and you can message the assistant on WhatsApp or iMessage without installing the app.",
+            "noteKo": "iMessage·WhatsApp·전용 앱에서 쓰고, 앱 설치 없이 WhatsApp·iMessage로 비서에게 메시지할 수 있다.",
+            "sourceUrl": "https://act.info/privacy"
+          },
+          "simular": {
+            "v": "no",
+            "note": "Sai is a separate robosecretary app and cloud computer; iMessage and Telegram only notify you when Sai needs input.",
+            "noteKo": "Sai는 별도 앱과 클라우드 컴퓨터에서 돌며, iMessage·텔레그램은 도움이 필요할 때 알림용으로만 쓴다.",
+            "sourceUrl": "https://simular.ai/sai"
+          },
+          "sesame": {
+            "v": "no",
+            "note": "Assistants live in Sesame's own iOS and Android app, voice-first with in-app text; official pages do not offer them inside iMessage or WhatsApp.",
+            "noteKo": "Sesame 전용 iOS·Android 앱 안에서 음성 우선·텍스트로 대화한다. iMessage·WhatsApp 안에서는 쓸 수 없다.",
+            "sourceUrl": "https://sesame.com/faq"
+          },
+          "taskade": {
+            "v": "no",
+            "note": "Taskade is its own workspace app on web, iOS, Android, Mac, Windows and Linux; chat apps such as Slack are automation connectors.",
+            "noteKo": "웹·iOS·Android·Mac·Windows·Linux용 자체 워크스페이스 앱이다. Slack 등은 자동화 커넥터일 뿐이다.",
+            "sourceUrl": "https://www.taskade.com/pricing"
+          }
+        }
+      },
+      {
+        "id": "group-chats",
+        "label": "Group chat help",
+        "labelKo": "단체 채팅 지원",
+        "cells": {
+          "act": {
+            "v": "yes",
+            "note": "IO can be used in group chats to plan and organise with friends, family or colleagues, and io lists 'organise work with large groups'.",
+            "noteKo": "친구·가족·동료와 단체 채팅에서 io를 함께 쓰며, '대규모 그룹 업무 정리'도 기능으로 내세운다.",
+            "sourceUrl": "https://io.info/news/introducing-io"
+          },
+          "simular": {
+            "v": "no",
+            "note": "Sai is your own robosecretary on a cloud computer or your device; official pages sell Sai for Teams and Enterprise, not group chats.",
+            "noteKo": "개인용 로보세크리터리(클라우드 PC·자기 기기)다. Sai for Teams·Enterprise 플랜은 있으나 단체 대화 기능은 없다.",
+            "sourceUrl": "https://simular.ai/sai"
+          },
+          "sesame": {
+            "v": "no",
+            "note": "Each assistant has its own app access and memory (what you share with one does not transfer); no group-chat feature is described.",
+            "noteKo": "비서마다 앱 접근 권한과 기억이 따로 있어 공유되지 않으며, 단체 채팅 기능은 안내되어 있지 않다.",
+            "sourceUrl": "https://sesame.com/faq"
+          },
+          "taskade": {
+            "v": "partial",
+            "note": "Agents can be shared in team workspaces (3 users on Starter, 10 on Pro) with shared projects and AI teammates, not in a group chat.",
+            "noteKo": "팀 워크스페이스(Starter 3명·Pro 10명)에서 에이전트와 프로젝트를 공유한다. 단체 채팅은 아니다.",
+            "sourceUrl": "https://www.taskade.com/pricing"
+          }
+        }
+      },
+      {
+        "id": "proactive-routines",
+        "label": "Proactive routines",
+        "labelKo": "프로액티브 루틴",
+        "cells": {
+          "act": {
+            "v": "yes",
+            "note": "io runs proactive routines that keep you informed and monitors fares to alert you when prices drop.",
+            "noteKo": "알아서 알려 주는 프로액티브 루틴을 돌리고, 항공권 가격을 감시해 하락하면 알린다.",
+            "sourceUrl": "https://io.info/news/introducing-io"
+          },
+          "simular": {
+            "v": "partial",
+            "note": "Teach Sai a task once and it reruns on a schedule, getting more reliable each time; it messages you when it needs you.",
+            "noteKo": "한 번 가르친 작업을 예약대로 반복 실행하고, 도움이 필요하면 메시지로 알린다.",
+            "sourceUrl": "https://simular.ai/sai"
+          },
+          "sesame": {
+            "v": "yes",
+            "note": "Skills and schedules let an assistant run a morning briefing or routine on a schedule and reach out first by text or push.",
+            "noteKo": "스킬·예약 기능으로 아침 브리핑·루틴을 예약 실행하고, 먼저 문자나 푸시로 연락할 수 있다.",
+            "sourceUrl": "https://sesame.com/faq"
+          },
+          "taskade": {
+            "v": "partial",
+            "note": "Automations are flows that run on a trigger; Free allows up to 10 runs a month and Pro and above give unlimited agents.",
+            "noteKo": "자동화는 트리거로 돌아가는 흐름이다. 무료는 월 10회 실행, Pro 이상은 에이전트 무제한.",
+            "sourceUrl": "https://www.taskade.com/pricing"
+          }
+        }
+      },
+      {
+        "id": "open-to-anyone",
+        "label": "Open to anyone now",
+        "labelKo": "누구나 바로 가입",
+        "cells": {
+          "act": {
+            "v": "no",
+            "note": "io is in a limited-access beta: early access only through the waitlist, English first, with more languages in early 2027.",
+            "noteKo": "제한적 베타로 웨이트리스트를 통해서만 초대한다. 영어 우선이며 다른 언어는 2027년 초 예정.",
+            "sourceUrl": "https://io.info/news/introducing-io"
+          },
+          "simular": {
+            "v": "yes",
+            "note": "Free $0 plan with a daily credit allowance is open to sign up; paid tiers are $50/mo pay-as-you-go and $500/mo Unlimited.",
+            "noteKo": "매일 크레딧을 주는 $0 무료 플랜에 바로 가입할 수 있다. 유료는 월 $50, 월 $500.",
+            "sourceUrl": "https://simular.ai/pricing"
+          },
+          "sesame": {
+            "v": "yes",
+            "note": "Available now on iOS and Android in many countries and free during the launch phase, with pricing to be introduced later.",
+            "noteKo": "다수 국가에서 iOS·Android로 바로 쓸 수 있다. 출시 기간에는 무료이고 요금제는 추후 도입 예정.",
+            "sourceUrl": "https://sesame.com/faq"
+          },
+          "taskade": {
+            "v": "yes",
+            "note": "Free plan ($0, 2 users, 3 apps) is open to sign up; Starter is $6/mo billed annually with 3 users included.",
+            "noteKo": "$0 무료 플랜(2명·앱 3개)에 바로 가입할 수 있다. Starter는 연간 결제 월 $6·3명 포함.",
+            "sourceUrl": "https://www.taskade.com/pricing"
+          }
+        }
+      },
+      {
+        "id": "desktop-apps",
+        "label": "Runs desktop apps",
+        "labelKo": "데스크톱 앱 실행",
+        "cells": {
+          "act": {
+            "v": "partial",
+            "note": "Acts through six connected apps you authorise (Gmail, Google Calendar, Lark Docs/Calendar, Linear, GitHub); no desktop or screen control.",
+            "noteKo": "승인한 6개 앱(지메일·구글 캘린더·Lark·Linear·GitHub)으로만 실행한다. 데스크톱·화면 제어는 없다.",
+            "sourceUrl": "https://act.info/privacy"
+          },
+          "simular": {
+            "v": "yes",
+            "note": "Sai clicks and types through browsers and desktop apps across Windows, macOS and Linux, on a cloud VM or your own device.",
+            "noteKo": "Windows·macOS·Linux의 브라우저와 데스크톱 앱을 클릭·입력으로 조작한다(클라우드 VM 또는 내 기기).",
+            "sourceUrl": "https://simular.ai/sai"
+          },
+          "sesame": {
+            "v": "partial",
+            "note": "Works across connected tools (Gmail, Calendar, Drive, custom MCP servers) and can steer coding sessions on your own computer via Sesame Link.",
+            "noteKo": "Gmail·캘린더·드라이브·커스텀 MCP에 연동하고, Sesame Link로 내 컴퓨터의 코딩 세션을 조종한다.",
+            "sourceUrl": "https://sesame.com/faq"
+          },
+          "taskade": {
+            "v": "no",
+            "note": "Acts through 100+ app integrations, an MCP server and trigger automations rather than operating desktop apps.",
+            "noteKo": "100개 넘는 앱 연동·MCP 서버·트리거 자동화로 작동하며 데스크톱 앱을 직접 조작하지는 않는다.",
+            "sourceUrl": "https://www.taskade.com/integrations"
+          }
+        }
+      }
+    ]
+  },
+  "basis": "Every cell comes from an official page fetched on 2026-12-29 (see cells.<company>.sourceUrl); yes = stated on an official page; partial = offered with a named limitation; no = not offered on the official pages checked.",
+  "checkedPages": {
+    "act": [
+      "https://act.info/",
+      "https://act.info/application",
+      "https://act.info/careers",
+      "https://act.info/privacy",
+      "https://io.info/",
+      "https://io.info/news/introducing-io"
+    ],
+    "simular": [
+      "https://simular.ai/",
+      "https://simular.ai/sai",
+      "https://simular.ai/pricing"
+    ],
+    "sesame": [
+      "https://sesame.com/",
+      "https://sesame.com/faq",
+      "https://sesame.com/journal"
+    ],
+    "taskade": [
+      "https://www.taskade.com/",
+      "https://www.taskade.com/pricing",
+      "https://www.taskade.com/integrations",
+      "https://www.taskade.com/agents"
+    ]
+  }
+}

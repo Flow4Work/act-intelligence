@@ -1,0 +1,21 @@
+{
+  "brand": "Act",
+  "domain": "act.info",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Chief of Staff",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-29T12:52:39.442Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

@@ -1,0 +1,127 @@
+{
+  "period": "2026-12",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Act",
+      "domain": "act.info",
+      "visits": 0,
+      "mom": 0,
+      "search": null,
+      "direct": null,
+      "source": "",
+      "period": "2026-12",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Poke",
+      "domain": "poke.com",
+      "visits": 190930,
+      "mom": 42.89,
+      "search": 19.6,
+      "direct": 52.9,
+      "source": "https://vaneform.com/e/poke-com",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Personal AI agent that lives in your text messages — proactive, private assistant \"right in your texts\"."
+    },
+    {
+      "name": "Shortwave",
+      "domain": "shortwave.com",
+      "visits": 206130,
+      "mom": 6.63,
+      "search": 9,
+      "direct": 79.7,
+      "source": "https://vaneform.com/e/shortwave-com",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "AI email assistant and client that organises, schedules, writes and searches your inbox with an agent."
+    },
+    {
+      "name": "Saner.AI",
+      "domain": "saner.ai",
+      "visits": 164330,
+      "mom": -10.89,
+      "search": 48.1,
+      "direct": 29.3,
+      "source": "https://vaneform.com/e/saner-ai",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "AI personal assistant that manages notes, emails and tasks automatically and tells you what to do first."
+    },
+    {
+      "name": "Flowith",
+      "domain": "flowith.io",
+      "visits": 269470,
+      "mom": -17,
+      "search": 17.7,
+      "direct": 54.1,
+      "source": "https://vaneform.com/e/flowith-io",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Canvas-based AI agent workspace (Flowith 3.0 / Muse) where users run agents to write, design, film and build in one place."
+    },
+    {
+      "name": "Lindy",
+      "domain": "lindy.ai",
+      "visits": 334460,
+      "mom": 3.44,
+      "search": 42.8,
+      "direct": 38.1,
+      "source": "https://vaneform.com/e/lindy-ai",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "\"Hire an AI employee\" — AI agents for inbox and calendar, outreach, calls and operations."
+    },
+    {
+      "name": "Motion",
+      "domain": "usemotion.com",
+      "visits": 387300,
+      "mom": -24.34,
+      "search": 17.3,
+      "direct": 70.3,
+      "source": "https://vaneform.com/e/usemotion-com",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "AI-powered work superapp: AI task manager, auto-planning calendar, projects and meeting notes."
+    },
+    {
+      "name": "Taskade",
+      "domain": "taskade.com",
+      "visits": 456920,
+      "mom": -15.34,
+      "search": 40,
+      "direct": 45,
+      "source": "https://vaneform.com/e/taskade-com",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "AI agents, projects and workflow automation workspace; users build apps and agents on top of their tasks."
+    },
+    {
+      "name": "Sesame",
+      "domain": "sesame.com",
+      "visits": 561480,
+      "mom": -8.17,
+      "search": 29.7,
+      "direct": 57.6,
+      "source": "https://vaneform.com/e/sesame-com",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "Voice-first AI assistants (iOS/Android, eyewear coming soon) that \"help you do more\" in everyday conversation."
+    },
+    {
+      "name": "Simular",
+      "domain": "simular.ai",
+      "visits": 634870,
+      "mom": 179.24,
+      "search": 31.6,
+      "direct": 38.6,
+      "source": "https://vaneform.com/e/simular-ai",
+      "period": "2026-12",
+      "group": "competitor",
+      "note": "\"The autonomous computer company\" — Sai, a robosecretary that runs tasks on a cloud computer for multi-taskers."
+    }
+  ]
+}

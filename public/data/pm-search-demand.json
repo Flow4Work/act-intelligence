@@ -1,0 +1,129 @@
+{
+  "checkedAt": "2026-12-29",
+  "source": "Google Keyword Planner",
+  "sourceUrl": "https://www.wordstream.com/keywords",
+  "readVia": "WordStream Free Keyword Tool (Google Ads search volume), United States, 2026-12-29",
+  "geo": "US",
+  "unit": "monthly searches",
+  "unitKo": "월평균 검색량",
+  "title": {
+    "en": "Top AI Assistant Searches",
+    "ko": "AI 어시스턴트 인기 검색어"
+  },
+  "note": "Avg. monthly U.S. searches for AI assistant terms.",
+  "rows": [
+    {
+      "keyword": "ai assistant",
+      "keywordKo": "AI 어시스턴트",
+      "volume": 246000,
+      "display": "246,000"
+    },
+    {
+      "keyword": "ai agent",
+      "keywordKo": "AI 에이전트",
+      "volume": 110000,
+      "display": "110,000"
+    },
+    {
+      "keyword": "ai receptionist",
+      "keywordKo": "AI 접수원",
+      "volume": 90500,
+      "display": "90,500"
+    },
+    {
+      "keyword": "ai virtual assistant",
+      "keywordKo": "AI 가상 비서",
+      "volume": 27100,
+      "display": "27,100"
+    },
+    {
+      "keyword": "ai personal assistant",
+      "keywordKo": "AI 개인 비서",
+      "volume": 6600,
+      "display": "6,600"
+    },
+    {
+      "keyword": "ai assistant app",
+      "keywordKo": "AI 어시스턴트 앱",
+      "volume": 6600,
+      "display": "6,600"
+    },
+    {
+      "keyword": "ai voice assistant",
+      "keywordKo": "AI 음성 비서",
+      "volume": 1300,
+      "display": "1,300"
+    }
+  ],
+  "measuredNotShown": [
+    {
+      "keyword": "conversational ai assistant",
+      "volume": 165000,
+      "reason": "same keyword group as ai assistant"
+    },
+    {
+      "keyword": "virtual assistant",
+      "volume": 22200,
+      "reason": "mixed job-seeker intent (virtual assistant wanted 246,000)"
+    },
+    {
+      "keyword": "ai virtual agent",
+      "volume": 12100,
+      "reason": "sales-agent group; row budget is 7"
+    },
+    {
+      "keyword": "ai meeting assistant",
+      "volume": 8100,
+      "reason": "meeting-notes niche; row budget is 7"
+    },
+    {
+      "keyword": "ai phone",
+      "volume": 8100,
+      "reason": "Google Ads data is dominated by Aiphone intercom hardware (aiphone co 8,100)"
+    },
+    {
+      "keyword": "best ai assistant",
+      "volume": 3600,
+      "reason": "comparison query; row budget is 7"
+    },
+    {
+      "keyword": "ai secretary",
+      "volume": 880,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "ai assistant for android",
+      "volume": 1000,
+      "reason": "platform query; row budget is 7"
+    }
+  ],
+  "excluded": [
+    {
+      "keyword": "aiphone co",
+      "volume": 8100,
+      "reason": "hardware intercom brand, not an AI assistant term"
+    },
+    {
+      "keyword": "chatgpt",
+      "volume": 124000000,
+      "reason": "competitor brand name; category terms only"
+    },
+    {
+      "keyword": "virtual assistant wanted",
+      "volume": 246000,
+      "reason": "job-seeker intent, not product demand"
+    }
+  ],
+  "seeds": [
+    "ai assistant",
+    "ai agent",
+    "ai receptionist",
+    "ai virtual assistant",
+    "ai assistant app",
+    "ai voice assistant",
+    "ai secretary",
+    "ai phone"
+  ],
+  "noteData": "US monthly average searches from Google Ads data, read through the WordStream Free Keyword Tool on 2026-12-29. Category terms around AI assistants, agents and phone reception; no brand names.",
+  "show": 7
+}

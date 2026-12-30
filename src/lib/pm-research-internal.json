@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "brand": "Act",
+    "role": "Chief of Staff",
+    "roleKo": "최고경영진 보좌역",
+    "updatedAt": "2026-12-29",
+    "roleFocus": [
+      {
+        "en": "Drive Group priorities and cross-functional projects from start to completion",
+        "ko": "그룹 우선순위와 부서를 넘는 프로젝트를 끝까지 추진"
+      },
+      {
+        "en": "Track priorities, decisions and performance across businesses",
+        "ko": "사업별 우선순위·의사결정·성과 추적"
+      },
+      {
+        "en": "Analyse business performance and markets, and turn findings into action",
+        "ko": "사업 성과와 시장을 분석해 실행으로 연결"
+      },
+      {
+        "en": "Step in where ownership is unclear to unblock execution",
+        "ko": "주인이 불분명한 일에 직접 들어가 실행을 여는 역할"
+      }
+    ],
+    "facts": [
+      {
+        "en": "Act launched IO on 1 December 2026 as a free AI messaging app in a limited-access beta, with a waitlist at io.info.",
+        "ko": "Act는 2026년 12월 1일 무료 AI 메신저 IO를 제한된 베타로 출시했고, io.info에서 대기 명단을 받습니다."
+      },
+      {
+        "en": "IO works in its own app and also as a contact on WhatsApp and iMessage, so people can message the assistant without installing the app.",
+        "ko": "IO는 자체 앱에서도, 와츠앱과 아이메시지 연락처로도 쓸 수 있어 앱을 설치하지 않아도 비서에게 메시지를 보낼 수 있습니다."
+      },
+      {
+        "en": "In a group, the assistant can read members' messages to answer a request unless a member switches it off, and group admins can switch it off for the whole group.",
+        "ko": "그룹에서는 구성원이 자기 메시지에 대해 끄지 않는 한 비서가 메시지를 읽어 답할 수 있고, 그룹 관리자는 그룹 전체에 대해 끌 수 있습니다."
+      },
+      {
+        "en": "IO's terms say the assistant asks for confirmation before it acts, such as making purchases, and may pay with the card in your Vault and accept the business's terms for you.",
+        "ko": "IO 약관은 구매 같은 행동 전에 확인을 받으며, 볼트에 저장된 카드로 결제하고 판매자의 약관에 이용자를 대신해 동의할 수 있다고 밝힙니다."
+      },
+      {
+        "en": "IO is free to use, and its terms say any paid feature will show its price before purchase; the app starts in English, with Spanish, French and German planned for early 2027.",
+        "ko": "IO는 무료이고, 유료 기능이 생기면 구매 전에 가격을 보여준다고 약관에 적혀 있습니다. 앱은 영어로 시작해 2027년 초에 스페인어·프랑스어·독일어가 예정돼 있습니다."
+      }
+    ]
+  }
+}

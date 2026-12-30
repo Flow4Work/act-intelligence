@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-12-29",
+  "source": "https://act.info",
+  "sourceRead": "2026-12-29T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 5000000000,
+  "perkOpens": 507,
+  "registeredUsers": 5000000000,
+  "livePerks": 90,
+  "monthlyVisitors": 0,
+  "monthlyOpens": 0,
+  "catalogueCount": 3,
+  "top": [],
+  "issues": [
+    {
+      "id": "company-site-hides-product",
+      "severity": "high",
+      "url": "https://act.info/",
+      "title": "Company homepage never names or links to its only product, io",
+      "titleKo": "회사 홈페이지가 유일한 제품 io를 이름으로도, 링크로도 안내하지 않는다",
+      "reproduce": "Open https://act.info as a first-time visitor and try to find the product name, a sign-up or a link to the app from the page or its navigation.",
+      "reproduceKo": "https://act.info를 처음 방문한 사람 입장에서 열어, 페이지나 내비게이션에서 제품 이름·가입·앱 링크를 찾아본다.",
+      "observed": "The navigation has four sections (About, Application, News, Join us). \"io\" appears nowhere in the body copy and no link points to io.info or the waitlist; /application only says \"Our first application is an agent-first mobile communication app\". The word io only shows up in footer legal links (Terms, Privacy, SMS Terms).",
+      "observedKo": "내비게이션은 About·Application·News·Join us 네 개뿐이다. 본문에 \"io\"라는 이름이 없고 io.info나 웨이트리스트로 가는 링크도 없다. /application 페이지도 \"첫 애플리케이션은 에이전트 우선 모바일 커뮤니케이션 앱\"이라고만 한다. io라는 단어는 하단 약관·개인정보·SMS 약관 링크에서만 보인다.",
+      "impact": "Anyone arriving from launch coverage, LinkedIn or a job ad hits a dead end: no product name, no screenshot and no way to join the beta in one click, while the product site io.info is already public.",
+      "impactKo": "출시 기사나 링크드인, 채용 공고를 보고 온 방문자는 제품 이름도 스크린샷도 없고 베타 신청으로 바로 갈 방법도 없어 이탈한다. 제품 사이트 io.info는 이미 공개되어 있는데도 그렇다.",
+      "recommendation": "Add an io section on the homepage (one-line pitch + screenshot + \"Join the waitlist\" button linking to io.info/waitlist), name io on /application, and link the product from the top navigation.",
+      "recommendationKo": "홈페이지에 io 섹션(한 줄 소개+스크린샷+io.info/waitlist로 가는 \"Join the waitlist\" 버튼)을 넣고, /application에서 제품 이름 io를 밝히며, 상단 내비게이션에서 제품으로 연결하라.",
+      "screenshot": null
+    },
+    {
+      "id": "news-index-empty",
+      "severity": "medium",
+      "url": "https://act.info/news",
+      "title": "News page shows an empty-filter error state with zero posts",
+      "titleKo": "뉴스 페이지가 게시물 0건인 빈 필터 오류 상태로 보인다",
+      "reproduce": "Open https://act.info/news and look at the list; also try the filter and sort controls.",
+      "reproduceKo": "https://act.info/news를 열어 목록을 보고, 필터·정렬 컨트롤도 눌러본다.",
+      "observed": "The page renders the filter bar (All, topic, year, \"Newest → Oldest\") and then only the message \"Nothing matches those filters.\" No news items or images are shown. io.info/news already carries one item, \"Introducing IO\", dated December 1, 2026. https://act.info/sitemap.xml returns 404.",
+      "observedKo": "필터 바(All, 주제, 연도, \"Newest → Oldest\") 아래에 \"Nothing matches those filters.\"라는 문구만 나온다. 기사나 이미지는 하나도 없다. 반면 io.info/news에는 2026년 12월 1일자 \"Introducing IO\"가 이미 올라와 있다. act.info/sitemap.xml은 404다.",
+      "impact": "For press, investors and candidates the company looks dormant right after a launch, and the empty filter error reads like a bug rather than \"no news yet\".",
+      "impactKo": "기자·투자자·지원자에게 출시 직후인데도 회사가 멈춰 있는 것처럼 보이고, 빈 필터 오류 문구는 \"아직 소식 없음\"이 아니라 버그처럼 읽힌다.",
+      "recommendation": "Publish at least the December 1 Introducing IO post on act.info/news, hide the filter bar when the list is empty, and show a proper \"no news yet\" state; add a sitemap.xml.",
+      "recommendationKo": "최소한 12월 1일 Introducing IO 글을 act.info/news에 올리고, 목록이 비었을 때는 필터 바를 숨기고 \"아직 소식 없음\" 상태를 제대로 보여라. sitemap.xml도 추가하라.",
+      "screenshot": null
+    },
+    {
+      "id": "legal-entity-mismatch",
+      "severity": "medium",
+      "url": "https://act.info/terms",
+      "title": "Two different legal entities govern the same app across act.info and io.info",
+      "titleKo": "같은 앱의 법적 주체가 act.info와 io.info에서 서로 다르게 적혀 있다",
+      "reproduce": "Compare the company name in the footer of https://act.info with the first paragraph of https://act.info/terms and https://io.info/terms.",
+      "reproduceKo": "https://act.info 하단의 회사명과 https://act.info/terms, https://io.info/terms 첫 문단의 회사명을 비교한다.",
+      "observed": "act.info footer reads \"ActAI Sdn. Bhd.\"; act.info/terms (last updated November 23, 2026) says \"provided by ActAI Inc., a Texas corporation\" with an Austin, TX address; io.info/terms (last updated December 1, 2026) says \"ActAI Sdn. Bhd. (Registration No. 201901030483 (1339812-K)), a company incorporated in Malaysia\".",
+      "observedKo": "act.info 하단은 \"ActAI Sdn. Bhd.\"다. act.info/terms(2026년 11월 23일 최종 수정)는 \"ActAI Inc., a Texas corporation\"(텍사스 오스틴 주소)이라고 하고, io.info/terms(2026년 12월 1일 최종 수정)는 \"ActAI Sdn. Bhd.(등록번호 201901030483 (1339812-K)), 말레이시아 법인\"이라고 한다.",
+      "impact": "Users of a globally targeted app cannot tell who the data controller and contracting party is, which undermines trust and complicates GDPR/consumer-law compliance.",
+      "impactKo": "전 세계를 겨냥한 앱의 이용자가 계약 상대방이자 개인정보 처리자가 누구인지 알 수 없다. 신뢰를 깎고 GDPR·소비자법 대응도 복잡해진다.",
+      "recommendation": "Use one contracting entity per market and align the footer, Terms and Privacy Policy, or state explicitly the roles of ActAI Inc. (US) and ActAI Sdn. Bhd. (Malaysia).",
+      "recommendationKo": "시장별 계약 주체를 하나로 정해 하단·약관·개인정보 처리방침을 맞추거나, ActAI Inc.(미국)와 ActAI Sdn. Bhd.(말레이시아)의 역할을 명시하라.",
+      "screenshot": null
+    },
+    {
+      "id": "no-pricing-or-download",
+      "severity": "medium",
+      "url": "https://io.info/",
+      "title": "io has no pricing page, no app-store link and only a phone-number waitlist",
+      "titleKo": "io에는 요금 페이지도, 앱스토어 링크도 없고 휴대폰 번호 웨이트리스트만 있다",
+      "reproduce": "Open https://io.info, then look for a pricing page and for App Store / Google Play links; also open https://io.info/pricing and the language menu.",
+      "reproduceKo": "https://io.info를 연 뒤 요금 페이지와 App Store·Google Play 링크를 찾아보고, https://io.info/pricing과 언어 메뉴도 열어본다.",
+      "observed": "The only call to action is \"Join waitlist\"; /pricing returns 404 and the HTML contains no apps.apple.com or play.google.com link. The word \"free\" appears only inside the December 1 news post. The language menu lists Español, Français, Deutsch, 日本語 and 한국어 as \"Coming soon\", and /es and /ko return 404. The waitlist form asks for a mobile number (country code selector defaulting to +60) and an optional name, with no email option.",
+      "observedKo": "유일한 버튼은 \"Join waitlist\"다. /pricing는 404이고 HTML에 apps.apple.com·play.google.com 링크가 없다. \"free\"라는 표현은 12월 1일 뉴스 글에만 나온다. 언어 메뉴에는 스페인어·프랑스어·독일어·일본어·한국어가 \"Coming soon\"으로 표시되고 /es, /ko는 404다. 웨이트리스트 양식은 휴대폰 번호(+60 기본 선택)와 선택 입력인 이름만 받고 이메일 입력란은 없다.",
+      "impact": "A visitor cannot tell what io will cost or when they will get in, and people unwilling to hand over a phone number to an unreleased app have no way to register — friction for a product whose pitch is \"anyone in the world\".",
+      "impactKo": "방문자는 io가 얼마인지, 언제 쓸 수 있는지 알 수 없다. 아직 출시되지 않은 앱에 휴대폰 번호를 주기 꺼리는 사람은 등록할 방법이 없다. \"전 세계 누구나\"를 내세우는 제품치고 마찰이 크다.",
+      "recommendation": "Say \"Free during beta\" and the language rollout next to the waitlist CTA, and add an email waitlist option (or a \"continue with email\" fallback) beside the phone field.",
+      "recommendationKo": "웨이트리스트 버튼 옆에 \"베타 기간 무료\"와 언어 지원 일정을 밝히고, 휴대폰 번호 입력란 옆에 이메일로도 웨이트리스트에 오를 수단을 추가하라.",
+      "screenshot": null
+    },
+    {
+      "id": "careers-board-unexplained-scale",
+      "severity": "low",
+      "url": "https://act.info/careers",
+      "title": "Careers board lists 507 roles, including an \"AI Phone\" team the public site never explains",
+      "titleKo": "채용 게시판에 507개 공고가 있지만 공개 사이트가 설명하지 않는 \"AI Phone\" 팀이 포함돼 있다",
+      "reproduce": "Open https://act.info/careers, count the roles by department, and try to find any description of the \"AI Phone\" team elsewhere on act.info or io.info.",
+      "reproduceKo": "https://act.info/careers를 열어 부서별 공고 수를 세고, act.info나 io.info 다른 곳에서 \"AI Phone\" 팀 설명을 찾아본다.",
+      "observed": "The board shows 507 open roles in 7 departments: Act CEO Office 170, Act Engineering 161, Act AI Phone 78, Act Design 51, Act HR 21, Act Marketing 14, Act Finance 12. Roles under \"AI Phone\" include Head of Android / AOSP, Hardware Platform / Mobile SoC Architect, On-device AI / ML Systems Engineer and AI Phone - Product Designer. Neither act.info nor io.info mentions an AI Phone product, and the LinkedIn listing seen in search results shows 53 employees.",
+      "observedKo": "게시판에는 7개 부서 507개 공고가 있다. Act CEO Office 170, Act Engineering 161, Act AI Phone 78, Act Design 51, Act HR 21, Act Marketing 14, Act Finance 12다. \"AI Phone\" 아래에는 Head of Android / AOSP, Hardware Platform / Mobile SoC Architect, On-device AI / ML Systems Engineer, AI Phone - Product Designer 등이 있다. act.info와 io.info 어디에도 AI Phone 제품 설명은 없고, 검색에서 확인된 링크드인에는 직원 53명으로 표시된다.",
+      "impact": "Candidates and visitors cannot tell what the company actually builds beyond io, and a 507-role board beside 53 employees reads as noise or an outsourced listing rather than a focused team.",
+      "impactKo": "지원자와 방문자는 회사가 io 외에 무엇을 만드는지 알 수 없고, 직원 53명 옆에 507개 공고는 집중된 팀이 아니라 소음이나 대행 공고처럼 읽힌다.",
+      "recommendation": "Add a one-paragraph \"What we build\" section covering io and AI Phone (with links), show total headcount, and group or prioritise roles so the board reflects real priorities.",
+      "recommendationKo": "io와 AI Phone을 다루는 \"무엇을 만드는가\" 한 단락(링크 포함)을 넣고 전체 인원을 밝히며, 게시판이 실제 우선순위를 반영하도록 공고를 묶거나 정렬하라.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "Market: users of non-AI-native basic apps",
+      "labelKo": "비-AI 네이티브 기본 앱 사용자(시장)",
+      "display": "5 billion",
+      "value": 5000000000,
+      "sourceUrl": "https://act.info/",
+      "quote": "There are over 5 billion users using basic applications today such as email, notes, tasks, and calendar. None of them are AI-native."
+    },
+    {
+      "label": "Open roles on the careers board",
+      "labelKo": "채용 공고 수",
+      "display": "507",
+      "value": 507,
+      "sourceUrl": "https://act.info/careers",
+      "quote": "507 open roles listed on act.info/careers across 7 departments (Act CEO Office 170, Act Engineering 161, Act AI Phone 78, Act Design 51, Act HR 21, Act Marketing 14, Act Finance 12)."
+    },
+    {
+      "label": "People the company builds for",
+      "labelKo": "회사가 겨냥하는 사용자 비중",
+      "display": "90%",
+      "value": 90,
+      "sourceUrl": "https://act.info/careers",
+      "quote": "If you want to build for the 90% that needs better tools, find your role below."
+    },
+    {
+      "label": "Connected apps",
+      "labelKo": "연결 가능한 앱",
+      "display": "6 apps",
+      "value": 6,
+      "sourceUrl": "https://act.info/privacy",
+      "quote": "You can connect apps such as Gmail, Google Calendar, Lark Docs, Lark Calendar, Linear and GitHub so that the AI assistant can use them for you."
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "Market: users of non-AI-native basic apps",
+    "registeredUsersKo": "비-AI 네이티브 기본 앱 사용자(시장)",
+    "perkOpensEn": "Open roles on the careers board",
+    "perkOpensKo": "채용 공고 수",
+    "livePerksEn": "People the company builds for",
+    "livePerksKo": "회사가 겨냥하는 사용자 비중",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

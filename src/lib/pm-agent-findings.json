@@ -1,0 +1,230 @@
+{
+  "intro": {
+    "en": "Competitor reviews and support pages show two problems our product opportunities do not cover yet.",
+    "ko": "경쟁 제품 리뷰와 지원 안내를 보면, 제품 기회가 아직 다루지 않은 문제가 두 가지 있습니다."
+  },
+  "question": {
+    "en": "What problems are users still hitting that our product opportunities miss?",
+    "ko": "제품 기회가 아직 다루지 못한 문제가 더 있을까요?"
+  },
+  "approachQuestion": {
+    "en": "How should we solve it? Pick a way below and I will draft the solution and blueprint.",
+    "ko": "이 문제, 어떤 방법으로 풀어볼까요? 아래에서 고르면 해결안과 설계안을 만듭니다."
+  },
+  "pickProblem": {
+    "en": "Pick the problem to solve first, and I will draft the solution and blueprint.",
+    "ko": "먼저 풀 문제를 고르면, 해결안과 실행 설계를 만들어 드립니다."
+  },
+  "otherApproach": {
+    "en": "Design with another approach",
+    "ko": "다른 해결 방법으로 설계해보기"
+  },
+  "sourceLabel": {
+    "en": "Original",
+    "ko": "원문"
+  },
+  "resultLead": {
+    "en": "Drafted the solution and the design in this direction. It is added to Product opportunities on the left and opened in the Execution blueprint.",
+    "ko": "이 방향으로 해결안과 설계안을 만들었습니다. 왼쪽 제품 기회에 추가했고, 가운데 실행 설계에 열어 두었습니다."
+  },
+  "another": {
+    "en": "Design for another problem",
+    "ko": "다른 문제점으로 설계해보기"
+  },
+  "findings": [
+    {
+      "id": "support-never-answers",
+      "letter": "A",
+      "title": {
+        "en": "Support tickets that never get an answer",
+        "ko": "문의를 넣어도 답이 오지 않습니다"
+      },
+      "summary": {
+        "en": "A locked-out user emails support and files tickets in iMessage, and no one replies.",
+        "ko": "잠긴 사용자가 이메일과 아이메시지로 문의했지만 아무도 답하지 않았습니다."
+      },
+      "quote": {
+        "en": "Emailed support per their instructions, never received a response, and never received any response to tickets filed via iMessage either.",
+        "ko": "안내대로 지원팀에 이메일했지만 답이 없었고, 아이메시지로 넣은 티켓에도 아무 답이 없었습니다."
+      },
+      "source": {
+        "name": "Instinct",
+        "where": "App Store",
+        "kind": {
+          "en": "Review",
+          "ko": "리뷰"
+        },
+        "date": "2026-12-21",
+        "url": "https://apps.apple.com/us/app/id6759595676?see-all=reviews",
+        "logo": "/brands/pm/logo-apps-apple-com.png"
+      },
+      "why": {
+        "en": "The reviewer was locked out, emailed support as told and filed tickets in iMessage, and says nothing came back. OpenAI's help chat starts with a virtual assistant, and Perplexity users say nobody answers. When an account locks, silence is where trust breaks.",
+        "ko": "리뷰어는 잠긴 상태에서 안내대로 이메일했고 아이메시지로 티켓도 넣었지만 아무 답이 없었다고 씁니다. 오픈AI 도움 채팅도 가상 비서로 시작하고, 퍼플렉시티 이용자들은 아무도 답하지 않는다고 말합니다. 계정이 잠길 때 침묵에서 신뢰가 무너집니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "human-callback",
+          "title": {
+            "en": "One tap in the chat brings a person, with a time",
+            "ko": "채팅에서 한 번 누르면 시간을 약속하는 사람 연결"
+          },
+          "rationale": {
+            "en": "The complaint is not a bad bot answer but that no person ever arrives. One button that opens a ticket, names the person and states when they will reply answers it directly; OpenAI and Perplexity already route paid users to real agents or tickets.",
+            "ko": "불만은 봇 답변이 아니라 사람이 끝내 오지 않는다는 점입니다. 버튼 하나로 티켓을 열고 담당자와 답장 시간을 못 박으면 바로 그 문제를 풉니다. 오픈AI와 퍼플렉시티도 유료 사용자를 상담원이나 티켓으로 연결합니다."
+          },
+          "hint": {
+            "en": "One press opens a ticket with a person and a time",
+            "ko": "한 번 누르면 담당자와 시간이 정해진 티켓"
+          },
+          "benchmark": [
+            {
+              "name": "OpenAI",
+              "text": {
+                "en": "OpenAI's help chat first connects users to a virtual assistant, and a human agent joins if the bot cannot resolve the issue.",
+                "ko": "오픈AI 도움 채팅은 먼저 가상 비서로 연결하고, 봇이 해결하지 못하면 사람 상담원이 합류합니다."
+              }
+            },
+            {
+              "name": "Perplexity",
+              "text": {
+                "en": "Perplexity says Pro subscribers can create a support ticket through the Intercom channel in the settings page.",
+                "ko": "퍼플렉시티는 Pro 구독자가 설정 페이지의 인터콤 채널로 지원 티켓을 만들 수 있다고 안내합니다."
+              }
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "proposalId": "request-timeline",
+          "title": {
+            "en": "A ticket that shows each step and who owns it",
+            "ko": "각 단계와 담당자를 보여주는 요청 티켓"
+          },
+          "rationale": {
+            "en": "A bot repeats because a request has no owner and no history. A visible timeline with a named owner and the next update time turns silence into a process someone answers for; Claude's appeals and Perplexity's tickets already work this way.",
+            "ko": "요청에 주인도 기록도 없으면 봇은 같은 말을 반복합니다. 담당자와 다음 안내 시간이 적힌 타임라인을 보여주면 침묵이 누군가 책임지는 절차로 바뀝니다. 클로드의 이의 신청과 퍼플렉시티의 티켓이 이미 이런 방식입니다."
+          },
+          "hint": {
+            "en": "A shared ticket with owner, steps and next update",
+            "ko": "담당자·단계·다음 안내가 보이는 티켓"
+          },
+          "benchmark": [
+            {
+              "name": "Perplexity",
+              "text": {
+                "en": "Pro subscribers open a ticket in the Intercom channel on the settings page and follow it there.",
+                "ko": "Pro 구독자는 설정 페이지의 인터콤 채널에서 티켓을 열고 그 안에서 진행 상황을 봅니다."
+              }
+            },
+            {
+              "name": "Claude",
+              "text": {
+                "en": "A suspended Claude account can submit an appeal form, and the Safeguards team investigates why the account was disabled.",
+                "ko": "잠긴 클로드 계정은 이의 신청서를 내고, 세이프가드 팀이 계정이 정지된 이유를 조사합니다."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "locked-without-reason",
+      "letter": "B",
+      "title": {
+        "en": "A paying account locked in a minute, with no reason",
+        "ko": "이유도 없이 잠기는 유료 계정"
+      },
+      "summary": {
+        "en": "A paying user loses access mid-task and cannot tell what set the lock off.",
+        "ko": "유료 사용자가 작업 도중 잠기고 무엇 때문인지 알 수 없습니다."
+      },
+      "quote": {
+        "en": "Simply connecting to a friend's Starlink Wi-Fi triggered an automated security lock on my account.",
+        "ko": "친구의 스타링크 와이파이에 연결했을 뿐인데 계정에 자동 보안 잠금이 걸렸습니다."
+      },
+      "source": {
+        "name": "Claude subscriber",
+        "where": "Trustpilot",
+        "kind": {
+          "en": "Review",
+          "ko": "리뷰"
+        },
+        "date": "2026-12-26",
+        "url": "https://www.trustpilot.com/reviews/6b2fc6356b3a85ab9cc6f8a0",
+        "logo": "/brands/pm/logo-trustpilot-com.png"
+      },
+      "why": {
+        "en": "The reviewer paid for Claude and ran daily work through it. Another says an annual plan was cancelled after one month with no explanation. When a lock comes with no reason or review, people lose work and cannot tell if they will get the account back.",
+        "ko": "리뷰어는 클로드를 유료로 결제해 매일 업무에 썼습니다. 다른 리뷰어는 연간 요금제가 한 달 만에 설명 없이 취소됐다고 씁니다. 이유도 재검토도 없이 계정이 잠기면 하던 일을 잃고, 계정을 되찾을 수 있을지도 알 수 없습니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "lock-explainer",
+          "title": {
+            "en": "Say why access stopped and open a one-tap review",
+            "ko": "접근이 멈춘 이유를 말하고 재검토 버튼 열기"
+          },
+          "rationale": {
+            "en": "A person who knows the reason can fix it or ask for a second look. One plain sentence and a review button turn a silent block into a decision someone stands behind; OpenAI and Claude both let people appeal a suspension.",
+            "ko": "이유를 아는 사람은 바로 고치거나 다시 봐 달라고 요청할 수 있습니다. 쉬운 문장 하나와 재검토 버튼이 조용한 차단을 사람이 책임지는 결정으로 바꿉니다. 오픈AI와 클로드 모두 정지에 이의를 제기할 수 있습니다."
+          },
+          "hint": {
+            "en": "A plain reason plus a review button",
+            "ko": "쉬운 이유 설명과 재검토 버튼"
+          },
+          "benchmark": [
+            {
+              "name": "OpenAI",
+              "text": {
+                "en": "OpenAI puts an appeal link in the warning email and runs an appeal intake form for account warnings and closures.",
+                "ko": "오픈AI는 경고 이메일에 이의 제기 링크를 넣고, 계정 경고와 폐쇄를 위한 이의 접수 양식을 운영합니다."
+              }
+            },
+            {
+              "name": "Claude",
+              "text": {
+                "en": "Claude asks a banned user to log in and fill out an appeal form, and its Safeguards team can then investigate why the account was disabled.",
+                "ko": "클로드는 정지된 사용자에게 로그인해 이의 신청서를 쓰게 하고, 세이프가드 팀이 계정이 정지된 이유를 조사합니다."
+              }
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "proposalId": "was-this-you",
+          "title": {
+            "en": "Ask 'was this you?' before locking a new place",
+            "ko": "잠그기 전에 '본인이 맞나요?' 먼저 묻기"
+          },
+          "rationale": {
+            "en": "The lock fired only because the sign-in came from a new network. A quick question with a one-tap yes or no lets the real owner clear it before work stops; Microsoft and Google both confirm unusual sign-ins with exactly that question.",
+            "ko": "잠금은 새 네트워크에서 접속했다는 이유만으로 걸렸습니다. 예/아니오를 한 번 누르는 질문이면 일이 멈추기 전에 본인이 해제할 수 있습니다. 마이크로소프트와 구글도 바로 그 질문으로 낯선 로그인을 확인합니다."
+          },
+          "hint": {
+            "en": "One tap answers whether the sign-in was yours",
+            "ko": "본인 로그인인지 한 번 눌러 확인"
+          },
+          "benchmark": [
+            {
+              "name": "Microsoft",
+              "text": {
+                "en": "Microsoft's Recent activity page has an Unusual activity section where users choose This was me or This wasn't me; This was me tells Microsoft not to block the account.",
+                "ko": "마이크로소프트의 최근 활동 페이지에는 비정상 활동 칸이 있어 '본인이 맞다' 또는 '아니다'를 고르게 하고, 본인이 맞다고 하면 계정을 차단하지 않습니다."
+              }
+            },
+            {
+              "name": "Google",
+              "text": {
+                "en": "Google sends a 'Did you just sign in?' notification to a new device, and tapping Yes confirms the activity was yours.",
+                "ko": "구글은 새 기기에서 로그인하면 '방금 로그인하셨나요?' 알림을 보내고, 예를 누르면 본인 활동으로 확인됩니다."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

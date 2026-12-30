@@ -1,0 +1,915 @@
+{
+  "reviews": [],
+  "ratings": [],
+  "feedback": [],
+  "checkedAt": "2026-12-29",
+  "officialSources": [
+    {
+      "url": "https://io.info/waitlist",
+      "type": "official website"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/actcareers/67d13b0f-10fd-4275-97fa-6a2eb21142bc",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "as-dot-14721870164",
+      "companyId": "dot",
+      "company": "Dot",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-10-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Free version don’t work",
+      "titleI18n": [
+        "Free version don’t work",
+        "무료 버전이 작동 안 해요"
+      ],
+      "summary": [
+        "A new user says the free tier will not run even simple tasks and pushes an upgrade once credits run out, so they rated it one star.",
+        "무료 요금제로는 간단한 작업도 안 되고 크레딧이 떨어지면 업그레이드를 요구한다는 신규 사용자의 1점 리뷰."
+      ],
+      "text": "A new user says the free tier will not run even simple tasks and pushes an upgrade once credits run out, so they rated it one star.",
+      "topic": "pricing",
+      "url": "https://itunes.apple.com/us/review?id=6758647775&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6758647775&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-martin-14660338800",
+      "companyId": "martin",
+      "company": "Martin",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-10-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Do not subscribe",
+      "titleI18n": [
+        "Do not subscribe",
+        "구독하지 마세요"
+      ],
+      "summary": [
+        "Reviewer warns that development of the app has been discontinued because the team moved to a new project and says the developers cannot be trusted.",
+        "개발팀이 새 프로젝트로 옮겨가 앱 개발이 중단됐다며 구독하지 말라고 경고한 리뷰."
+      ],
+      "text": "Reviewer warns that development of the app has been discontinued because the team moved to a new project and says the developers cannot be trusted.",
+      "topic": "trust",
+      "url": "https://itunes.apple.com/us/review?id=6453473083&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6453473083&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-ohai-14672114959",
+      "companyId": "ohai",
+      "company": "Ohai.ai",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-10-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Couldn’t imagine going back.",
+      "titleI18n": [
+        "Couldn’t imagine going back.",
+        "다시는 못 돌아갈 것 같아요."
+      ],
+      "summary": [
+        "A parent of four says Ohai removes the mental load of scanning emails and turning them into calendar events and reminders.",
+        "네 아이를 키우는 부모가 이메일을 캘린더 일정과 리마인더로 바꿔 주는 덕에 정신적 부담이 줄었다고 칭찬한 리뷰."
+      ],
+      "text": "A parent of four says Ohai removes the mental load of scanning emails and turning them into calendar events and reminders.",
+      "topic": "value",
+      "url": "https://itunes.apple.com/us/review?id=6477802468&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6477802468&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-ohai-14551545426",
+      "companyId": "ohai",
+      "company": "Ohai.ai",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-09-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Everybody Needs Backup",
+      "titleI18n": [
+        "Everybody Needs Backup",
+        "누구에게나 백업이 필요해요"
+      ],
+      "summary": [
+        "User says the app keeps grocery, pharmacy, hardware and office lists and reminders so they stop missing things.",
+        "장보기·약국·철물점·사무실 목록과 할 일을 챙겨 줘서 빠뜨리는 일이 줄었다는 사용기."
+      ],
+      "text": "User says the app keeps grocery, pharmacy, hardware and office lists and reminders so they stop missing things.",
+      "topic": "value",
+      "url": "https://itunes.apple.com/us/review?id=6477802468&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6477802468&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-ohai-14480044674",
+      "companyId": "ohai",
+      "company": "Ohai.ai",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-08-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "So silly",
+      "titleI18n": [
+        "So silly",
+        "정말 황당해요"
+      ],
+      "summary": [
+        "Reviewer refused to try the app because it asks for a phone number before you can even look around.",
+        "앱을 둘러보기도 전에 전화번호를 요구해서 아예 써 보지 않았다는 1점 리뷰."
+      ],
+      "text": "Reviewer refused to try the app because it asks for a phone number before you can even look around.",
+      "topic": "trust",
+      "url": "https://itunes.apple.com/us/review?id=6477802468&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6477802468&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-ohai-14404250698",
+      "companyId": "ohai",
+      "company": "Ohai.ai",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-08-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Useless too hard to cancel",
+      "titleI18n": [
+        "Useless too hard to cancel",
+        "쓸모없고 해지도 너무 어려워요"
+      ],
+      "summary": [
+        "User complains the app does not sync all calendars, sends junk-text reminders and is hard to cancel.",
+        "모든 캘린더와 동기화되지 않고 스팸 같은 문자 리마인더가 오며 해지도 어렵다는 불만."
+      ],
+      "text": "User complains the app does not sync all calendars, sends junk-text reminders and is hard to cancel.",
+      "topic": "support",
+      "url": "https://itunes.apple.com/us/review?id=6477802468&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6477802468&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-instinct-14942266188",
+      "companyId": "instinct",
+      "company": "Instinct",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Blocked by nonexistent passkey",
+      "titleI18n": [
+        "Blocked by nonexistent passkey",
+        "설정한 적 없는 패스키 때문에 로그인 차단"
+      ],
+      "summary": [
+        "A user says a passkey they never set up locked them out, and neither email support nor iMessage tickets ever answered.",
+        "설정한 적 없는 패스키 때문에 로그인이 막혔는데 이메일과 iMessage 지원 모두 답이 없었다는 리뷰."
+      ],
+      "text": "A user says a passkey they never set up locked them out, and neither email support nor iMessage tickets ever answered.",
+      "topic": "support",
+      "url": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-instinct-14927500755",
+      "companyId": "instinct",
+      "company": "Instinct",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "MAJOR FLAW",
+      "titleI18n": [
+        "MAJOR FLAW",
+        "치명적 결함"
+      ],
+      "summary": [
+        "Reviewer says chat threads cannot be deleted or renamed, leaving the sidebar messy with no way to tidy it.",
+        "대화 스레드의 이름을 바꾸거나 삭제할 수 없어 사이드바가 정리되지 않는다는 불만."
+      ],
+      "text": "Reviewer says chat threads cannot be deleted or renamed, leaving the sidebar messy with no way to tidy it.",
+      "topic": "other",
+      "url": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-instinct-14926816976",
+      "companyId": "instinct",
+      "company": "Instinct",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Not supported in Iraq",
+      "titleI18n": [
+        "Not supported in Iraq",
+        "이라크에서는 지원 안 됨"
+      ],
+      "summary": [
+        "User in Iraq cannot use the app because the service is not available there.",
+        "이라크에서는 서비스가 지원되지 않아 앱을 쓸 수 없다는 리뷰."
+      ],
+      "text": "User in Iraq cannot use the app because the service is not available there.",
+      "topic": "eligibility",
+      "url": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-instinct-14929567717",
+      "companyId": "instinct",
+      "company": "Instinct",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "biggest example of Silicon Valley fluff, product sucks, personal data hungry",
+      "titleI18n": [
+        "biggest example of Silicon Valley fluff, product sucks, personal data hungry",
+        "실리콘밸리 과대포장의 표본, 제품도 별로고 개인정보만 탐내"
+      ],
+      "summary": [
+        "Reviewer calls the product overhyped and data-hungry and questions why anyone would pay $1B for it.",
+        "제품은 과대평가됐고 개인정보를 탐낸다며 10억 달러 가치를 의심하는 1점 리뷰."
+      ],
+      "text": "Reviewer calls the product overhyped and data-hungry and questions why anyone would pay $1B for it.",
+      "topic": "trust",
+      "url": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-instinct-14925403742",
+      "companyId": "instinct",
+      "company": "Instinct",
+      "platform": "App Store",
+      "rating": 2,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Needs a better icon",
+      "titleI18n": [
+        "Needs a better icon",
+        "아이콘 좀 개선해 주세요"
+      ],
+      "summary": [
+        "User giving two stars says the standalone app’s purpose is still unclear compared with just texting the assistant.",
+        "메시지로 바로 쓰는 것보다 앱을 따로 쓸 이유를 아직 모르겠다는 2점 리뷰."
+      ],
+      "text": "User giving two stars says the standalone app’s purpose is still unclear compared with just texting the assistant.",
+      "topic": "other",
+      "url": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-instinct-14950002936",
+      "companyId": "instinct",
+      "company": "Instinct",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-12-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "FINALLY!!",
+      "titleI18n": [
+        "FINALLY!!",
+        "드디어!!"
+      ],
+      "summary": [
+        "User says the new threads feature makes conversations far easier to track and the move from iMessage to the app feels seamless.",
+        "새 스레드 기능 덕에 대화 추적이 쉬워졌고 iMessage에서 앱으로 넘어오는 흐름이 매끄럽다고 칭찬한 리뷰."
+      ],
+      "text": "User says the new threads feature makes conversations far easier to track and the move from iMessage to the app feels seamless.",
+      "topic": "value",
+      "url": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-instinct-14954645253",
+      "companyId": "instinct",
+      "company": "Instinct",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-12-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Best AI Assistant Ever",
+      "titleI18n": [
+        "Best AI Assistant Ever",
+        "역대 최고의 AI 어시스턴트"
+      ],
+      "summary": [
+        "A fan says Instinct rebuilt their website, built apps, reminded them of chores and kept them on time; they would give six stars.",
+        "웹사이트와 앱을 만들어 주고 집안일과 약속을 챙겨 준다며 별이 있다면 6개를 주겠다는 극찬."
+      ],
+      "text": "A fan says Instinct rebuilt their website, built apps, reminded them of chores and kept them on time; they would give six stars.",
+      "topic": "value",
+      "url": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-instinct-14930416641",
+      "companyId": "instinct",
+      "company": "Instinct",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "My favorite AI Assistant",
+      "titleI18n": [
+        "My favorite AI Assistant",
+        "내 최애 AI 어시스턴트"
+      ],
+      "summary": [
+        "Long-time user says Instinct books things, gives reminders and texts like a real person, and rates it above Muse.",
+        "예약과 재고 정리, 리마인더를 해 주고 사람처럼 문자한다며 Muse보다 낫다고 평가한 리뷰."
+      ],
+      "text": "Long-time user says Instinct books things, gives reminders and texts like a real person, and rates it above Muse.",
+      "topic": "value",
+      "url": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-instinct-14929938906",
+      "companyId": "instinct",
+      "company": "Instinct",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-12-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Obsessed",
+      "titleI18n": [
+        "Obsessed",
+        "완전 빠졌어요"
+      ],
+      "summary": [
+        "User who mostly texts Instinct inside iMessage was pleasantly surprised by the app’s design and how easy it is to revisit past chats.",
+        "주로 iMessage로 쓰던 사용자가 앱 디자인과 지난 대화를 다시 보기 쉬운 점에 만족한 리뷰."
+      ],
+      "text": "User who mostly texts Instinct inside iMessage was pleasantly surprised by the app’s design and how easy it is to revisit past chats.",
+      "topic": "value",
+      "url": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-instinct-14926111466",
+      "companyId": "instinct",
+      "company": "Instinct",
+      "platform": "App Store",
+      "rating": 4,
+      "date": "2026-12-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Been here sense the start",
+      "titleI18n": [
+        "Been here sense the start",
+        "처음부터 써 왔어요"
+      ],
+      "summary": [
+        "Early user gives four stars and calls it a great app.",
+        "초기부터 써 온 사용자가 좋은 앱이라며 4점을 준 짧은 리뷰."
+      ],
+      "text": "Early user gives four stars and calls it a great app.",
+      "topic": "value",
+      "url": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6759595676&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-chatgpt-14967209720",
+      "companyId": "chatgpt",
+      "company": "ChatGPT",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Pay-To-Win",
+      "titleI18n": [
+        "Pay-To-Win",
+        "돈 내야 이기는 구조"
+      ],
+      "summary": [
+        "Reviewer says ChatGPT keeps dropping characters, instructions and earlier details when a conversation continues or a new chat starts.",
+        "대화를 이어 가거나 새로 시작할 때 인물·지시·이전 맥락을 자꾸 잊는다는 불만."
+      ],
+      "text": "Reviewer says ChatGPT keeps dropping characters, instructions and earlier details when a conversation continues or a new chat starts.",
+      "topic": "reliability",
+      "url": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-chatgpt-14967187135",
+      "companyId": "chatgpt",
+      "company": "ChatGPT",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Very Disappointed",
+      "titleI18n": [
+        "Very Disappointed",
+        "매우 실망"
+      ],
+      "summary": [
+        "A paying Plus subscriber was locked out twice in one day for not having enough credits and questioned why they upgraded.",
+        "Plus 유료 구독자인데 크레딧이 부족하다며 하루에 두 번 잠겨 업그레이드한 의미가 없다고 한 불만."
+      ],
+      "text": "A paying Plus subscriber was locked out twice in one day for not having enough credits and questioned why they upgraded.",
+      "topic": "pricing",
+      "url": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-chatgpt-14967118374",
+      "companyId": "chatgpt",
+      "company": "ChatGPT",
+      "platform": "App Store",
+      "rating": 3,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unhappy with recent usage limits.",
+      "titleI18n": [
+        "Unhappy with recent usage limits.",
+        "최근 사용량 제한에 불만."
+      ],
+      "summary": [
+        "Long-time subscriber says the recent usage limits are unacceptable for early and loyal customers.",
+        "오래된 구독자가 최근 생긴 사용량 제한은 받아들일 수 없다고 항의한 리뷰."
+      ],
+      "text": "Long-time subscriber says the recent usage limits are unacceptable for early and loyal customers.",
+      "topic": "pricing",
+      "url": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-chatgpt-14966976938",
+      "companyId": "chatgpt",
+      "company": "ChatGPT",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No transparency, on what you are receiving with purchase.",
+      "titleI18n": [
+        "No transparency, on what you are receiving with purchase.",
+        "결제하면 뭘 받는지 투명하지 않음."
+      ],
+      "summary": [
+        "User who upgraded to Plus was allowed only 20 images and says the tiers do not state what is included.",
+        "Plus로 올렸는데 이미지 20장만 허용돼 요금제별 제공량을 알 수 없다고 지적한 리뷰."
+      ],
+      "text": "User who upgraded to Plus was allowed only 20 images and says the tiers do not state what is included.",
+      "topic": "pricing",
+      "url": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-chatgpt-14968019680",
+      "companyId": "chatgpt",
+      "company": "ChatGPT",
+      "platform": "App Store",
+      "rating": 2,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Fix the app!",
+      "titleI18n": [
+        "Fix the app!",
+        "앱 좀 고쳐 주세요!"
+      ],
+      "summary": [
+        "User reports the app freezes so nothing can be tapped and the keyboard and chat bar disappear.",
+        "앱이 멈춰서 아무것도 누를 수 없고 키보드와 채팅창이 사라진다는 오류 신고."
+      ],
+      "text": "User reports the app freezes so nothing can be tapped and the keyboard and chat bar disappear.",
+      "topic": "reliability",
+      "url": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-chatgpt-14967730661",
+      "companyId": "chatgpt",
+      "company": "ChatGPT",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Crashes on visionOS",
+      "titleI18n": [
+        "Crashes on visionOS",
+        "visionOS에서 크래시"
+      ],
+      "summary": [
+        "The app closes immediately when opened on Apple Vision Pro.",
+        "Apple Vision Pro에서 앱을 열면 바로 종료된다는 버그 신고."
+      ],
+      "text": "The app closes immediately when opened on Apple Vision Pro.",
+      "topic": "reliability",
+      "url": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-chatgpt-14967768375",
+      "companyId": "chatgpt",
+      "company": "ChatGPT",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Just keeps getting better",
+      "titleI18n": [
+        "Just keeps getting better",
+        "계속 좋아지고 있어요"
+      ],
+      "summary": [
+        "Small business owner says ChatGPT has improved a lot in the past year and helps every day.",
+        "지난 한 해 동안 크게 좋아졌고 매일 사업을 돕는다는 소상공인 사용기."
+      ],
+      "text": "Small business owner says ChatGPT has improved a lot in the past year and helps every day.",
+      "topic": "value",
+      "url": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-chatgpt-14968234781",
+      "companyId": "chatgpt",
+      "company": "ChatGPT",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-12-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Al assistant has really hemp me fix my life with very important things",
+      "titleI18n": [
+        "Al assistant has really hemp me fix my life with very important things",
+        "AI 어시스턴트 덕에 삶의 중요한 일들을 해결했어요"
+      ],
+      "summary": [
+        "User says the assistant helped them feel more organised, more knowledgeable and better mentally.",
+        "어시스턴트 덕분에 더 정리되고 더 많이 알게 됐으며 기분도 나아졌다는 사용기."
+      ],
+      "text": "User says the assistant helped them feel more organised, more knowledgeable and better mentally.",
+      "topic": "value",
+      "url": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6448311069&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-gemini-14967998426",
+      "companyId": "gemini",
+      "company": "Google Gemini",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unreliable Information",
+      "titleI18n": [
+        "Unreliable Information",
+        "정보를 못 믿겠음"
+      ],
+      "summary": [
+        "A researcher says Gemini constantly invents facts and does not verify them, quoting the app admitting it fills gaps with plausible guesses.",
+        "연구자가 Gemini가 사실을 자꾸 지어내고 검증하지 않는다며, 스스로 추측으로 빈칸을 채운다고 한 말까지 인용한 리뷰."
+      ],
+      "text": "A researcher says Gemini constantly invents facts and does not verify them, quoting the app admitting it fills gaps with plausible guesses.",
+      "topic": "reliability",
+      "url": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-gemini-14968117085",
+      "companyId": "gemini",
+      "company": "Google Gemini",
+      "platform": "App Store",
+      "rating": 2,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Exporting results is DRAMATICALLY easier with Claude and Chatgpt (heck, even copilot).",
+      "titleI18n": [
+        "Exporting results is DRAMATICALLY easier with Claude and Chatgpt (heck, even copilot).",
+        "결과 내보내기는 Claude·ChatGPT 심지어 Copilot이 훨씬 쉬움"
+      ],
+      "summary": [
+        "User says Gemini will not export a PDF, a scrolling screenshot or a whole chat without caveats, pushing people into Google Docs or Gmail.",
+        "PDF·스크롤 캡처·대화 전체 내보내기가 안 되고 Google 문서·Gmail로 몰아간다는 불만."
+      ],
+      "text": "User says Gemini will not export a PDF, a scrolling screenshot or a whole chat without caveats, pushing people into Google Docs or Gmail.",
+      "topic": "other",
+      "url": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-gemini-14967959711",
+      "companyId": "gemini",
+      "company": "Google Gemini",
+      "platform": "App Store",
+      "rating": 1,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Live Sucks",
+      "titleI18n": [
+        "Live Sucks",
+        "라이브 모드 별로"
+      ],
+      "summary": [
+        "User cannot turn off the Live mode on an iPhone 16 Pro.",
+        "iPhone 16 Pro에서 라이브 모드를 끌 수 없다는 불만."
+      ],
+      "text": "User cannot turn off the Live mode on an iPhone 16 Pro.",
+      "topic": "reliability",
+      "url": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-gemini-14967947686",
+      "companyId": "gemini",
+      "company": "Google Gemini",
+      "platform": "App Store",
+      "rating": 2,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "2/5",
+      "titleI18n": [
+        "2/5",
+        "2/5"
+      ],
+      "summary": [
+        "Reviewer says they feel scammed because Gemini cannot make videos even with the Omni feature.",
+        "Omni 기능이 있어도 영상을 만들지 못해 속은 기분이라고 적은 2점 리뷰."
+      ],
+      "text": "Reviewer says they feel scammed because Gemini cannot make videos even with the Omni feature.",
+      "topic": "trust",
+      "url": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-gemini-14968117268",
+      "companyId": "gemini",
+      "company": "Google Gemini",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Wonderful!",
+      "titleI18n": [
+        "Wonderful!",
+        "훌륭해요!"
+      ],
+      "summary": [
+        "User describes Gemini as a personal assistant that knows everything, does not judge, and helps with interview prep and resumes.",
+        "모든 걸 알고 판단하지 않는 개인 비서 같다며 면접 준비와 이력서에 도움이 된다고 칭찬한 리뷰."
+      ],
+      "text": "User describes Gemini as a personal assistant that knows everything, does not judge, and helps with interview prep and resumes.",
+      "topic": "value",
+      "url": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-gemini-14967706579",
+      "companyId": "gemini",
+      "company": "Google Gemini",
+      "platform": "App Store",
+      "rating": 5,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "AI Rating",
+      "titleI18n": [
+        "AI Rating",
+        "AI 평가"
+      ],
+      "summary": [
+        "An engineer who has used ChatGPT, Copilot, Grok, DeepSeek and Claude says Gemini Pro for students is the most useful across varied tasks.",
+        "ChatGPT·Copilot·Grok·DeepSeek·Claude를 써 봤다는 엔지니어가 학생용 Gemini Pro가 가장 다재다능하다고 평가."
+      ],
+      "text": "An engineer who has used ChatGPT, Copilot, Grok, DeepSeek and Claude says Gemini Pro for students is the most useful across varied tasks.",
+      "topic": "value",
+      "url": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    },
+    {
+      "id": "as-gemini-14967969756",
+      "companyId": "gemini",
+      "company": "Google Gemini",
+      "platform": "App Store",
+      "rating": 4,
+      "date": "2026-12-27",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Fare",
+      "titleI18n": [
+        "Fare",
+        "괜찮음"
+      ],
+      "summary": [
+        "Reviewer says the free version is worth a try with generous limits apart from photo generation.",
+        "사진 생성만 빼면 무료 버전도 사용량이 넉넉해 써 볼 만하다는 4점 리뷰."
+      ],
+      "text": "Reviewer says the free version is worth a try with generous limits apart from photo generation.",
+      "topic": "pricing",
+      "url": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "listingUrl": "https://itunes.apple.com/us/review?id=6477489729&type=Purple%20Software",
+      "collectedAt": "2026-12-29"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "poke",
+      "company": "Poke (Interaction Co)",
+      "platform": "Product Hunt",
+      "rating": 4,
+      "reviewCount": 2,
+      "url": "https://www.producthunt.com/products/poke-by-interaction-co",
+      "collectedAt": "2026-12-29",
+      "notes": "Product Hunt listing (launched Jul 2025) shows 4.0 from 2 reviews and 248 followers; Poke has no App Store or Google Play app because it runs through Apple Messages, WhatsApp, Telegram and RCS (personalaiagents.io/poke). Reviews are from launch and fall outside the 2026 H2 window."
+    },
+    {
+      "companyId": "dot",
+      "company": "Dot (New Computer)",
+      "platform": "App Store (US)",
+      "rating": 4.72,
+      "reviewCount": 115,
+      "url": "https://apps.apple.com/us/app/dot-ai-personal-assistant/id6758647775",
+      "collectedAt": "2026-12-29",
+      "notes": "iTunes lookup API on 2026-12-29: averageUserRating 4.72173, userRatingCount 115, version 2.2.0 released 2026-06-03."
+    },
+    {
+      "companyId": "martin",
+      "company": "Martin",
+      "platform": "App Store (US)",
+      "rating": 4.24,
+      "reviewCount": 251,
+      "url": "https://apps.apple.com/us/app/martin-personal-assistant/id6453473083",
+      "collectedAt": "2026-12-29",
+      "notes": "iTunes lookup API on 2026-12-29: averageUserRating 4.23904, userRatingCount 251; last version 1.5.100 released 2026-01-01 (no update all year)."
+    },
+    {
+      "companyId": "ohai",
+      "company": "Ohai.ai",
+      "platform": "App Store (US)",
+      "rating": 4.38,
+      "reviewCount": 238,
+      "url": "https://apps.apple.com/us/app/ohai-ai-household-assistant/id6477802468",
+      "collectedAt": "2026-12-29",
+      "notes": "iTunes lookup API on 2026-12-29: averageUserRating 4.38235, userRatingCount 238, version 3.4.1 released 2026-11-05."
+    },
+    {
+      "companyId": "instinct",
+      "company": "Instinct",
+      "platform": "App Store (US)",
+      "rating": 4.1,
+      "reviewCount": 73,
+      "url": "https://apps.apple.com/us/app/instinct-personal-assistant/id6759595676",
+      "collectedAt": "2026-12-29",
+      "notes": "iTunes lookup API on 2026-12-29: averageUserRating 4.09589, userRatingCount 73; its App Store reviews begin 2026-12-17, the week its standalone app launched."
+    },
+    {
+      "companyId": "chatgpt",
+      "company": "ChatGPT",
+      "platform": "App Store (US)",
+      "rating": 4.82,
+      "reviewCount": 13564009,
+      "url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+      "collectedAt": "2026-12-29",
+      "notes": "iTunes lookup API on 2026-12-29: averageUserRating 4.82073, userRatingCount 13,564,009; used as the mass-market default assistant benchmark."
+    },
+    {
+      "companyId": "gemini",
+      "company": "Google Gemini",
+      "platform": "App Store (US)",
+      "rating": 4.74,
+      "reviewCount": 2626556,
+      "url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
+      "collectedAt": "2026-12-29",
+      "notes": "iTunes lookup API on 2026-12-29: averageUserRating 4.73763, userRatingCount 2,626,556; used as the mass-market default assistant benchmark."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-29",
+    "pages": [],
+    "counts": {
+      "dot": 1,
+      "martin": 1,
+      "ohai": 4,
+      "instinct": 10,
+      "chatgpt": 8,
+      "gemini": 7
+    }
+  },
+  "brandLogos": {
+    "poke": "",
+    "dot": "",
+    "martin": "",
+    "ohai": "",
+    "instinct": "",
+    "chatgpt": "",
+    "gemini": ""
+  },
+  "names": {
+    "act": "Act",
+    "poke": "Poke (Interaction Co)",
+    "dot": "Dot (New Computer)",
+    "martin": "Martin",
+    "ohai": "Ohai.ai",
+    "instinct": "Instinct",
+    "chatgpt": "ChatGPT",
+    "gemini": "Google Gemini"
+  },
+  "profiles": {
+    "act": {
+      "model": [
+        "AI assistant / AI messaging app",
+        "AI 어시스턴트 · AI 메시징 앱"
+      ],
+      "price": [
+        "From Free",
+        "시작가 Free"
+      ],
+      "priceUrl": "https://io.info/waitlist",
+      "difference": [
+        "Act is an AI company building proactive, AI-native applications for everyone; its first product is io, a free AI messaging app (on iMessage, WhatsApp and its own app) whose built-in assistant completes everyday tasks, currently in a limited-access beta via waitlist.",
+        "Act는 누구나 일상에서 쓸 수 있는 프로액티브 AI 네이티브 앱을 만드는 AI 기업이다. 첫 제품은 iMessage·WhatsApp·전용 앱에서 쓰는 무료 AI 메시징 앱 io로, 내장 AI 어시스턴트가 일상 업무를 끝까지 처리하며 현재 웨이트리스트 기반 제한적 베타 중이다."
+      ]
+    }
+  },
+  "ownId": "act"
+}

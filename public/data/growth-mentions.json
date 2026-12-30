@@ -1,0 +1,583 @@
+{
+  "checkedAt": "2026-12-29",
+  "contentPages": [
+    [
+      "About — \"Build applications for anyone to access intelligence well\"",
+      "회사 소개 — 누구나 지능을 제대로 쓰게 하는 앱",
+      "https://act.info/"
+    ],
+    [
+      "Application — our first application, an agent-first mobile communication app",
+      "애플리케이션 — 첫 제품, 에이전트 우선 모바일 커뮤니케이션 앱",
+      "https://act.info/application"
+    ],
+    [
+      "io — \"an intelligent messaging app that gets things done\"",
+      "io — \"일을 끝내주는 지능형 메시징 앱\"",
+      "https://io.info/"
+    ],
+    [
+      "Introducing IO — launch post, December 1, 2026",
+      "Introducing IO — 2026년 12월 1일 출시 글",
+      "https://io.info/news/introducing-io"
+    ],
+    [
+      "Join the waitlist — early access with a mobile number",
+      "웨이트리스트 — 휴대폰 번호로 얼리 액세스 신청",
+      "https://io.info/waitlist"
+    ],
+    [
+      "Join us — careers and open roles",
+      "채용 — 오픈 포지션",
+      "https://act.info/careers"
+    ],
+    [
+      "News — company news index",
+      "뉴스 — 회사 소식 목록",
+      "https://act.info/news"
+    ],
+    [
+      "io Privacy Policy — connected apps, AI assistant and data use",
+      "io 개인정보 처리방침 — 연결 앱, AI 어시스턴트, 데이터 이용",
+      "https://act.info/privacy"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Poke",
+      "price": "$19/mo",
+      "free": [
+        "Personal AI agent that lives in your text messages — proactive, private assistant \"right in your texts\".",
+        "문자함에 상주하는 개인 AI 에이전트. \"문자 안의\" 프로액티브 비서를 표방한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://poke.com/pricing",
+      "note": [
+        "Personal AI agent that lives in your text messages — proactive, private assistant \"right in your texts\".",
+        "문자함에 상주하는 개인 AI 에이전트. \"문자 안의\" 프로액티브 비서를 표방한다."
+      ]
+    },
+    {
+      "name": "Shortwave",
+      "price": "$30/seat/mo",
+      "free": [
+        "AI email assistant and client that organises, schedules, writes and searches your inbox with an agent.",
+        "AI 이메일 어시스턴트·클라이언트. 에이전트가 받은편지함을 정리·예약·작성·검색한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.shortwave.com/pricing/",
+      "note": [
+        "AI email assistant and client that organises, schedules, writes and searches your inbox with an agent.",
+        "AI 이메일 어시스턴트·클라이언트. 에이전트가 받은편지함을 정리·예약·작성·검색한다."
+      ]
+    },
+    {
+      "name": "Saner.AI",
+      "price": "$12/mo",
+      "free": [
+        "AI personal assistant that manages notes, emails and tasks automatically and tells you what to do first.",
+        "메모·이메일·할 일을 자동으로 정리하고 무엇을 먼저 할지 알려주는 AI 개인 비서."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.saner.ai/pricing",
+      "note": [
+        "AI personal assistant that manages notes, emails and tasks automatically and tells you what to do first.",
+        "메모·이메일·할 일을 자동으로 정리하고 무엇을 먼저 할지 알려주는 AI 개인 비서."
+      ]
+    },
+    {
+      "name": "Flowith",
+      "price": "—",
+      "free": [
+        "Canvas-based AI agent workspace (Flowith 3.0 / Muse) where users run agents to write, design, film and build in one place.",
+        "캔버스 기반 AI 에이전트 작업공간(Flowith 3.0·Muse). 한 화면에서 에이전트로 글·디자인·영상·빌드를 처리한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://flowith.io/pricing/",
+      "note": [
+        "Canvas-based AI agent workspace (Flowith 3.0 / Muse) where users run agents to write, design, film and build in one place.",
+        "캔버스 기반 AI 에이전트 작업공간(Flowith 3.0·Muse). 한 화면에서 에이전트로 글·디자인·영상·빌드를 처리한다."
+      ]
+    },
+    {
+      "name": "Lindy",
+      "price": "$49.99/mo",
+      "free": [
+        "\"Hire an AI employee\" — AI agents for inbox and calendar, outreach, calls and operations.",
+        "\"AI 직원을 고용하라\"는 AI 에이전트 플랫폼. 받은편지함·캘린더, 아웃리치, 통화, 운영 업무를 맡긴다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.lindy.ai/pricing",
+      "note": [
+        "\"Hire an AI employee\" — AI agents for inbox and calendar, outreach, calls and operations.",
+        "\"AI 직원을 고용하라\"는 AI 에이전트 플랫폼. 받은편지함·캘린더, 아웃리치, 통화, 운영 업무를 맡긴다."
+      ]
+    },
+    {
+      "name": "Motion",
+      "price": "$19/seat/mo",
+      "free": [
+        "AI-powered work superapp: AI task manager, auto-planning calendar, projects and meeting notes.",
+        "AI 업무 슈퍼앱. AI 할 일 관리, 자동 일정 캘린더, 프로젝트, 회의록을 한곳에 모은다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://usemotion.com/pricing",
+      "note": [
+        "AI-powered work superapp: AI task manager, auto-planning calendar, projects and meeting notes.",
+        "AI 업무 슈퍼앱. AI 할 일 관리, 자동 일정 캘린더, 프로젝트, 회의록을 한곳에 모은다."
+      ]
+    },
+    {
+      "name": "Taskade",
+      "price": "$6/mo",
+      "free": [
+        "AI agents, projects and workflow automation workspace; users build apps and agents on top of their tasks.",
+        "AI 에이전트·프로젝트·워크플로 자동화 작업공간. 할 일 위에 앱과 에이전트를 직접 만든다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.taskade.com/pricing",
+      "note": [
+        "AI agents, projects and workflow automation workspace; users build apps and agents on top of their tasks.",
+        "AI 에이전트·프로젝트·워크플로 자동화 작업공간. 할 일 위에 앱과 에이전트를 직접 만든다."
+      ]
+    },
+    {
+      "name": "Sesame",
+      "price": "—",
+      "free": [
+        "Voice-first AI assistants (iOS/Android, eyewear coming soon) that \"help you do more\" in everyday conversation.",
+        "음성 중심 AI 어시스턴트(iOS·안드로이드, 안경형 출시 예정). 일상 대화에서 일을 돕는 동반자를 표방한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://sesame.com/",
+      "note": [
+        "Voice-first AI assistants (iOS/Android, eyewear coming soon) that \"help you do more\" in everyday conversation.",
+        "음성 중심 AI 어시스턴트(iOS·안드로이드, 안경형 출시 예정). 일상 대화에서 일을 돕는 동반자를 표방한다."
+      ]
+    },
+    {
+      "name": "Simular",
+      "price": "$50/mo",
+      "free": [
+        "\"The autonomous computer company\" — Sai, a robosecretary that runs tasks on a cloud computer for multi-taskers.",
+        "\"자율 컴퓨터 회사\". 클라우드 컴퓨터 위에서 업무를 대신 처리하는 로보비서 Sai를 내세운다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://simular.ai/pricing",
+      "note": [
+        "\"The autonomous computer company\" — Sai, a robosecretary that runs tasks on a cloud computer for multi-taskers.",
+        "\"자율 컴퓨터 회사\". 클라우드 컴퓨터 위에서 업무를 대신 처리하는 로보비서 Sai를 내세운다."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Introducing IO",
+        "Introducing IO"
+      ],
+      "url": "https://io.info/news/introducing-io",
+      "note": [
+        "Act’s own launch post for IO, a free AI messaging application starting a limited-access beta through a waitlist.",
+        "Act가 IO를 공개한 공식 글. 무료 AI 메시징 앱으로 대기자 명단을 통한 제한적 베타로 시작한다고 밝힌다."
+      ]
+    },
+    {
+      "title": [
+        "Introducing IO (press release)",
+        "Introducing IO (press release)"
+      ],
+      "url": "https://www.prnewswire.com/news-releases/introducing-io-302953039.html",
+      "note": [
+        "Press release says IO starts in English with Spanish, French and German planned for early 2027 and invites waitlist sign-ups.",
+        "보도자료에 따르면 IO는 영어로 먼저 출시되고 스페인어·프랑스어·독일어가 2027년 초 예정이며 대기자 등록을 받는다."
+      ]
+    },
+    {
+      "title": [
+        "Act | LinkedIn",
+        "Act | LinkedIn"
+      ],
+      "url": "https://linkedin.com/company/act.info",
+      "note": [
+        "Company page shows about 21,000 followers and describes Act as founded in 2026 and an associate company of fintech group BJAK.",
+        "회사 페이지는 팔로워 약 2만 1천 명을 표시하며, 2026년 설립되고 핀테크 그룹 BJAK의 관계사라고 소개한다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn (Act)",
+      "url": "https://www.linkedin.com/company/act.info",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "LinkedIn (actai — link in act.info footer)",
+      "url": "https://www.linkedin.com/company/actai/",
+      "kind": [
+        "LinkedIn page linked from the website footer",
+        "웹사이트 하단에 링크된 링크드인 페이지"
+      ]
+    },
+    {
+      "name": "io website",
+      "url": "https://io.info/",
+      "kind": [
+        "Product site",
+        "제품 사이트"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Add a waitlist sign-up to the public site",
+        "공개 사이트에 웨이트리스트 가입 추가"
+      ],
+      "body": [
+        "Act's public pages present the mission and an Application page describing an agent-first mobile communication app, but the pages retrieved show no waitlist or sign-up form for interested users; the only public call to action is Join us for careers.",
+        "Act의 공개 페이지는 미션과 에이전트 중심 모바일 커뮤니케이션 앱을 소개하지만, 확인한 페이지에는 관심 사용자를 받을 웨이트리스트나 가입 양식이 없고 공개 행동 유도는 채용 지원뿐입니다."
+      ],
+      "hypothesis": [
+        "A single email field on the home page will capture demand from visitors who are not job seekers.",
+        "홈 화면에 이메일 칸 하나만 있어도 구직자가 아닌 방문자의 관심을 가입으로 받을 수 있습니다."
+      ],
+      "test": [
+        "A/B the home hero over 21 days or 3,000 sessions per arm: control keeps the current careers link, variant adds an email waitlist field.",
+        "홈 상단을 21일 또는 그룹당 3,000세션 동안 A/B 테스트합니다. 대조군은 현재 채용 링크 유지, 실험군은 이메일 웨이트리스트 칸 추가."
+      ],
+      "kpi": [
+        "Waitlist sign-ups per 1,000 sessions",
+        "1,000세션당 웨이트리스트 가입 수"
+      ],
+      "guardrail": [
+        "Career application clicks stay within 10% of control",
+        "채용 지원 클릭이 대조군 대비 10% 이내 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "cta",
+          "hero"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          0,
+          1
+        ],
+        "keywords": [
+          "proactive AI app",
+          "AI assistant without prompting",
+          "AI communication app"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Show a 60-second demo above the fold",
+        "첫 화면에 60초 데모 영상 배치"
+      ],
+      "body": [
+        "The Application page explains the agent-first communication app in text only; no public video or product walkthrough was seen on the pages retrieved, so visitors must imagine the experience.",
+        "Application 페이지는 에이전트 중심 커뮤니케이션 앱을 글로만 설명하고, 확인한 페이지에는 공개 영상이나 제품 시연이 없어 방문자가 경험을 상상해야 합니다."
+      ],
+      "hypothesis": [
+        "A short muted demo in the hero will raise time on page and waitlist conversion.",
+        "첫 화면에 음소거된 짧은 데모를 넣으면 체류 시간과 웨이트리스트 전환이 올라갑니다."
+      ],
+      "test": [
+        "A/B the Application page for 14 days: control text hero, variant hero with an autoplay-muted 60-second demo video.",
+        "Application 페이지를 14일간 A/B 테스트합니다. 대조군은 텍스트 우선, 실험군은 음소거 자동재생 60초 데모 영상 배치."
+      ],
+      "kpi": [
+        "Demo play rate and waitlist conversion by variant",
+        "변형별 데모 재생률과 웨이트리스트 전환율"
+      ],
+      "guardrail": [
+        "Largest Contentful Paint worsens by no more than 0.5 seconds",
+        "최대 콘텐츠 렌더링 시간 악화 0.5초 이내"
+      ],
+      "evidence": {
+        "audit": [
+          "hero-media",
+          "demo"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          1
+        ],
+        "keywords": [
+          "AI agent app demo",
+          "agent-first app",
+          "proactive assistant app"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Publish FAQ pages for prompt-free AI questions",
+        "프롬프트 없는 AI 질문용 FAQ 페이지 게시"
+      ],
+      "body": [
+        "The public site has four sections (About, Application, News, Join us) and the News page returned no items, so the everyday questions people ask about AI that organises email, notes and tasks have no landing page answering them.",
+        "공개 사이트는 About, Application, News, Join us 네 개 섹션뿐이고 News 페이지는 항목이 없다는 결과만 돌아왔습니다. 이메일·메모·할 일을 정리해 주는 AI에 대해 사람들이 하는 일상 질문을 받아 줄 랜딩 페이지가 없습니다."
+      ],
+      "hypothesis": [
+        "Short FAQ pages written in the site's own vocabulary will win search impressions and send qualified visitors to the waitlist.",
+        "사이트가 쓰는 표현으로 쓴 짧은 FAQ 페이지가 검색 노출을 얻고 알맞은 방문자를 웨이트리스트로 보낼 것입니다."
+      ],
+      "test": [
+        "Publish five FAQ pages and compare organic impressions, clicks and waitlist sign-ups for four weeks against five matched queries without a page.",
+        "FAQ 페이지 다섯 개를 게시하고 4주간 유기 노출·클릭·웨이트리스트 가입을, 페이지가 없는 대응 질의 다섯 개와 비교합니다."
+      ],
+      "kpi": [
+        "Organic clicks and waitlist sign-ups from FAQ pages",
+        "FAQ 페이지의 유기 클릭 수와 웨이트리스트 가입 수"
+      ],
+      "guardrail": [
+        "Bounce rate on FAQ pages no worse than the site median",
+        "FAQ 페이지 이탈률이 사이트 중앙값 이하"
+      ],
+      "evidence": {
+        "audit": [
+          "empty-news",
+          "seo-depth"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          0,
+          2
+        ],
+        "keywords": [
+          "AI that organizes email and tasks",
+          "proactive AI assistant no prompting",
+          "AI notes and calendar assistant"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Turn open roles into a public hiring page",
+        "채용 중인 역할을 공개 채용 페이지로"
+      ],
+      "body": [
+        "Act's job board returned 507 open postings across roles and locations, while the site's X (Twitter) and LinkedIn links read Coming soon, so hiring momentum and the product story are hard for candidates and visitors to see.",
+        "Act 채용 보드에는 여러 역할과 지역에 걸쳐 공고 507건이 열려 있지만, 사이트의 X와 LinkedIn 링크는 Coming soon 상태여서 채용 추진력과 제품 이야기를 지원자와 방문자가 보기 어렵습니다."
+      ],
+      "hypothesis": [
+        "A public page that explains the mission and links open roles will lift both career applications and waitlist sign-ups.",
+        "미션을 설명하고 열린 역할을 연결한 공개 페이지는 채용 지원과 웨이트리스트 가입을 함께 올릴 것입니다."
+      ],
+      "test": [
+        "A/B the Join us page for 21 days: control links straight to the job board, variant adds mission summary, team highlights and a waitlist option.",
+        "Join us 페이지를 21일간 A/B 테스트합니다. 대조군은 채용 보드로 바로 연결, 실험군은 미션 요약·팀 소개·웨이트리스트 선택지 추가."
+      ],
+      "kpi": [
+        "Career applications and waitlist sign-ups from the Join us page",
+        "Join us 페이지에서 발생한 채용 지원과 웨이트리스트 가입"
+      ],
+      "guardrail": [
+        "No drop in job board application completion rate",
+        "채용 보드 지원 완료율 하락 없음"
+      ],
+      "evidence": {
+        "audit": [
+          "careers",
+          "social-links"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          3
+        ],
+        "keywords": [
+          "Act careers",
+          "Act AI jobs",
+          "AI startup jobs Hong Kong"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Let waitlist members invite friends",
+        "웨이트리스트 회원 초대 기능 추가"
+      ],
+      "body": [
+        "There is no share or invite mechanism on the public pages retrieved, and Act's only social links read Coming soon, so a waitlist sign-up currently ends without giving the member a reason to bring anyone else.",
+        "확인한 공개 페이지에는 공유나 초대 장치가 없고 소셜 링크는 Coming soon 상태여서, 웨이트리스트 가입이 다른 사람을 데려올 이유 없이 끝납니다."
+      ],
+      "hypothesis": [
+        "A one-tap invite link with a small reward for both sides will lift sign-ups per visitor.",
+        "양쪽 모두에게 작은 혜택이 붙은 원터치 초대 링크는 방문자당 가입 수를 올릴 것입니다."
+      ],
+      "test": [
+        "A/B for 21 days: control shows a plain thanks page, variant shows a personal invite link and queue position; measure sign-ups attributed to invites.",
+        "21일간 A/B 테스트합니다. 대조군은 단순 감사 페이지, 실험군은 개인 초대 링크와 대기 순번 표시. 초대로 발생한 가입을 측정."
+      ],
+      "kpi": [
+        "Invite acceptance rate and sign-ups per invite",
+        "초대 수락률과 초대당 가입 수"
+      ],
+      "guardrail": [
+        "Spam complaints and duplicate sign-ups stay under 1% of invites",
+        "스팸 신고와 중복 가입이 초대의 1% 미만"
+      ],
+      "evidence": {
+        "audit": [
+          "referral",
+          "waitlist"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          0
+        ],
+        "keywords": [
+          "Act waitlist",
+          "Act invite",
+          "AI assistant early access"
+        ],
+        "competitors": false,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "\\bact\\b|act\\.info|act ai|act app"
+    },
+    {
+      "id": "category",
+      "name": [
+        "AI assistant category",
+        "AI 어시스턴트 카테고리"
+      ],
+      "color": "#7c5cbf",
+      "match": "ai assistant|ai agent|proactive ai|ai-native|personal ai"
+    },
+    {
+      "id": "communication",
+      "name": [
+        "Communication and messaging",
+        "커뮤니케이션·메시징"
+      ],
+      "color": "#2f7fbf",
+      "match": "ai messaging|ai chat app|communication app|agent-first|ai phone"
+    },
+    {
+      "id": "productivity",
+      "name": [
+        "Everyday productivity",
+        "일상 생산성"
+      ],
+      "color": "#b8742a",
+      "match": "ai email|ai notes|ai tasks|ai calendar|email assistant|task assistant|schedule assistant"
+    },
+    {
+      "id": "no-prompt",
+      "name": [
+        "Prompt-free AI",
+        "프롬프트 없는 AI"
+      ],
+      "color": "#8a4f7d",
+      "match": "without prompting|no prompt|prompt-free|zero prompt|minimal prompting|ai that organizes"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#6b7280",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "category",
+    "communication",
+    "productivity",
+    "no-prompt",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

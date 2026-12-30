@@ -1,0 +1,2600 @@
+{
+  "proposals": [
+    {
+      "id": "human-callback",
+      "topic": {
+        "en": "Human support",
+        "ko": "사람 응대"
+      },
+      "title": {
+        "en": "A real person, with a time promise",
+        "ko": "사람이 시간을 약속해 응답"
+      },
+      "problem": {
+        "en": "Support requests land on a bot that repeats itself and no person ever joins.",
+        "ko": "상담 요청이 같은 말만 반복하는 봇에 막혀 사람이 오지 않습니다."
+      },
+      "feature": {
+        "en": "One tap opens a ticket, promises a callback time and puts a named person on the chat.",
+        "ko": "한 번 누르면 티켓이 열리고 콜백 시간을 약속하며 담당자가 채팅에 붙습니다."
+      },
+      "how": [
+        {
+          "en": "The ticket shows a queue position and a concrete callback time.",
+          "ko": "티켓에 대기 순번과 구체적인 콜백 시간을 보여줍니다."
+        },
+        {
+          "en": "If the window is missed, the ticket moves up a tier and the desk is told.",
+          "ko": "약속 시간을 넘기면 티켓을 한 단계 올리고 데스크에 알립니다."
+        }
+      ],
+      "flow": {
+        "en": "Tap help → ticket with a time → a person replies",
+        "ko": "도움 누르기 → 시간이 적힌 티켓 → 사람 응답"
+      },
+      "success": {
+        "en": "Time to a human reply",
+        "ko": "사람 응답까지 걸린 시간"
+      },
+      "validation": {
+        "en": "4-week test on 50 tickets",
+        "ko": "티켓 50건 4주 시험"
+      },
+      "planTask": {
+        "id": "pm-human-callback",
+        "en": "Add a help button with a ticket, a time and a person",
+        "ko": "티켓·시간·담당자를 주는 도움 버튼",
+        "kind": "building",
+        "phase": 2,
+        "start": 4,
+        "end": 16,
+        "stepsEn": [
+          "Add a help button inside every io chat.",
+          "Show queue position and a callback time on the ticket.",
+          "Assign a named person to each ticket and chat.",
+          "Raise a ticket a tier when its promised time passes."
+        ],
+        "stepsKo": [
+          "모든 io 채팅 안에 도움 버튼을 넣습니다.",
+          "티켓에 대기 순번과 콜백 시간을 표시합니다.",
+          "티켓과 채팅마다 담당자를 지정합니다.",
+          "약속 시간이 지나면 티켓을 한 단계 올립니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Human callback promise",
+          "ko": "사람 콜백 약속"
+        },
+        "problem": {
+          "en": "Support ends in a bot that repeats itself.",
+          "ko": "상담이 같은 말만 반복하는 봇에서 끝납니다."
+        },
+        "opportunity": {
+          "en": "One press gives a ticket, a time and a named person.",
+          "ko": "한 번 누르면 티켓·시간·담당자가 정해집니다."
+        },
+        "detail": {
+          "en": "Users posted that support was only a bot repeating the same reply. With a help button that promises a time and a named person, they can reach someone real fast.",
+          "ko": "유저들은 상담 창구가 같은 답만 반복하는 봇뿐이라고 게시했습니다. 이에 따라, 담당자와 시간을 약속하는 도움 버튼 해결책을 통해 빠르게 사람의 도움을 받을 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-rocket.svg",
+      "competitors": [
+        {
+          "name": "OpenAI",
+          "domain": "openai.com",
+          "logo": ""
+        },
+        {
+          "name": "Perplexity",
+          "domain": "perplexity.ai",
+          "logo": ""
+        },
+        {
+          "name": "Anthropic",
+          "domain": "anthropic.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Human callback lead",
+            "ko": "사람 응대 담당"
+          },
+          "sub": {
+            "en": "a person, on time",
+            "ko": "제때 오는 사람"
+          },
+          "activity": {
+            "en": "Turns one tap on help into a ticket with a callback time and a named person on the chat.",
+            "ko": "도움 버튼 한 번으로 콜백 시간이 적힌 티켓과 채팅 담당자를 붙입니다."
+          }
+        },
+        "children": [
+          {
+            "id": "ticket",
+            "name": {
+              "en": "Ticket opener",
+              "ko": "티켓 열기"
+            },
+            "activity": {
+              "en": "Opens a ticket from inside the io chat with the screen attached.",
+              "ko": "io 채팅 안에서 현재 화면을 붙여 티켓을 엽니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "time-promise",
+            "name": {
+              "en": "Time promise",
+              "ko": "시간 약속"
+            },
+            "activity": {
+              "en": "Shows queue position and a concrete callback time.",
+              "ko": "대기 순번과 구체적인 콜백 시간을 보여줍니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "named-human",
+            "name": {
+              "en": "Named person",
+              "ko": "담당자 지정"
+            },
+            "activity": {
+              "en": "Puts one support person on the chat and in the ticket.",
+              "ko": "한 명의 담당자를 채팅과 티켓에 붙입니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "hours-guard",
+            "name": {
+              "en": "Hours guide",
+              "ko": "지원 시간 안내"
+            },
+            "activity": {
+              "en": "Tells the person when a human is online and books the next slot.",
+              "ko": "사람이 있는 시간을 알려주고 다음 시간을 잡습니다."
+            },
+            "icon": "agent"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Help button, ticket with a time and a named person on chat.",
+              "ko": "도움 버튼, 시간이 적힌 티켓, 채팅 담당자 지정."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Next 6 weeks",
+              "ko": "앞으로 6주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Callback starter set",
+              "ko": "콜백 기본 세트"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Help button that opens a ticket in io",
+                  "ko": "io 안에서 티켓을 여는 도움 버튼"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Queue position and a callback time",
+                  "ko": "대기 순번과 콜백 시간 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "A named person on every ticket and chat",
+                  "ko": "모든 티켓·채팅에 담당자 지정"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Phone callback instead of chat",
+                  "ko": "채팅 대신 전화 콜백"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Middle minutes from tapping help to a person's first reply.",
+              "ko": "도움 요청부터 사람의 첫 답장까지 중간 시간입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Under 10 minutes",
+              "ko": "10분 미만"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Time to a human reply",
+              "ko": "사람 응답 시간"
+            },
+            "cardDesc": {
+              "en": "Median, support hours",
+              "ko": "중간값, 지원 시간 기준"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "Middle reply inside 10 minutes",
+                  "ko": "절반 이상이 10분 안에 응답"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Counted only during posted support hours",
+                  "ko": "안내한 지원 시간만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Missed windows are reported weekly",
+                  "ko": "놓친 약속은 매주 보고합니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Four weeks of real tickets split into two callback windows.",
+              "ko": "4주 동안 실제 티켓을 두 콜백 시간으로 나눠 시험합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "4 weeks · 50 tickets",
+              "ko": "4주 · 티켓 50건"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Callback pilot",
+              "ko": "콜백 시험"
+            },
+            "cardDesc": {
+              "en": "10-minute vs 30-minute promise",
+              "ko": "10분 약속 대 30분 약속"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Split new tickets into two promise windows",
+                  "ko": "새 티켓을 두 약속 시간으로 나눕니다"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track the first human reply on every ticket",
+                  "ko": "티켓마다 첫 사람 응답을 기록합니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if 9 in 10 windows are met",
+                  "ko": "약속 10건 중 9건 지키면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Ticket volume outruns the team",
+              "ko": "티켓이 팀 인원을 넘어섬"
+            },
+            "fix": {
+              "en": "Promise a real window, never instantly.",
+              "ko": "즉시가 아닌 실제 가능한 시간을 약속합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Too many how-to tickets",
+              "ko": "사용법 질문까지 도움을 누름"
+            },
+            "fix": {
+              "en": "Show help answers before the ticket form.",
+              "ko": "티켓 전에 도움 답변을 먼저 보여줍니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "A person who taps help gets a ticket, a callback time and a named person instead of a bot loop.",
+          "ko": "도움을 누른 사람이 봇 대신 티켓, 콜백 시간, 담당자를 받습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Tap help in the chat",
+              "ko": "채팅에서 도움을 누릅니다"
+            },
+            "description": {
+              "en": "Inside any io chat the person taps help. A ticket opens with the chat screen and account details already attached.",
+              "ko": "io 채팅 안에서 도움을 누릅니다. 대화 화면과 계정 정보가 붙은 티켓이 열립니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Is a person online now?",
+              "ko": "지금 사람이 있나요?"
+            },
+            "description": {
+              "en": "Yes: a queue position and callback time appear and a named person joins the chat. No: the ticket shows the next open window in writing.",
+              "ko": "예: 대기 순번과 콜백 시간이 뜨고 담당자가 채팅에 합류합니다. 아니오: 티켓에 다음 가능한 시간을 적어 줍니다."
+            }
+          },
+          {
+            "title": {
+              "en": "A person replies on time",
+              "ko": "사람이 제때 답합니다"
+            },
+            "description": {
+              "en": "The named person replies, the ticket records the first human reply time, and any missed window lifts the ticket a tier and tells the desk.",
+              "ko": "담당자가 답하면 티켓에 첫 사람 응답 시간이 기록됩니다. 약속을 넘기면 티켓이 한 단계 올라가고 데스크에 알립니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Tap help",
+              "ko": "도움 누르기"
+            },
+            "note": {
+              "en": "Inside io chat",
+              "ko": "io 채팅 안에서"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Person online?",
+              "ko": "사람 있나요?"
+            },
+            "note": {
+              "en": "Support hours",
+              "ko": "지원 시간 확인"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "ticket",
+            "type": "page",
+            "label": {
+              "en": "Timed ticket",
+              "ko": "시간 표시 티켓"
+            },
+            "note": {
+              "en": "Queue and callback",
+              "ko": "순번과 콜백 시간"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "offline",
+            "type": "page",
+            "label": {
+              "en": "Next window",
+              "ko": "다음 가능 시간"
+            },
+            "note": {
+              "en": "Written on ticket",
+              "ko": "티켓에 기록"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "pick",
+            "type": "action",
+            "label": {
+              "en": "Pick a time",
+              "ko": "시간 선택"
+            },
+            "note": {
+              "en": "One tap",
+              "ko": "한 번 누르기"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "human",
+            "type": "action",
+            "label": {
+              "en": "Person replies",
+              "ko": "담당자 응답"
+            },
+            "note": {
+              "en": "Named on ticket",
+              "ko": "티켓에 이름 표시"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "queue",
+            "type": "automation",
+            "label": {
+              "en": "Queue watch",
+              "ko": "대기열 감시"
+            },
+            "note": {
+              "en": "Alerts the desk",
+              "ko": "데스크에 알림"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "ticket",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "offline",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "offline",
+            "to": "pick"
+          },
+          {
+            "from": "pick",
+            "to": "human"
+          },
+          {
+            "from": "human",
+            "to": "ticket",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "pick",
+            "to": "queue",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Time to a human reply",
+            "ko": "사람 응답까지 걸린 시간"
+          },
+          "activity": {
+            "en": "Middle minutes from help tap to a person's first reply.",
+            "ko": "도움 요청부터 사람의 첫 답장까지 중간 시간입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-tickets",
+            "name": {
+              "en": "Tickets opened",
+              "ko": "열린 티켓"
+            },
+            "activity": {
+              "en": "How many tickets the help button opens each week.",
+              "ko": "도움 버튼으로 열린 티켓을 매주 셉니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "tr-missed",
+            "name": {
+              "en": "Missed windows",
+              "ko": "놓친 약속"
+            },
+            "activity": {
+              "en": "Tickets that passed their promised callback time.",
+              "ko": "약속한 콜백 시간을 넘긴 티켓입니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "A/B window length",
+              "ko": "약속 시간 A/B"
+            },
+            "activity": {
+              "en": "Tests a 10-minute promise against a 30-minute promise.",
+              "ko": "10분 약속과 30분 약속을 나눠 시험합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-slack",
+            "name": {
+              "en": "Desk alerts",
+              "ko": "데스크 알림"
+            },
+            "activity": {
+              "en": "Posts every missed window to the support channel.",
+              "ko": "놓친 약속을 지원 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "request-timeline",
+      "topic": {
+        "en": "Request tracking",
+        "ko": "요청 추적"
+      },
+      "title": {
+        "en": "A ticket that shows who owns it",
+        "ko": "담당자가 보이는 요청 티켓"
+      },
+      "problem": {
+        "en": "A request with no owner and no history comes back as the same bot reply.",
+        "ko": "주인도 기록도 없는 요청은 결국 같은 봇 답변으로 돌아옵니다."
+      },
+      "feature": {
+        "en": "Every request gets a named owner, a visible timeline and the time of the next update.",
+        "ko": "모든 요청에 담당자, 눈에 보이는 진행표, 다음 안내 시각이 붙습니다."
+      },
+      "how": [
+        {
+          "en": "The timeline lists what is done, what is next and who is on it.",
+          "ko": "진행표에 끝난 일, 다음 일, 담당자를 적습니다."
+        },
+        {
+          "en": "When the update time passes, the owner is nudged and the person sees it.",
+          "ko": "안내 시각이 지나면 담당자에게 알리고 사용자도 그 사실을 봅니다."
+        }
+      ],
+      "flow": {
+        "en": "Send a request → owner and steps shown → update at the promised time",
+        "ko": "요청 보내기 → 담당자·단계 표시 → 약속한 시각에 안내"
+      },
+      "success": {
+        "en": "Requests with an owner",
+        "ko": "담당자가 정해진 요청"
+      },
+      "validation": {
+        "en": "4-week test on 80 requests",
+        "ko": "요청 80건 4주 시험"
+      },
+      "planTask": {
+        "id": "pm-request-timeline",
+        "en": "Give every request an owner and a visible timeline",
+        "ko": "모든 요청에 담당자와 보이는 진행표 붙이기",
+        "kind": "building",
+        "phase": 2,
+        "start": 6,
+        "end": 20,
+        "stepsEn": [
+          "Create a ticket for every request a person sends to support.",
+          "Assign one named owner and write the next step and its time.",
+          "Show the timeline in the same io chat where the request began.",
+          "Nudge the owner when the promised update time passes."
+        ],
+        "stepsKo": [
+          "사람이 지원에 보낸 요청마다 티켓을 만듭니다.",
+          "담당자 한 명을 정하고 다음 단계와 시각을 적습니다.",
+          "요청이 시작된 같은 io 채팅에 진행표를 보여줍니다.",
+          "안내 시각이 지나면 담당자에게 재촉 알림을 보냅니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "A request with an owner",
+          "ko": "담당자가 있는 요청"
+        },
+        "problem": {
+          "en": "Requests bounce back as the same bot reply with no owner.",
+          "ko": "요청이 담당자 없이 같은 봇 답변으로 되돌아옵니다."
+        },
+        "opportunity": {
+          "en": "A ticket shows the owner, the steps and the next update.",
+          "ko": "티켓이 담당자, 단계, 다음 안내를 보여줍니다."
+        },
+        "detail": {
+          "en": "Users posted that support kept sending the same copy-pasted reply. With a ticket that names an owner and a next update, they can follow progress without asking.",
+          "ko": "유저들은 지원 창구에 문의하면 같은 답만 반복해서 받았다고 게시했습니다. 이에 따라, 담당자와 다음 안내 시각을 적은 티켓 해결책을 통해 다시 묻지 않고 진행 상황을 볼 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-checklist.svg",
+      "competitors": [
+        {
+          "name": "Perplexity",
+          "domain": "perplexity.ai",
+          "logo": ""
+        },
+        {
+          "name": "Anthropic",
+          "domain": "anthropic.com",
+          "logo": ""
+        },
+        {
+          "name": "OpenAI",
+          "domain": "openai.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Request timeline lead",
+            "ko": "요청 진행표 담당"
+          },
+          "sub": {
+            "en": "one owner, visible steps",
+            "ko": "한 명의 담당자와 단계"
+          },
+          "activity": {
+            "en": "Gives every request a named owner and a timeline the person can reopen any time.",
+            "ko": "모든 요청에 담당자를 정하고 언제든 다시 볼 수 있는 진행표를 붙입니다."
+          }
+        },
+        "children": [
+          {
+            "id": "owner",
+            "name": {
+              "en": "Owner assigner",
+              "ko": "담당자 지정"
+            },
+            "activity": {
+              "en": "Picks one named person and records who owns the request.",
+              "ko": "담당자 한 명을 정해 누가 맡았는지 기록합니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "steps",
+            "name": {
+              "en": "Step board",
+              "ko": "단계 판"
+            },
+            "activity": {
+              "en": "Writes the steps done, the next step and its time.",
+              "ko": "끝난 단계, 다음 단계와 시각을 적습니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "nudge",
+            "name": {
+              "en": "Update nudge",
+              "ko": "안내 재촉"
+            },
+            "activity": {
+              "en": "Asks the owner for the next update when the time passes.",
+              "ko": "안내 시각이 지나면 담당자에게 다음 안내를 요청합니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "assistant",
+            "name": {
+              "en": "Status writer",
+              "ko": "상태 안내"
+            },
+            "activity": {
+              "en": "The assistant answers status questions from the timeline.",
+              "ko": "비서가 진행표를 보고 현황 질문에 답합니다."
+            },
+            "icon": "agent"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Owner, visible steps and an update time on every ticket.",
+              "ko": "티켓마다 담당자, 보이는 단계, 안내 시각."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Next 6 weeks",
+              "ko": "앞으로 6주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Timeline starter set",
+              "ko": "진행표 기본 세트"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One named owner on every request",
+                  "ko": "모든 요청에 담당자 한 명"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Steps done, next step and its time",
+                  "ko": "끝난 단계, 다음 단계와 시각"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "The timeline opens in the same io chat",
+                  "ko": "같은 io 채팅에서 진행표 열기"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Shared tickets with a partner team",
+                  "ko": "협업 팀과 티켓 공유"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of requests that name an owner within an hour.",
+              "ko": "1시간 안에 담당자가 정해진 요청 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "9 in 10 requests",
+              "ko": "요청의 9할"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Owned requests",
+              "ko": "담당자 있는 요청"
+            },
+            "cardDesc": {
+              "en": "Owner named in an hour",
+              "ko": "1시간 내 담당자 지정"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "9 in 10 requests name an owner in an hour",
+                  "ko": "1시간 내 담당자가 정해진 요청 9할"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Only a person can be named as owner",
+                  "ko": "담당자는 사람만 지정할 수 있습니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Repeat questions per ticket are watched",
+                  "ko": "티켓별 재문의 횟수를 함께 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Four weeks of new requests, half with a timed update promise.",
+              "ko": "4주 동안 새 요청의 절반에만 안내 시각을 약속해 시험합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "4 weeks · 80 requests",
+              "ko": "4주 · 요청 80건"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Timeline pilot",
+              "ko": "진행표 시험"
+            },
+            "cardDesc": {
+              "en": "Timed update vs plain reply",
+              "ko": "시각 안내 대 일반 답변"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Show the timeline on half the tickets",
+                  "ko": "티켓 절반에만 진행표를 보여줍니다"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Count repeat questions per ticket",
+                  "ko": "티켓별로 다시 묻는 횟수를 셉니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if repeat questions drop by half",
+                  "ko": "재문의가 절반으로 줄면 출시합니다"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Owners forget to post updates",
+              "ko": "담당자가 안내를 잊음"
+            },
+            "fix": {
+              "en": "Nudge the owner before the time passes.",
+              "ko": "시각이 지나기 전에 담당자에게 알립니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Timelines read like robot logs",
+              "ko": "진행표가 기계 로그처럼 읽힘"
+            },
+            "fix": {
+              "en": "Write each step in one plain sentence.",
+              "ko": "각 단계를 쉬운 문장 하나로 씁니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "A person who sent a request sees who owns it, what is done and when the next update comes.",
+          "ko": "요청을 보낸 사람이 담당자, 끝난 일, 다음 안내 시각을 직접 볼 수 있습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Send a request from io",
+              "ko": "io에서 요청을 보냅니다"
+            },
+            "description": {
+              "en": "The person sends a request in the io chat where the problem came up. A ticket opens with the chat attached.",
+              "ko": "문제가 생긴 io 채팅에서 요청을 보냅니다. 대화가 붙은 티켓이 열립니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Is there an owner?",
+              "ko": "담당자가 있나요?"
+            },
+            "description": {
+              "en": "If a person is named, the timeline appears with the steps done, the next step and its time. If not, the ticket waits at the desk until one is assigned.",
+              "ko": "담당자가 정해져 있으면 끝난 단계, 다음 단계와 시각이 담긴 진행표가 뜹니다. 없으면 담당자가 정해질 때까지 데스크에서 기다립니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Owner, steps and an update on time",
+              "ko": "담당자, 단계, 제때 오는 안내"
+            },
+            "description": {
+              "en": "The desk assigns one owner, who writes the next update time. When that time passes a nudge goes out, and the status is posted back into the timeline.",
+              "ko": "데스크가 담당자 한 명을 정하고 담당자가 다음 안내 시각을 적습니다. 시각이 지나면 재촉이 가고, 현황이 다시 진행표에 올라갑니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Request sent",
+              "ko": "요청 보내기"
+            },
+            "note": {
+              "en": "From io chat",
+              "ko": "io 채팅에서"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Owner named?",
+              "ko": "담당자 있나요?"
+            },
+            "note": {
+              "en": "A person owns it",
+              "ko": "사람이 맡았는지"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "progress",
+            "type": "page",
+            "label": {
+              "en": "Live timeline",
+              "ko": "진행표"
+            },
+            "note": {
+              "en": "Step and next update",
+              "ko": "단계·다음 안내"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "waiting",
+            "type": "page",
+            "label": {
+              "en": "At the desk",
+              "ko": "데스크 대기"
+            },
+            "note": {
+              "en": "No owner yet",
+              "ko": "아직 담당자 없음"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "assign",
+            "type": "action",
+            "label": {
+              "en": "Assign owner",
+              "ko": "담당자 지정"
+            },
+            "note": {
+              "en": "Within an hour",
+              "ko": "1시간 안에"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "update",
+            "type": "action",
+            "label": {
+              "en": "Post next update",
+              "ko": "다음 안내"
+            },
+            "note": {
+              "en": "Step and time",
+              "ko": "단계와 시각"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "stale",
+            "type": "automation",
+            "label": {
+              "en": "Stale check",
+              "ko": "지연 점검"
+            },
+            "note": {
+              "en": "Flags quiet tickets",
+              "ko": "조용한 티켓 표시"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "progress",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "waiting",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "waiting",
+            "to": "assign"
+          },
+          {
+            "from": "assign",
+            "to": "update"
+          },
+          {
+            "from": "update",
+            "to": "progress",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "assign",
+            "to": "stale",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Requests with a named owner",
+            "ko": "담당자가 정해진 요청"
+          },
+          "activity": {
+            "en": "Share of requests that name an owner within an hour.",
+            "ko": "1시간 안에 담당자가 정해진 요청 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-open",
+            "name": {
+              "en": "Requests opened",
+              "ko": "열린 요청"
+            },
+            "activity": {
+              "en": "Support requests a person sends each week.",
+              "ko": "매주 사람이 보낸 지원 요청 수입니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "tr-late",
+            "name": {
+              "en": "Late updates",
+              "ko": "늦은 안내"
+            },
+            "activity": {
+              "en": "Tickets whose promised update time passed.",
+              "ko": "약속한 안내 시각을 넘긴 티켓입니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "A/B update wording",
+              "ko": "안내 문구 A/B"
+            },
+            "activity": {
+              "en": "Tests a time-stamped update against a plain one.",
+              "ko": "시각이 적힌 안내와 일반 안내를 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-notion",
+            "name": {
+              "en": "Ticket board sync",
+              "ko": "티켓 판 동기화"
+            },
+            "activity": {
+              "en": "Copies each ticket into the shared board in Notion.",
+              "ko": "각 티켓을 노션의 공유 판에 복사합니다."
+            },
+            "integration": "notion"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lock-explainer",
+      "topic": {
+        "en": "Account clarity",
+        "ko": "계정 안내"
+      },
+      "title": {
+        "en": "Say why an account was locked",
+        "ko": "계정이 잠긴 이유를 알리고 재검토"
+      },
+      "problem": {
+        "en": "An account is locked with no reason, so the owner cannot fix it or ask why.",
+        "ko": "계정이 이유 없이 잠겨 본인이 고치거나 이유를 물을 수도 없습니다."
+      },
+      "feature": {
+        "en": "One plain sentence explains the lock, and a one-tap review sends the case to a person.",
+        "ko": "잠긴 이유를 쉬운 문장 하나로 설명하고, 버튼 한 번으로 담당자에게 재검토를 맡깁니다."
+      },
+      "how": [
+        {
+          "en": "Each lock records the rule and the sign-in or payment that triggered it.",
+          "ko": "잠금마다 걸린 규칙과 이를 촉발한 로그인·결제를 기록합니다."
+        },
+        {
+          "en": "If no clear reason is on record, the lock waits for a person before it holds.",
+          "ko": "이유가 분명하지 않으면 사람이 확인할 때까지 잠그지 않습니다."
+        }
+      ],
+      "flow": {
+        "en": "Account limited → plain reason → ask for review → answer in 24 hours",
+        "ko": "계정 제한 → 쉬운 이유 → 재검토 → 하루 안에 답"
+      },
+      "success": {
+        "en": "Explained locks",
+        "ko": "쉬운 말로 설명된 잠금"
+      },
+      "validation": {
+        "en": "4-week test on 40 locks",
+        "ko": "잠금 40건 4주 시험"
+      },
+      "planTask": {
+        "id": "pm-lock-explainer",
+        "en": "Explain every account lock and open a review button",
+        "ko": "모든 계정 잠금을 설명하고 재검토 버튼 열기",
+        "kind": "building",
+        "phase": 1,
+        "start": 6,
+        "end": 18,
+        "stepsEn": [
+          "Record the rule and the event behind every account lock.",
+          "Write the reason in one plain sentence in the chat.",
+          "Add a review button that sends the case to a named person.",
+          "Answer every review within one working day."
+        ],
+        "stepsKo": [
+          "모든 계정 잠금에 걸린 규칙과 사건을 기록합니다.",
+          "채팅에서 이유를 쉬운 문장 하나로 설명합니다.",
+          "담당자에게 사건을 보내는 재검토 버튼을 넣습니다.",
+          "모든 재검토에 하루 안에 답합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "A reason for every lock",
+          "ko": "잠금마다 붙는 이유"
+        },
+        "problem": {
+          "en": "A locked account gives no reason and no way to ask.",
+          "ko": "잠긴 계정은 이유도, 물어볼 길도 주지 않습니다."
+        },
+        "opportunity": {
+          "en": "One sentence explains a lock; one button asks for review.",
+          "ko": "한 문장으로 이유를 알리고 버튼으로 재검토를 요청합니다."
+        },
+        "detail": {
+          "en": "Users posted that a new Wi-Fi connection locked a paid account with no warning. With a plain reason and a review button, they can fix it or ask a person.",
+          "ko": "유료 사용자는 새 와이파이에 연결했을 뿐인데 경고 없이 계정이 잠겼다고 게시했습니다. 이에 따라, 쉬운 이유와 재검토 버튼 해결책을 통해 직접 고치거나 사람에게 확인을 요청할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "OpenAI",
+          "domain": "openai.com",
+          "logo": ""
+        },
+        {
+          "name": "Anthropic",
+          "domain": "anthropic.com",
+          "logo": ""
+        },
+        {
+          "name": "Google",
+          "domain": "google.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Lock explainer lead",
+            "ko": "잠금 설명 담당"
+          },
+          "sub": {
+            "en": "a reason and a second look",
+            "ko": "이유와 다시 볼 기회"
+          },
+          "activity": {
+            "en": "Writes one plain sentence for every access limit and opens a one-tap review with a person.",
+            "ko": "모든 접근 제한에 쉬운 문장 하나를 쓰고 사람이 보는 재검토 버튼을 붙입니다."
+          }
+        },
+        "children": [
+          {
+            "id": "rule",
+            "name": {
+              "en": "Rule reader",
+              "ko": "규칙 확인"
+            },
+            "activity": {
+              "en": "Finds the rule and the sign-in event behind the limit.",
+              "ko": "제한에 걸린 규칙과 로그인 사건을 찾습니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "note",
+            "name": {
+              "en": "Reason note",
+              "ko": "이유 문장"
+            },
+            "activity": {
+              "en": "Writes the reason in one sentence a person can act on.",
+              "ko": "사람이 바로 대응할 수 있는 문장 하나로 이유를 씁니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "review",
+            "name": {
+              "en": "Review button",
+              "ko": "재검토 버튼"
+            },
+            "activity": {
+              "en": "Sends the case to a person with all the context attached.",
+              "ko": "모든 맥락을 붙여 담당자에게 사건을 보냅니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "audit",
+            "name": {
+              "en": "Reason audit",
+              "ko": "이유 점검"
+            },
+            "activity": {
+              "en": "The assistant flags limits that have no clear reason to give.",
+              "ko": "비서가 설명할 이유가 없는 제한을 표시합니다."
+            },
+            "icon": "agent"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "A one-sentence reason and a review button on every lock.",
+              "ko": "잠금마다 한 문장 이유와 재검토 버튼을 붙입니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Next 6 weeks",
+              "ko": "앞으로 6주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Lock explainer set",
+              "ko": "잠금 설명 세트"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One plain reason sentence on every lock",
+                  "ko": "잠금마다 쉬운 이유 문장 하나"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Review button that reaches a person",
+                  "ko": "사람에게 닿는 재검토 버튼"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Answer to every review in one working day",
+                  "ko": "모든 재검토에 하루 안에 답하기"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Self-serve fix steps for common locks",
+                  "ko": "잦은 잠금에 대한 자가 해결 안내"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of locks that show a one-sentence reason.",
+              "ko": "한 문장 이유가 붙은 잠금의 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "Every lock",
+              "ko": "모든 잠금"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Explained locks",
+              "ko": "설명된 잠금"
+            },
+            "cardDesc": {
+              "en": "Reason shown at lock time",
+              "ko": "잠금 시점에 이유 표시"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "All locks carry a reason a person can act on",
+                  "ko": "모든 잠금에 대응 가능한 이유 붙이기"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "A lock with no reason is lifted for review",
+                  "ko": "이유 없는 잠금은 검토 전 해제합니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Reviews upheld are read each month",
+                  "ko": "재검토에서 유지된 비율을 매달 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Four weeks of real locks, half with a reason and a button.",
+              "ko": "4주 동안 실제 잠금의 절반에만 이유와 재검토 버튼을 붙입니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "4 weeks · 40 locks",
+              "ko": "4주 · 잠금 40건"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Reason pilot",
+              "ko": "이유 안내 시험"
+            },
+            "cardDesc": {
+              "en": "Reason on vs reason off",
+              "ko": "이유 표시 켬 대 끔"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Show the reason on half the locks",
+                  "ko": "잠금 절반에만 이유를 보여줍니다"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track review taps and time to answer",
+                  "ko": "재검토 클릭과 답변 시간을 기록합니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if 9 in 10 reviews get an answer",
+                  "ko": "재검토 10건 중 9건 답하면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "A reason teaches people to game it",
+              "ko": "이유를 알려주면 우회법을 익힘"
+            },
+            "fix": {
+              "en": "Describe the rule, not the exact triggers.",
+              "ko": "정확한 감지 조건 대신 규칙을 설명합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Review queue backs up",
+              "ko": "재검토 대기가 밀림"
+            },
+            "fix": {
+              "en": "Show the answer time and keep one queue.",
+              "ko": "답변 시간을 보여주고 대기열을 하나로 둡니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "A locked account sees why in one sentence and can ask a person to look again with one tap.",
+          "ko": "잠긴 계정이 한 문장으로 이유를 보고, 버튼 한 번으로 사람에게 재검토를 요청합니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "An account is limited",
+              "ko": "계정이 제한됩니다"
+            },
+            "description": {
+              "en": "A sign-in, payment or rule trips a limit. The person sees the limit in the io chat instead of a silent block.",
+              "ko": "로그인·결제·규칙이 제한을 걸면 사용자는 아무 설명 없이 막히는 대신 io 채팅에서 제한을 안내받습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Is there a reason on record?",
+              "ko": "기록된 이유가 있나요?"
+            },
+            "description": {
+              "en": "If the rule and the event are on record, one plain sentence explains the lock. If not, the case is not held against the person and goes straight to a review.",
+              "ko": "규칙과 사건이 기록돼 있으면 쉬운 문장 하나로 잠금을 설명합니다. 없으면 불리하게 잡아두지 않고 바로 재검토로 보냅니다."
+            }
+          },
+          {
+            "title": {
+              "en": "A person reviews and answers",
+              "ko": "사람이 검토하고 답합니다"
+            },
+            "description": {
+              "en": "The person taps review, a named reviewer checks the case and answers within one working day. A reason audit flags any lock that had nothing to tell.",
+              "ko": "사용자가 재검토를 누르면 담당자가 사건을 확인해 하루 안에 답합니다. 이유 점검 작업이 설명할 것이 없던 잠금을 표시합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Account limited",
+              "ko": "계정 제한"
+            },
+            "note": {
+              "en": "Sign-in or payment",
+              "ko": "로그인·결제"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Reason on file?",
+              "ko": "기록된 이유?"
+            },
+            "note": {
+              "en": "Rule and evidence",
+              "ko": "규칙과 근거"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "reason",
+            "type": "page",
+            "label": {
+              "en": "Plain reason",
+              "ko": "쉬운 이유"
+            },
+            "note": {
+              "en": "One sentence",
+              "ko": "문장 하나"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "vague",
+            "type": "page",
+            "label": {
+              "en": "No clear reason",
+              "ko": "이유 불분명"
+            },
+            "note": {
+              "en": "Locked by a rule",
+              "ko": "규칙에 걸림"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "ask",
+            "type": "action",
+            "label": {
+              "en": "Tap review",
+              "ko": "재검토 누르기"
+            },
+            "note": {
+              "en": "ToOne person",
+              "ko": "한 사람에게"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "answer",
+            "type": "action",
+            "label": {
+              "en": "Answer in a day",
+              "ko": "하루 안에 답"
+            },
+            "note": {
+              "en": "Kept or lifted",
+              "ko": "유지 또는 해제"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "audit",
+            "type": "automation",
+            "label": {
+              "en": "Reason audit",
+              "ko": "이유 점검"
+            },
+            "note": {
+              "en": "Flags vague locks",
+              "ko": "설명 없는 잠금 표시"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "reason",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "vague",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "vague",
+            "to": "ask"
+          },
+          {
+            "from": "ask",
+            "to": "answer"
+          },
+          {
+            "from": "answer",
+            "to": "reason",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "ask",
+            "to": "audit",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Locks explained in plain words",
+            "ko": "쉬운 말로 설명된 잠금"
+          },
+          "activity": {
+            "en": "Share of locks that show a one-sentence reason.",
+            "ko": "한 문장 이유가 붙은 잠금의 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-locks",
+            "name": {
+              "en": "Locks issued",
+              "ko": "발생한 잠금"
+            },
+            "activity": {
+              "en": "Account limits raised each week.",
+              "ko": "매주 발생한 계정 제한 수입니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "tr-reviews",
+            "name": {
+              "en": "Reviews asked",
+              "ko": "재검토 요청"
+            },
+            "activity": {
+              "en": "People who tapped the review button.",
+              "ko": "재검토 버튼을 누른 사람 수입니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "A/B reason length",
+              "ko": "이유 길이 A/B"
+            },
+            "activity": {
+              "en": "Tests one sentence against a short checklist.",
+              "ko": "한 문장과 짧은 점검표를 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-ph",
+            "name": {
+              "en": "Review funnel events",
+              "ko": "재검토 깔때기"
+            },
+            "activity": {
+              "en": "Sends reason views and review taps to analytics.",
+              "ko": "이유 조회와 재검토 클릭을 분석 도구로 보냅니다."
+            },
+            "integration": "posthog"
+          }
+        ]
+      }
+    },
+    {
+      "id": "was-this-you",
+      "topic": {
+        "en": "Sign-in check",
+        "ko": "로그인 확인"
+      },
+      "title": {
+        "en": "Ask 'was this you?' before a lock",
+        "ko": "잠그기 전에 본인인지 먼저 묻기"
+      },
+      "problem": {
+        "en": "A sign-in from a new place locks a real owner out before anyone asks them.",
+        "ko": "새 장소에서 로그인했다는 이유로 본인에게 묻기도 전에 계정이 잠깁니다."
+      },
+      "feature": {
+        "en": "One yes-or-no card on the phone confirms an unusual sign-in and lifts the lock on the spot.",
+        "ko": "낯선 로그인 때 휴대폰으로 예·아니오 카드를 보내 본인이면 바로 잠금을 풉니다."
+      },
+      "how": [
+        {
+          "en": "IO shows the place, the phone and the time of the sign-in in one question.",
+          "ko": "IO가 로그인 장소, 기기, 시각을 한 질문에 담아 보여줍니다."
+        },
+        {
+          "en": "Answering yes opens the account; answering no signs out every other device.",
+          "ko": "예면 계정이 열리고, 아니오면 다른 기기를 모두 로그아웃합니다."
+        }
+      ],
+      "flow": {
+        "en": "New sign-in → 'was this you?' → tap yes → chat opens",
+        "ko": "새 로그인 → 본인 맞나요? → 예 누르기 → 채팅 열림"
+      },
+      "success": {
+        "en": "Locks lifted by one tap",
+        "ko": "한 번에 풀린 잠금"
+      },
+      "validation": {
+        "en": "3-week test on new sign-ins",
+        "ko": "새 로그인 3주 시험"
+      },
+      "planTask": {
+        "id": "pm-was-this-you",
+        "en": "Ask 'was this you?' before a new sign-in is locked",
+        "ko": "새 로그인을 잠그기 전에 본인인지 묻기",
+        "kind": "building",
+        "phase": 0,
+        "start": 4,
+        "end": 16,
+        "stepsEn": [
+          "Watch for sign-ins from a new device, network or city.",
+          "Send one card asking was this you with place and time.",
+          "Lift the lock when the owner taps yes on their phone.",
+          "Sign out other devices and guide a reset when they tap no."
+        ],
+        "stepsKo": [
+          "새 기기·네트워크·도시에서 오는 로그인을 지켜봅니다.",
+          "장소와 시각을 담은 '본인이 맞나요?' 카드를 한 장 보냅니다.",
+          "본인이 휴대폰에서 예를 누르면 잠금을 풉니다.",
+          "아니오를 누르면 다른 기기를 로그아웃하고 재설정을 안내합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Ask before locking",
+          "ko": "잠그기 전에 묻기"
+        },
+        "problem": {
+          "en": "A new network locks the real owner out with no question.",
+          "ko": "새 네트워크에서 접속했다고 본인이 묻히지 않고 잠깁니다."
+        },
+        "opportunity": {
+          "en": "One question on the phone confirms and unlocks.",
+          "ko": "휴대폰으로 오는 질문 하나로 로그인을 확인하고 잠금을 풉니다."
+        },
+        "detail": {
+          "en": "A user posted that joining a friend's Wi-Fi set off an automated security lock. With a one-tap 'was this you?' card, they can confirm and keep working.",
+          "ko": "한 사용자는 친구 집 와이파이에 연결하자 자동 보안 잠금이 걸렸다고 게시했습니다. 이에 따라, 본인인지 한 번에 답하는 카드 해결책을 통해 로그인을 확인하고 하던 일을 이어갈 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-wrench.svg",
+      "competitors": [
+        {
+          "name": "Microsoft",
+          "domain": "microsoft.com",
+          "logo": ""
+        },
+        {
+          "name": "Google",
+          "domain": "google.com",
+          "logo": ""
+        },
+        {
+          "name": "Anthropic",
+          "domain": "anthropic.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "New place check lead",
+            "ko": "새 장소 확인 담당"
+          },
+          "sub": {
+            "en": "confirm before locking",
+            "ko": "잠그기 전에 확인"
+          },
+          "activity": {
+            "en": "Asks one yes-or-no question when a sign-in looks unusual and unlocks the account on the answer.",
+            "ko": "낯선 로그인이 보이면 예·아니오 질문 하나를 보내고 답에 따라 계정을 풉니다."
+          }
+        },
+        "children": [
+          {
+            "id": "watch",
+            "name": {
+              "en": "Sign-in watch",
+              "ko": "로그인 감시"
+            },
+            "activity": {
+              "en": "Notes each new device, network and city as it appears.",
+              "ko": "새 기기·네트워크·도시를 생길 때마다 기록합니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "ask",
+            "name": {
+              "en": "Was this you card",
+              "ko": "본인 확인 카드"
+            },
+            "activity": {
+              "en": "Sends one question with the place, phone and time.",
+              "ko": "장소·기기·시각을 담은 질문 하나를 보냅니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "unlock",
+            "name": {
+              "en": "One-tap unlock",
+              "ko": "한 번에 잠금 해제"
+            },
+            "activity": {
+              "en": "Lifts the lock when the owner answers yes.",
+              "ko": "본인이 예를 누르면 잠금을 풉니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "secure",
+            "name": {
+              "en": "Secure switch",
+              "ko": "보안 전환"
+            },
+            "activity": {
+              "en": "Signs out other devices when the owner answers no.",
+              "ko": "본인이 아니오를 누르면 다른 기기를 로그아웃합니다."
+            },
+            "icon": "shield"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "A yes-or-no card for new sign-ins and a one-tap unlock.",
+              "ko": "새 로그인용 예·아니오 카드와 한 번에 푸는 잠금 해제."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Next 4 weeks",
+              "ko": "앞으로 4주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Confirm starter set",
+              "ko": "확인 기본 세트"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Was this you card with place and time",
+                  "ko": "장소·시각이 담긴 본인 확인 카드"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One-tap unlock from the same phone",
+                  "ko": "같은 휴대폰에서 한 번에 잠금 해제"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Sign out other devices on a no",
+                  "ko": "아니오를 누르면 다른 기기 로그아웃"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Trusted places the person can name",
+                  "ko": "사용자가 지정하는 신뢰하는 장소"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of sign-in locks the owner cleared with one yes.",
+              "ko": "본인이 예 한 번으로 해제한 로그인 잠금 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "90% one-tap",
+              "ko": "90% 한 번에"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Locks lifted by tap",
+              "ko": "한 번에 풀린 잠금"
+            },
+            "cardDesc": {
+              "en": "Owner cleared with yes",
+              "ko": "본인이 예로 해제"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "9 in 10 new-place locks cleared by one tap",
+                  "ko": "잠금 10건 중 9건 한 번에 해제"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Counted only when the phone is the same",
+                  "ko": "같은 휴대폰일 때만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Locks that stay on are read weekly",
+                  "ko": "계속 잠긴 건은 매주 따로 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Three weeks of new sign-ins, half asked before locking.",
+              "ko": "3주 동안 새 로그인의 절반에만 잠그기 전에 질문합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "3 weeks · new sign-ins",
+              "ko": "3주 · 새 로그인"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Was this you pilot",
+              "ko": "본인 확인 시험"
+            },
+            "cardDesc": {
+              "en": "Ask first vs lock first",
+              "ko": "먼저 묻기 대 먼저 잠그기"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Ask half of new sign-ins before locking",
+                  "ko": "새 로그인 절반엔 잠그기 전에 질문"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Count locks lifted by one tap",
+                  "ko": "한 번에 풀린 잠금 수를 셉니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if 9 in 10 clear within an hour",
+                  "ko": "10건 중 9건 풀리면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "The question becomes a nuisance",
+              "ko": "질문이 귀찮아짐"
+            },
+            "fix": {
+              "en": "Ask only for a new device or city.",
+              "ko": "새 기기나 도시일 때만 묻습니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "A thief answers the card",
+              "ko": "도용자가 카드에 답함"
+            },
+            "fix": {
+              "en": "Ask on the phone already signed in.",
+              "ko": "이미 로그인된 휴대폰으로만 묻습니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "A real owner who signs in from a new place confirms it on their phone and is back in the chat in one tap.",
+          "ko": "새 장소에서 로그인한 본인이 휴대폰으로 확인하고 한 번 누르면 다시 채팅으로 돌아옵니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "A sign-in from a new place",
+              "ko": "새 장소에서 로그인합니다"
+            },
+            "description": {
+              "en": "IO sees a sign-in from a new device, network or city and checks whether the place is known.",
+              "ko": "IO가 새 기기·네트워크·도시에서 오는 로그인을 보고 아는 장소인지 확인합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Is the place known?",
+              "ko": "아는 장소인가요?"
+            },
+            "description": {
+              "en": "A known place opens the chat with nothing to do. An unknown one gets one card on the phone asking was this you, with the place and time.",
+              "ko": "아는 장소면 아무 절차 없이 채팅이 열립니다. 모르는 곳이면 휴대폰으로 장소와 시각을 담은 질문 카드 한 장이 갑니다."
+            }
+          },
+          {
+            "title": {
+              "en": "One tap confirms or secures",
+              "ko": "한 번 눌러 확인하거나 보안 조치"
+            },
+            "description": {
+              "en": "Yes lifts the lock on the same phone and the chat opens. No signs out every other device. A sign-in watch notes each new place in the background.",
+              "ko": "예를 누르면 잠금이 풀려 채팅이 열립니다. 아니오면 다른 기기를 모두 로그아웃합니다. 로그인 감시가 새 장소를 뒤에서 기록합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "New sign-in seen",
+              "ko": "새 로그인 감지"
+            },
+            "note": {
+              "en": "New Wi-Fi or phone",
+              "ko": "새 와이파이·기기"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Known place?",
+              "ko": "아는 장소?"
+            },
+            "note": {
+              "en": "Device and location",
+              "ko": "기기·위치"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "open",
+            "type": "page",
+            "label": {
+              "en": "Chat opens",
+              "ko": "채팅 열림"
+            },
+            "note": {
+              "en": "Nothing is locked",
+              "ko": "잠금 없음"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "ask",
+            "type": "page",
+            "label": {
+              "en": "Was this you?",
+              "ko": "본인 맞나요?"
+            },
+            "note": {
+              "en": "One tap: yes or no",
+              "ko": "한 번에 예·아니오"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "answer",
+            "type": "action",
+            "label": {
+              "en": "Tap yes",
+              "ko": "예 누르기"
+            },
+            "note": {
+              "en": "On the same phone",
+              "ko": "같은 휴대폰에서"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "back",
+            "type": "action",
+            "label": {
+              "en": "Back in safely",
+              "ko": "안전하게 복귀"
+            },
+            "note": {
+              "en": "No keeps it locked",
+              "ko": "아니오면 잠금 유지"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "watch",
+            "type": "automation",
+            "label": {
+              "en": "Sign-in watch",
+              "ko": "로그인 감시"
+            },
+            "note": {
+              "en": "Each new place",
+              "ko": "새 장소마다"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "open",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "ask",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "ask",
+            "to": "answer"
+          },
+          {
+            "from": "answer",
+            "to": "back"
+          },
+          {
+            "from": "back",
+            "to": "open",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "answer",
+            "to": "watch",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "False locks lifted by one tap",
+            "ko": "한 번에 풀린 오탐 잠금"
+          },
+          "activity": {
+            "en": "Share of sign-in locks the owner cleared with yes.",
+            "ko": "본인이 예로 해제한 로그인 잠금 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-checks",
+            "name": {
+              "en": "New place checks",
+              "ko": "새 장소 확인"
+            },
+            "activity": {
+              "en": "Unusual sign-ins asked about each week.",
+              "ko": "매주 질문을 보낸 낯선 로그인 수입니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "tr-confirmed",
+            "name": {
+              "en": "Confirmed by owner",
+              "ko": "본인 확인"
+            },
+            "activity": {
+              "en": "People who answered yes within an hour.",
+              "ko": "1시간 안에 예라고 답한 사람입니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "A/B question wording",
+              "ko": "질문 문구 A/B"
+            },
+            "activity": {
+              "en": "Tests a plain question against a warning tone.",
+              "ko": "평범한 질문과 경고 문구를 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-slack",
+            "name": {
+              "en": "Security digest",
+              "ko": "보안 요약"
+            },
+            "activity": {
+              "en": "Posts weekly lock and unlock numbers to the team channel.",
+              "ko": "주간 잠금·해제 수치를 팀 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "collectedAt": "2026-12-29",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "window": {
+    "last": [
+      "2026-11-27",
+      "2026-12-26"
+    ],
+    "prev": [
+      "2026-10-28",
+      "2026-11-26"
+    ]
+  },
+  "metric": "Google Trends search interest index (five queries compared, 60-day peak = 100), 30-day average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(5개 키워드 비교, 최근 60일 최고치=100), 30일 평균",
+  "tested": 195,
+  "note": "Google Trends search interest, five queries on one scale, average of the last 30 days (Nov 27 - Dec 26, 2026) vs the previous 30 days (Oct 28 - Nov 26, 2026). Act builds proactive AI-native applications and its first app is an agent-first mobile communication app, plus an AI Phone line. 195 English queries were measured around what buyers of agentic assistants search: AI call agents, AI sales and reception agents, AI agents for work and business, agentic inbox / scheduling / email assistants, AI phone terms and AI to-do terms. Holiday-window head terms were flat or down (ai assistant app -8%, ai personal assistant +0.3%, ai receptionist -23%, ai email assistant -33%, agentic workflow -26%, ai phone assistant -1%), and low-volume terms that were zero for all of October and early November were dropped as artifacts. The five shown are the clean month-over-month risers from one joint run: ai agents for small business +313.5%, ai call agent +208.7%, ai agents for work +161.7%, ai agent for business +148.5%, ai sales agent +123.9%.",
+  "title": {
+    "en": "Newly Emerging AI Agent Demand",
+    "ko": "새로 떠오르는 AI 에이전트 수요"
+  },
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "ai call agent",
+      "en": "AI call agent",
+      "ko": "AI 콜 에이전트",
+      "shortEn": "AI call agent",
+      "shortKo": "AI 콜 에이전트",
+      "prev": 11.93,
+      "last": 36.83,
+      "growth": 208.7,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "ai sales agent",
+      "en": "AI sales agent",
+      "ko": "AI 세일즈 에이전트",
+      "shortEn": "AI sales agent",
+      "shortKo": "AI 세일즈 에이전트",
+      "prev": 19.1,
+      "last": 42.77,
+      "growth": 123.9,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "ai agents for work",
+      "en": "AI agents for work",
+      "ko": "업무용 AI 에이전트",
+      "shortEn": "Work AI agents",
+      "shortKo": "업무 AI 에이전트",
+      "prev": 23.93,
+      "last": 62.63,
+      "growth": 161.7,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "ai agent for business",
+      "en": "AI agent for business",
+      "ko": "비즈니스 AI 에이전트",
+      "shortEn": "Business AI agent",
+      "shortKo": "비즈니스 AI 에이전트",
+      "prev": 16.57,
+      "last": 41.17,
+      "growth": 148.5,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "ai agents for small business",
+      "en": "AI agents for small business",
+      "ko": "중소기업 AI 에이전트",
+      "shortEn": "SMB AI agents",
+      "shortKo": "중소기업 AI 에이전트",
+      "prev": 12.43,
+      "last": 51.4,
+      "growth": 313.5,
+      "breakout": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "collectedAt": "2026-12-29",
+  "periods": {
+    "prior": {
+      "start": "2026-10-28",
+      "end": "2026-11-26"
+    },
+    "recent": {
+      "start": "2026-11-27",
+      "end": "2026-12-26"
+    }
+  },
+  "rows": [
+    {
+      "query": "ai call agent",
+      "en": "AI call agent",
+      "ko": "AI 콜 에이전트",
+      "prior": 11.93,
+      "recent": 36.83,
+      "change": 24.9
+    },
+    {
+      "query": "ai sales agent",
+      "en": "AI sales agent",
+      "ko": "AI 세일즈 에이전트",
+      "prior": 19.1,
+      "recent": 42.77,
+      "change": 23.7
+    },
+    {
+      "query": "ai agents for work",
+      "en": "Work AI agents",
+      "ko": "업무 AI 에이전트",
+      "prior": 23.93,
+      "recent": 62.63,
+      "change": 38.7
+    },
+    {
+      "query": "ai agent for business",
+      "en": "Business AI agent",
+      "ko": "비즈니스 AI 에이전트",
+      "prior": 16.57,
+      "recent": 41.17,
+      "change": 24.6
+    },
+    {
+      "query": "ai agents for small business",
+      "en": "SMB AI agents",
+      "ko": "중소기업 AI 에이전트",
+      "prior": 12.43,
+      "recent": 51.4,
+      "change": 39
+    }
+  ],
+  "note": "Same five queries as the top-left demand card: Google Trends search interest index (five queries compared, 60-day peak = 100), 30-day averages."
+}

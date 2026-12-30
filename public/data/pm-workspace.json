@@ -1,0 +1,2118 @@
+{
+  "briefing": {},
+  "proposals": [
+    {
+      "id": "approve-before-pay",
+      "topic": {
+        "en": "Purchase approval",
+        "ko": "결제 승인"
+      },
+      "title": {
+        "en": "See the full total before IO pays",
+        "ko": "IO가 결제하기 전에 총액 확인"
+      },
+      "problem": {
+        "en": "IO can pay with your saved card and accept a seller's terms, but the screen shows no total or renewal.",
+        "ko": "IO가 저장된 카드로 결제하고 판매자 약관에 대신 동의하는데, 총액과 갱신 여부는 보이지 않습니다."
+      },
+      "feature": {
+        "en": "One approval card before a purchase: seller, total, renewal date, terms IO accepts.",
+        "ko": "결제 전 한 장의 승인 카드에 판매자, 총액, 갱신일, 대신 동의할 약관을 담습니다."
+      },
+      "how": [
+        {
+          "en": "Every purchase above a set limit opens a card and waits for a tap on yes.",
+          "ko": "정해 둔 한도를 넘는 결제는 카드를 열고 예를 누를 때까지 기다립니다."
+        },
+        {
+          "en": "The card shows the renewal date and how to cancel in one line.",
+          "ko": "카드에는 갱신일과 취소 방법을 한 줄로 보여줍니다."
+        }
+      ],
+      "flow": {
+        "en": "Ask IO to buy → approval card → tap yes → IO pays",
+        "ko": "IO에 구매 요청 → 승인 카드 → 예 누르기 → 결제"
+      },
+      "success": {
+        "en": "Approved purchase rate",
+        "ko": "결제 승인율"
+      },
+      "validation": {
+        "en": "4-week test, 2 card versions",
+        "ko": "4주 시험, 카드 2종 비교"
+      },
+      "planTask": {
+        "id": "pm-approve-before-pay",
+        "en": "Add an approval card before IO pays",
+        "ko": "IO 결제 전에 승인 카드 붙이기",
+        "kind": "building",
+        "phase": 1,
+        "start": 8,
+        "end": 24,
+        "stepsEn": [
+          "Add a spending limit the user sets in settings.",
+          "Show a card with seller, total, renewal and terms before paying.",
+          "Record each yes or no with the terms text next to the receipt.",
+          "Pause any purchase when no answer comes within an hour."
+        ],
+        "stepsKo": [
+          "설정에서 사용자가 정하는 지출 한도를 넣습니다.",
+          "결제 전 판매자·총액·갱신일·약관을 담은 카드를 띄웁니다.",
+          "예·아니오 응답을 약관 원문과 함께 영수증 옆에 기록합니다.",
+          "1시간 안에 답이 없으면 결제를 멈춥니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Chat Gpt sent me to a fake website and got me took for over 300 dollars. You should be able to trust it.",
+            "ko": "챗GPT가 가짜 웹사이트로 보내 300달러 넘게 잃었습니다. 믿을 수 있어야 쓰는 서비스인데 말입니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b2f21cc2a81871309ed554f",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Checkout deceives you into a yearly subscription last moment.",
+            "ko": "결제 직전에 몰래 연간 구독으로 바꿔 놓습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b32cefd74fb2539a3ea8686",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "I had Perplexity Pro through a free promotion. When it ended, it became a paid subscription and I was charged 20 USD.",
+            "ko": "무료 프로모션으로 쓰던 Pro가 끝나자 유료 구독으로 바뀌어 20달러가 청구됐습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b2c23139d75bc9c3804806a",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Reels you in with a hidden feature, then after you purchase it costs more to use and makes you purchase credits.",
+            "ko": "숨은 기능으로 꾀어 놓고, 결제한 뒤에는 쓰는 데 돈이 더 들고 크레딧까지 사게 만듭니다."
+          },
+          "source": "App Store · 1/5",
+          "url": "https://apps.apple.com/us/app/id1668000334?see-all=reviews",
+          "domain": "apps.apple.com",
+          "logo": "/brands/pm/logo-apps-apple-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Approval before payment",
+          "ko": "결제 전 승인"
+        },
+        "problem": {
+          "en": "IO can pay with a saved card, yet the buyer sees no total.",
+          "ko": "저장된 카드로 결제하지만 총액과 갱신 여부가 보이지 않습니다."
+        },
+        "opportunity": {
+          "en": "One card shows seller, total and terms before IO pays.",
+          "ko": "결제 전에 판매자·총액·약관을 한 장으로 보여줍니다."
+        },
+        "detail": {
+          "en": "Users posted that an assistant led them to a fake site and they lost over $300. With an approval card before IO pays, they can check the seller and total first.",
+          "ko": "유저들은 AI가 알려준 가짜 사이트에서 300달러 넘게 잃었다고 게시했습니다. 이에 따라, 결제 전 판매자와 총액을 보여주는 승인 카드 해결책을 통해 안심하고 맡길 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-card.svg",
+      "competitors": [
+        {
+          "name": "Perplexity",
+          "domain": "perplexity.ai",
+          "logo": ""
+        },
+        {
+          "name": "ChatGPT",
+          "domain": "chatgpt.com",
+          "logo": ""
+        },
+        {
+          "name": "Gemini",
+          "domain": "gemini.google.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Purchase approval lead",
+            "ko": "결제 승인 담당"
+          },
+          "sub": {
+            "en": "a yes before any charge",
+            "ko": "결제 전에 받는 예"
+          },
+          "activity": {
+            "en": "Shows a plain approval card before IO pays and keeps the seller's terms so the buyer can read them later.",
+            "ko": "IO가 결제 전에 승인 카드를 보여주고 판매자 약관을 보관해 나중에도 읽게 합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "limit",
+            "name": {
+              "en": "Spending limit",
+              "ko": "지출 한도"
+            },
+            "activity": {
+              "en": "Adds up routine buys and opens a card above the limit.",
+              "ko": "단순 구매를 합산해 한도를 넘으면 카드를 엽니다."
+            },
+            "icon": "wallet"
+          },
+          {
+            "id": "card",
+            "name": {
+              "en": "Approval card",
+              "ko": "승인 카드"
+            },
+            "activity": {
+              "en": "Shows seller, total, currency and renewal date in one card.",
+              "ko": "판매자·총액·통화·갱신일을 한 장에 보여줍니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "terms",
+            "name": {
+              "en": "Terms keeper",
+              "ko": "약관 보관"
+            },
+            "activity": {
+              "en": "Stores the terms IO accepted and the cancel steps for each purchase.",
+              "ko": "IO가 동의한 약관과 취소 방법을 결제마다 보관합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "confirm",
+            "name": {
+              "en": "One-tap yes",
+              "ko": "한 번 누르는 예"
+            },
+            "activity": {
+              "en": "The assistant sends the card and records the answer as consent.",
+              "ko": "비서가 카드를 보내고 응답을 동의로 기록합니다."
+            },
+            "icon": "agent"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Approval card, spending limit and saved terms per purchase.",
+              "ko": "승인 카드, 지출 한도, 결제마다 보관하는 약관."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Next 6 weeks",
+              "ko": "앞으로 6주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Approval starter set",
+              "ko": "승인 기본 세트"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Card with seller, total and renewal date",
+                  "ko": "판매자·총액·갱신일이 담긴 카드"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Spending limit you set for routine buys",
+                  "ko": "단순 구매용으로 정하는 지출 한도"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Terms text kept beside each receipt",
+                  "ko": "영수증 옆에 약관 원문 보관"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Shared family card with two approvers",
+                  "ko": "두 명이 함께 승인하는 가족 카드"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of purchase asks people approve in the card.",
+              "ko": "카드로 사람이 승인한 결제 요청 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "80% of asks",
+              "ko": "요청의 80%"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Approved purchases",
+              "ko": "결제 승인율"
+            },
+            "cardDesc": {
+              "en": "Share approved in the card",
+              "ko": "카드 승인 비율"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "8 in 10 purchase asks approved in the card",
+                  "ko": "결제 요청 10건 중 8건 카드 승인"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Counted only above the spending limit",
+                  "ko": "지출 한도를 넘은 결제만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Cancel rate reviewed each month",
+                  "ko": "취소율은 매달 함께 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Four weeks, two approval card layouts in the same flow.",
+              "ko": "4주 동안 같은 결제 흐름에서 승인 카드 두 가지를 비교합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "4 weeks · 2 cards",
+              "ko": "4주 · 카드 2종"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Approval card test",
+              "ko": "승인 카드 시험"
+            },
+            "cardDesc": {
+              "en": "Short card vs full card",
+              "ko": "짧은 카드 대 전체 카드"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Show half of users the short card",
+                  "ko": "절반에게 짧은 카드를 보여줍니다"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Track every yes, no and timeout",
+                  "ko": "예·아니오·무응답을 모두 기록합니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if no answer stays under 1 in 10",
+                  "ko": "10건 중 1건 미만이면 출시합니다"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "People tap yes without reading",
+              "ko": "읽지 않고 예를 누름"
+            },
+            "fix": {
+              "en": "Put the total first and the seller second.",
+              "ko": "총액을 맨 위에, 판매자를 그다음에 둡니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Cards slow down small buys",
+              "ko": "작은 결제까지 카드가 떠 느려짐"
+            },
+            "fix": {
+              "en": "Keep a limit under which IO just buys.",
+              "ko": "한도 이하 결제는 바로 진행합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Terms text grows too long",
+              "ko": "약관 문구가 길어짐"
+            },
+            "fix": {
+              "en": "Keep three lines and link the full text.",
+              "ko": "세 줄로 줄이고 전문은 링크로 답니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "A buyer sees the seller, total and renewal in one card before IO pays, and the terms stay on the receipt.",
+          "ko": "IO가 결제하기 전에 판매자·총액·갱신일을 한 장으로 보고, 약관은 영수증에 남습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Buyer asks IO to buy",
+              "ko": "구매자가 IO에 결제를 요청"
+            },
+            "description": {
+              "en": "In any io chat the buyer asks IO to buy or book. IO adds up the price and checks it against the spending limit the buyer set.",
+              "ko": "구매자가 io 채팅에서 결제나 예약을 요청합니다. IO는 가격을 합산해 구매자가 정한 지출 한도와 비교합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Total over the limit?",
+              "ko": "총액이 한도를 넘나요?"
+            },
+            "description": {
+              "en": "Within the limit, IO pays and saves the receipt. Above it, an approval card opens with the seller, total, renewal date and the terms IO will accept.",
+              "ko": "한도 안이면 IO가 결제하고 영수증을 저장합니다. 넘으면 판매자·총액·갱신일·동의할 약관이 담긴 승인 카드가 열립니다."
+            }
+          },
+          {
+            "title": {
+              "en": "One tap and a price recheck",
+              "ko": "한 번 누르고 가격 재확인"
+            },
+            "description": {
+              "en": "The buyer taps yes, the terms are stored beside the receipt and IO pays. A background price check re-reads the total every hour until the payment clears.",
+              "ko": "구매자가 예를 누르면 약관이 영수증 옆에 저장되고 IO가 결제합니다. 결제가 끝날 때까지 가격 재확인 작업이 매시간 총액을 다시 읽습니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Ask IO to buy",
+              "ko": "구매 요청"
+            },
+            "note": {
+              "en": "In any io chat",
+              "ko": "아무 채팅에서"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Within limit?",
+              "ko": "한도 안인가요?"
+            },
+            "note": {
+              "en": "Price vs spending limit",
+              "ko": "가격과 지출 한도 비교"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "ok",
+            "type": "page",
+            "label": {
+              "en": "IO pays",
+              "ko": "결제 완료"
+            },
+            "note": {
+              "en": "Receipt saved",
+              "ko": "영수증 저장"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "over",
+            "type": "page",
+            "label": {
+              "en": "Approval card",
+              "ko": "승인 카드"
+            },
+            "note": {
+              "en": "Seller, total, renewal",
+              "ko": "판매자·총액·갱신일"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "accept",
+            "type": "action",
+            "label": {
+              "en": "Tap yes",
+              "ko": "예 누르기"
+            },
+            "note": {
+              "en": "One clear answer",
+              "ko": "한 번의 확인"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "terms",
+            "type": "action",
+            "label": {
+              "en": "Terms kept",
+              "ko": "약관 보관"
+            },
+            "note": {
+              "en": "Beside the receipt",
+              "ko": "영수증 옆에 저장"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "watch",
+            "type": "automation",
+            "label": {
+              "en": "Price check",
+              "ko": "가격 재확인"
+            },
+            "note": {
+              "en": "Every hour",
+              "ko": "매시간 확인"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "ok",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "over",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "over",
+            "to": "accept"
+          },
+          {
+            "from": "accept",
+            "to": "terms"
+          },
+          {
+            "from": "terms",
+            "to": "ok",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "accept",
+            "to": "watch",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Purchases approved in the card",
+            "ko": "카드에서 승인된 결제"
+          },
+          "activity": {
+            "en": "Share of purchase asks a person confirms, by week.",
+            "ko": "사람이 확인한 결제 요청 비율을 매주 봅니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-asks",
+            "name": {
+              "en": "Purchase asks",
+              "ko": "결제 요청"
+            },
+            "activity": {
+              "en": "Purchase requests IO raises each week.",
+              "ko": "IO가 올린 결제 요청을 매주 셉니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "tr-over",
+            "name": {
+              "en": "Totals over limit",
+              "ko": "한도 초과 결제"
+            },
+            "activity": {
+              "en": "Requests above the limit that open a card.",
+              "ko": "한도를 넘어 카드가 열린 요청입니다."
+            },
+            "icon": "wallet"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "A/B card layouts",
+              "ko": "카드 배치 A/B"
+            },
+            "activity": {
+              "en": "Tests a short card against a full card.",
+              "ko": "짧은 카드와 전체 카드를 나눠 시험합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-slack",
+            "name": {
+              "en": "Ops digest",
+              "ko": "운영 요약"
+            },
+            "activity": {
+              "en": "Posts weekly approval numbers to the ops channel.",
+              "ko": "주간 승인 수치를 운영 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "task-pickup",
+      "topic": {
+        "en": "Task continuity",
+        "ko": "작업 이어하기"
+      },
+      "title": {
+        "en": "Long tasks resume after a limit",
+        "ko": "한도에 걸려도 작업은 계속"
+      },
+      "problem": {
+        "en": "A long task stops at a usage limit, and the user must explain the whole thing again in a new chat.",
+        "ko": "긴 작업이 사용 한도에서 멈추면 새 채팅에서 처음부터 다시 설명해야 합니다."
+      },
+      "feature": {
+        "en": "IO saves each long task as a tracked job and picks it up on its own when capacity returns.",
+        "ko": "긴 작업을 추적되는 일감으로 저장해 두고 여유가 생기면 IO가 알아서 이어서 합니다."
+      },
+      "how": [
+        {
+          "en": "Every request longer than one step becomes a named job with its own status.",
+          "ko": "한 단계로 끝나지 않는 요청은 상태가 있는 이름 붙은 일감이 됩니다."
+        },
+        {
+          "en": "When a limit hits, IO says when it will resume and what it does first.",
+          "ko": "한도에 걸리면 IO가 언제 다시 시작해 무엇을 먼저 할지 알려줍니다."
+        }
+      ],
+      "flow": {
+        "en": "Ask for a long task → limit hit → job waits → IO resumes",
+        "ko": "긴 작업 요청 → 한도 도달 → 일감 대기 → IO 재개"
+      },
+      "success": {
+        "en": "Resumed jobs finished",
+        "ko": "재개 후 완료된 작업"
+      },
+      "validation": {
+        "en": "3-week test, 60 paused jobs",
+        "ko": "3주 시험, 멈춘 일감 60건"
+      },
+      "planTask": {
+        "id": "pm-task-pickup",
+        "en": "Save long tasks and resume them after a limit",
+        "ko": "긴 작업을 저장해 한도 뒤에 이어 하기",
+        "kind": "building",
+        "phase": 1,
+        "start": 10,
+        "end": 26,
+        "stepsEn": [
+          "Mark any request with two or more steps as a job.",
+          "Save the plan, files and last finished step as the job runs.",
+          "Pause the job at a limit and show when it will resume.",
+          "Resume the job on its own and post one line on what comes next."
+        ],
+        "stepsKo": [
+          "두 단계 이상인 요청을 일감으로 표시합니다.",
+          "진행하면서 계획·파일·마지막 완료 단계를 저장합니다.",
+          "한도에 닿으면 일감을 멈추고 재개 시각을 보여줍니다.",
+          "여유가 생기면 일감을 알아서 이어 하고 다음 할 일을 한 줄로 알립니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "I'd run out of chat time and have to open a new chat and then tell the next chat what the last chat was doing.",
+            "ko": "대화 시간이 다 돼서 새 채팅을 열고, 그다음 채팅에 지난 대화가 뭘 하던 중이었는지 다시 설명해야 했습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b32f21a09b9647d03c571f0",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Used 400% weekly quota (with the 2x promo and weekly reset) in less than 2 days on the ultra sub.",
+            "ko": "울트라 구독인데 이틀도 안 돼 주간 한도의 400%를 썼습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b31b7fc74684fd93f2c535d",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "The credits run out ridiculously fast, even with minimal use. They were replenished last night, and after a few small tasks I am out again.",
+            "ko": "크레딧이 터무니없이 빨리 떨어집니다. 어제 밤 채워졌는데 작은 작업 몇 개 하고 또 바닥났습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b1eef62c239c6c845dcdb6c",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "With very little usage I reached my limit for the week. I logged about 20% of the time I spent on Gemini.",
+            "ko": "아주 조금 썼는데 벌써 주간 한도에 걸렸습니다. 제미나이에서 쓰던 시간의 20% 정도만 썼는데요."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b25c017f43c96b25d2b1888",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "I was just talking to it, and then it just said voice limit deactivated. So like, what happened?",
+            "ko": "그냥 대화하고 있었는데 갑자기 음성 한도 때문에 꺼졌다고 알렸습니다. 대체 무슨 일인지 모르겠습니다."
+          },
+          "source": "App Store · 1/5",
+          "url": "https://apps.apple.com/us/app/id6448311069?see-all=reviews",
+          "domain": "apps.apple.com",
+          "logo": "/brands/pm/logo-apps-apple-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Tasks that pick themselves back up",
+          "ko": "스스로 이어지는 작업"
+        },
+        "problem": {
+          "en": "A limit mid-task means starting over in a new chat.",
+          "ko": "작업 도중 한도에 걸리면 새 채팅에서 다시 시작해야 합니다."
+        },
+        "opportunity": {
+          "en": "IO saves the task as a job and resumes it by itself.",
+          "ko": "작업을 일감으로 저장해 두고 IO가 스스로 이어서 합니다."
+        },
+        "detail": {
+          "en": "Users posted that a limit mid-task forces a new chat and a full re-explaining. With tasks saved and resumed on their own, they can return to finished work.",
+          "ko": "유저들은 작업 도중 한도에 걸리면 새 채팅에서 처음부터 다시 설명해야 한다고 게시했습니다. 이에 따라, 멈춘 작업을 다시 이어서 처리하는 해결책을 통해 끊긴 일을 끝까지 마칠 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-rocket.svg",
+      "competitors": [
+        {
+          "name": "ChatGPT",
+          "domain": "chatgpt.com",
+          "logo": ""
+        },
+        {
+          "name": "Claude",
+          "domain": "claude.ai",
+          "logo": ""
+        },
+        {
+          "name": "Perplexity",
+          "domain": "perplexity.ai",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Task pickup lead",
+            "ko": "작업 이어하기 담당"
+          },
+          "sub": {
+            "en": "nothing is lost at a limit",
+            "ko": "한도에서도 잃지 않음"
+          },
+          "activity": {
+            "en": "Saves each long request as a named job and resumes it by itself when capacity returns.",
+            "ko": "긴 요청을 이름 붙은 일감으로 저장해 두고 여유가 생기면 스스로 이어서 처리합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "job",
+            "name": {
+              "en": "Job saver",
+              "ko": "일감 저장"
+            },
+            "activity": {
+              "en": "Turns a long request into a job with steps, files and status.",
+              "ko": "긴 요청을 단계·파일·상태가 있는 일감으로 만듭니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "runner",
+            "name": {
+              "en": "Resume runner",
+              "ko": "재개 실행"
+            },
+            "activity": {
+              "en": "Checks capacity and continues the job without a new prompt.",
+              "ko": "여유를 확인하고 새 요청 없이 일감을 이어서 합니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "notice",
+            "name": {
+              "en": "Resume notice",
+              "ko": "재개 안내"
+            },
+            "activity": {
+              "en": "Sends one line on what will run next and when.",
+              "ko": "무엇을 언제 이어서 할지 한 줄로 보냅니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "assistant",
+            "name": {
+              "en": "Job assistant",
+              "ko": "일감 비서"
+            },
+            "activity": {
+              "en": "The assistant explains where the job stopped and what it needs.",
+              "ko": "비서가 일감이 어디서 멈췄고 무엇이 필요한지 설명합니다."
+            },
+            "icon": "agent"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Saved jobs, auto resume and one resume notice in the chat.",
+              "ko": "일감 저장, 자동 재개, 채팅으로 오는 재개 안내."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Next 6 weeks",
+              "ko": "앞으로 6주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Pickup starter set",
+              "ko": "이어하기 기본 세트"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Long requests saved as jobs with their steps",
+                  "ko": "단계까지 저장하는 긴 요청 일감"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Automatic resume when capacity returns",
+                  "ko": "여유가 생기면 자동으로 다시 시작"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One resume line: what runs next and when",
+                  "ko": "다음 할 일과 시각을 알려주는 한 줄"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Share a job into a group chat",
+                  "ko": "일감을 그룹 채팅으로 공유"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of paused jobs that finish without a new prompt.",
+              "ko": "멈춘 일감이 새 요청 없이 끝난 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "70% of pauses",
+              "ko": "멈춤의 70%"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Resumed jobs",
+              "ko": "재개된 일감"
+            },
+            "cardDesc": {
+              "en": "Finished after a pause",
+              "ko": "멈춘 뒤 끝난 비율"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "7 in 10 paused jobs finish without a prompt",
+                  "ko": "멈춘 일감 10건 중 7건 완료"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Counted only if the person did not retype it",
+                  "ko": "다시 입력하지 않은 일감만 셈"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Re-asks are read for 10 people each week",
+                  "ko": "매주 10명의 재입력 횟수 확인"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Three weeks of long requests, half resumed with a notice.",
+              "ko": "3주간 긴 요청의 절반에만 재개 안내를 붙여 시험합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "3 weeks · 60 jobs",
+              "ko": "3주 · 일감 60건"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Resume pilot",
+              "ko": "재개 시험"
+            },
+            "cardDesc": {
+              "en": "Notice on vs notice off",
+              "ko": "안내 켬 대 안내 끔"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Give half the jobs a resume notice",
+                  "ko": "일감 절반에만 재개 안내를 붙입니다"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Count jobs that finish without a retype",
+                  "ko": "다시 입력 없이 끝난 일감을 셉니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if 7 in 10 finish without a retype",
+                  "ko": "10건 중 7건 완료면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Resumed jobs do stale work",
+              "ko": "재개된 일감이 낡은 일을 함"
+            },
+            "fix": {
+              "en": "Ask once before acting on changed prices.",
+              "ko": "바뀐 가격으로 진행하기 전에 한 번 묻습니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "People think IO forgot the task",
+              "ko": "사용자가 IO가 잊었다고 느낌"
+            },
+            "fix": {
+              "en": "Always state the resume time on the job.",
+              "ko": "일감에 재개 시각을 항상 적어 둡니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Limits change while a job waits",
+              "ko": "기다리는 사이 한도가 바뀜"
+            },
+            "fix": {
+              "en": "Recheck capacity right before each resume.",
+              "ko": "재개 직전에 여유를 다시 확인합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "A long task that hit a limit is saved as a job, comes back on its own and posts one line on what it finished.",
+          "ko": "한도에 걸린 긴 작업이 일감으로 저장돼 스스로 돌아오고, 끝낸 일을 한 줄로 알려줍니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "A long task is asked for",
+              "ko": "긴 작업을 요청합니다"
+            },
+            "description": {
+              "en": "In any io chat the person asks for something that takes more than one step, like a trip, a form or a weekly routine.",
+              "ko": "여행, 서류, 주간 루틴처럼 한 단계로 끝나지 않는 일을 io 채팅에서 요청합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Is there capacity left?",
+              "ko": "지금 처리할 여유가 있나요?"
+            },
+            "description": {
+              "en": "If there is, IO finishes the task and the result lands in the chat. If a limit is hit, the job is saved with its steps, files and last finished step.",
+              "ko": "여유가 있으면 IO가 끝내고 결과를 채팅에 남깁니다. 한도에 걸리면 단계·파일·마지막 완료 지점까지 일감으로 저장합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "The job resumes by itself",
+              "ko": "일감이 스스로 다시 시작합니다"
+            },
+            "description": {
+              "en": "When capacity returns IO continues the job, posts one line on what runs next, and the finished task arrives without the person retyping anything.",
+              "ko": "여유가 생기면 IO가 일감을 이어서 하고, 다음에 할 일을 한 줄로 알린 뒤 사용자가 다시 입력하지 않아도 끝난 결과를 보냅니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Long task asked",
+              "ko": "긴 작업 요청"
+            },
+            "note": {
+              "en": "Trip, form, routine",
+              "ko": "여행·서류·루틴"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Capacity left?",
+              "ko": "여유가 있나요?"
+            },
+            "note": {
+              "en": "Limit and reset time",
+              "ko": "한도·초기화 시각"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Task finished",
+              "ko": "작업 완료"
+            },
+            "note": {
+              "en": "Result in the chat",
+              "ko": "채팅에 결과 도착"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "paused",
+            "type": "page",
+            "label": {
+              "en": "Job saved",
+              "ko": "일감 저장"
+            },
+            "note": {
+              "en": "Steps and files kept",
+              "ko": "단계·파일 보관"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "resume",
+            "type": "action",
+            "label": {
+              "en": "IO resumes",
+              "ko": "IO가 재개"
+            },
+            "note": {
+              "en": "No new prompt",
+              "ko": "새 요청 없이"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "notice",
+            "type": "action",
+            "label": {
+              "en": "One-line notice",
+              "ko": "재개 한 줄"
+            },
+            "note": {
+              "en": "What runs next",
+              "ko": "다음에 할 일"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "watch",
+            "type": "automation",
+            "label": {
+              "en": "Job runner",
+              "ko": "일감 실행기"
+            },
+            "note": {
+              "en": "Every 15 min",
+              "ko": "15분마다 확인"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "paused",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "paused",
+            "to": "resume"
+          },
+          {
+            "from": "resume",
+            "to": "notice"
+          },
+          {
+            "from": "notice",
+            "to": "done",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "resume",
+            "to": "watch",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Resumed jobs finished",
+            "ko": "재개 후 완료된 일감"
+          },
+          "activity": {
+            "en": "Share of paused jobs that finish without a new prompt.",
+            "ko": "멈춘 일감이 새 요청 없이 끝난 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-jobs",
+            "name": {
+              "en": "Jobs saved",
+              "ko": "저장된 일감"
+            },
+            "activity": {
+              "en": "Long requests saved as jobs each week.",
+              "ko": "매주 일감으로 저장된 긴 요청 수입니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "tr-paused",
+            "name": {
+              "en": "Paused at a limit",
+              "ko": "한도에서 멈춤"
+            },
+            "activity": {
+              "en": "Jobs stopped by a limit before they finished.",
+              "ko": "끝나기 전에 한도로 멈춘 일감입니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "A/B resume notice",
+              "ko": "재개 안내 A/B"
+            },
+            "activity": {
+              "en": "Tests a time promise against a plain notice.",
+              "ko": "시간을 약속하는 안내와 단순 안내를 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-slack",
+            "name": {
+              "en": "Resume digest",
+              "ko": "재개 요약"
+            },
+            "activity": {
+              "en": "Posts resumed and finished jobs to the team channel.",
+              "ko": "재개·완료된 일감을 팀 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "source-receipts",
+      "topic": {
+        "en": "Answer sources",
+        "ko": "답변 출처"
+      },
+      "title": {
+        "en": "See where IO read each price",
+        "ko": "IO가 읽은 가격 출처 보기"
+      },
+      "problem": {
+        "en": "IO compares products and tracks fares, but shows no page or date behind a price.",
+        "ko": "IO는 제품을 비교하고 항공권을 추적하지만, 가격을 어느 페이지에서 언제 읽었는지 보여주지 않습니다."
+      },
+      "feature": {
+        "en": "Every price and fact links to the page it came from, with the date IO read it.",
+        "ko": "모든 가격과 사실에 원문 페이지와 IO가 읽은 날짜를 링크로 붙입니다."
+      },
+      "how": [
+        {
+          "en": "Prices carry the seller, the date and a link to the page IO read.",
+          "ko": "가격마다 판매자, 읽은 날짜, 원문 페이지 링크가 붙습니다."
+        },
+        {
+          "en": "If IO could not open a page, it says so instead of guessing.",
+          "ko": "페이지를 열지 못했으면 추측 대신 그렇다고 말합니다."
+        }
+      ],
+      "flow": {
+        "en": "Ask IO to compare → answer with links → tap a price → page and date",
+        "ko": "비교 요청 → 링크 붙은 답 → 가격 누르기 → 원문·날짜"
+      },
+      "success": {
+        "en": "Answers with a source link",
+        "ko": "출처 링크 붙은 답변"
+      },
+      "validation": {
+        "en": "4-week test on price answers",
+        "ko": "가격 답변 4주 시험"
+      },
+      "planTask": {
+        "id": "pm-source-receipts",
+        "en": "Attach the page and date to every price IO gives",
+        "ko": "IO가 준 모든 가격에 페이지와 날짜 붙이기",
+        "kind": "building",
+        "phase": 1,
+        "start": 12,
+        "end": 28,
+        "stepsEn": [
+          "Tag each price with seller, date, currency and page link.",
+          "Show the source line under every answer that names a price.",
+          "Add a plain notice when IO could not open a page.",
+          "Recheck links and flag any price that has changed."
+        ],
+        "stepsKo": [
+          "가격마다 판매자·날짜·통화·페이지 링크를 붙입니다.",
+          "가격을 말한 답변 아래에 출처 줄을 보여줍니다.",
+          "페이지를 열지 못했을 때는 그렇다고 분명히 알립니다.",
+          "링크를 다시 확인하고 바뀐 가격을 표시합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "Perplexity's Google Drive search is terrible. It skips files without warning, then writes confidently from incomplete data.",
+            "ko": "퍼플렉시티의 구글 드라이브 검색은 형편없습니다. 파일을 말없이 건너뛰고는 불완전한 자료로 자신 있게 씁니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b1503ed991c6643ff32c4db",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "It makes things up, don't believe anything factual. It's given me a bum steer on the comparison of prices and suppliers.",
+            "ko": "잘못된 정보를 지어냅니다. 가격과 공급업체 비교에서도 여러 번 잘못 안내했습니다."
+          },
+          "source": "Trustpilot · 3/5",
+          "url": "https://www.trustpilot.com/reviews/6b3257e02f7c1238152c348a",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Automatically change Model AI to Best without inform user and never declare the model that it uses.",
+            "ko": "사용자에게 알리지 않고 모델을 자동으로 바꾸며, 어떤 모델을 쓰는지도 밝히지 않습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b153943d7ea5cfccf23bc05",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "It doesn't understand simple instructions every time to repeat, and it also gave wrong answers sometimes how we believe ChatGPT.",
+            "ko": "간단한 지시도 매번 다시 말해야 하고, 가끔은 틀린 답을 줍니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b300f0def16a483f30c7f39",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Source behind every price",
+          "ko": "가격마다 붙는 출처"
+        },
+        "problem": {
+          "en": "IO quotes prices and facts with no page or date to check.",
+          "ko": "IO가 가격과 사실을 말해도 확인할 페이지나 날짜가 없습니다."
+        },
+        "opportunity": {
+          "en": "Each price links to the page IO read, with the date.",
+          "ko": "가격마다 IO가 읽은 페이지와 날짜를 링크로 답니다."
+        },
+        "detail": {
+          "en": "Competitors already attach numbered sources to each answer. With a page link and date behind every IO price, they can check the number before they spend.",
+          "ko": "경쟁 서비스들은 답변마다 번호가 붙은 출처를 답니다. 이에 따라, 가격마다 읽은 페이지와 날짜를 붙이는 해결책을 통해 결제 전에 숫자를 확인할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "Perplexity",
+          "domain": "perplexity.ai",
+          "logo": ""
+        },
+        {
+          "name": "Gemini",
+          "domain": "gemini.google.com",
+          "logo": ""
+        },
+        {
+          "name": "ChatGPT",
+          "domain": "chatgpt.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Source receipt lead",
+            "ko": "출처 영수증 담당"
+          },
+          "sub": {
+            "en": "every number has a page",
+            "ko": "모든 숫자에 페이지"
+          },
+          "activity": {
+            "en": "Attaches the page, seller and date to each price or fact IO gives in an answer.",
+            "ko": "IO가 답에 적은 가격과 사실마다 페이지·판매자·날짜를 붙입니다."
+          }
+        },
+        "children": [
+          {
+            "id": "reader",
+            "name": {
+              "en": "Page reader",
+              "ko": "페이지 읽기"
+            },
+            "activity": {
+              "en": "Opens and reads the page a price came from.",
+              "ko": "가격이 나온 페이지를 열어 읽습니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "tagger",
+            "name": {
+              "en": "Price tagger",
+              "ko": "가격 표시"
+            },
+            "activity": {
+              "en": "Tags every price with seller, date and currency.",
+              "ko": "가격마다 판매자·날짜·통화를 붙입니다."
+            },
+            "icon": "wallet"
+          },
+          {
+            "id": "checker",
+            "name": {
+              "en": "Link checker",
+              "ko": "링크 확인"
+            },
+            "activity": {
+              "en": "Rechecks links later and marks prices that changed.",
+              "ko": "나중에 링크를 다시 확인해 바뀐 가격을 표시합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "writer",
+            "name": {
+              "en": "Receipt writer",
+              "ko": "출처 작성"
+            },
+            "activity": {
+              "en": "The assistant writes the source line under its own answer.",
+              "ko": "비서가 자기 답변 아래에 출처 줄을 씁니다."
+            },
+            "icon": "agent"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Page links, read dates and an unread-page notice.",
+              "ko": "원문 링크, 읽은 날짜, 못 읽은 페이지 안내."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Next 6 weeks",
+              "ko": "앞으로 6주"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Receipt starter set",
+              "ko": "출처 기본 세트"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Page link under every price IO quotes",
+                  "ko": "IO가 말한 가격 아래 페이지 링크"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Read date and seller beside the price",
+                  "ko": "가격 옆에 읽은 날짜와 판매자 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Plain notice when a page could not be read",
+                  "ko": "페이지를 못 읽었을 때 쉬운 안내"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Email when a tracked price changes",
+                  "ko": "추적 가격이 바뀌면 이메일 알림"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of price answers that carry a page link.",
+              "ko": "가격 답변 중 페이지 링크를 단 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "95% of prices",
+              "ko": "가격의 95%"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Linked prices",
+              "ko": "링크 붙은 가격"
+            },
+            "cardDesc": {
+              "en": "Link shown with the price",
+              "ko": "가격과 함께 보인 링크"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "9 in 10 prices carry a working page link",
+                  "ko": "가격 10건 중 9건 링크 정상"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Unread pages count as missing, not guessed",
+                  "ko": "못 읽은 페이지는 누락으로 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Link taps are read to see what people check",
+                  "ko": "링크 클릭으로 확인 습관을 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Four weeks of price answers, with and without the source line.",
+              "ko": "4주 동안 가격 답변에 출처 줄을 붙인 경우와 뺀 경우를 봅니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "4 weeks · 100 answers",
+              "ko": "4주 · 답변 100건"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Receipt pilot",
+              "ko": "출처 시험"
+            },
+            "cardDesc": {
+              "en": "Source line on vs off",
+              "ko": "출처 줄 켬 대 끔"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Show the source line on half the answers",
+                  "ko": "답변 절반에만 출처 줄을 보여줍니다"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Count link taps and follow-up questions",
+                  "ko": "링크 클릭과 되묻는 질문을 셉니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship if 9 in 10 price links open",
+                  "ko": "링크 10건 중 9건이 열리면 출시"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Links go stale as prices change",
+              "ko": "가격이 바뀌면 링크가 끊김"
+            },
+            "fix": {
+              "en": "Recheck links daily and mark stale prices.",
+              "ko": "매일 링크를 확인하고 낡은 가격을 표시합니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Answers get longer to read",
+              "ko": "답변이 길어져 읽기 어려움"
+            },
+            "fix": {
+              "en": "Keep one source line under the answer.",
+              "ko": "답변 아래 출처 한 줄만 둡니다."
+            }
+          },
+          {
+            "risk": {
+              "en": "Sellers block page reads",
+              "ko": "판매처가 페이지 읽기를 막음"
+            },
+            "fix": {
+              "en": "Say it was unread and offer another shop.",
+              "ko": "못 읽었다고 밝히고 다른 판매처를 제안합니다."
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 408,
+        "outcome": {
+          "en": "Every price in an IO answer shows the page it came from and the date it was read, so people can check before they spend.",
+          "ko": "IO 답변의 모든 가격이 어느 페이지에서 언제 읽었는지 보여줘, 결제 전에 확인할 수 있습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Ask IO to compare",
+              "ko": "IO에 비교를 요청합니다"
+            },
+            "description": {
+              "en": "The person asks IO to compare products or prices, or to track a fare, in any io chat.",
+              "ko": "사용자가 io 채팅에서 제품이나 가격 비교, 항공권 추적을 요청합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Did IO open the page?",
+              "ko": "IO가 페이지를 열었나요?"
+            },
+            "description": {
+              "en": "If the page opened, the price is shown with a link, the seller and the date. If not, IO says plainly that it could not read a page instead of guessing.",
+              "ko": "페이지가 열리면 가격 옆에 링크·판매자·날짜를 붙입니다. 열지 못하면 추측 대신 읽지 못했다고 분명히 말합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Open the page and stamp the date",
+              "ko": "페이지를 열고 날짜를 찍습니다"
+            },
+            "description": {
+              "en": "IO opens the page the person asked about, reads the price and adds it with the date. A link checker rechecks the link in the background.",
+              "ko": "요청한 페이지를 열어 가격을 읽고 날짜와 함께 붙입니다. 링크 확인 작업이 뒤에서 링크를 다시 봅니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Ask to compare",
+              "ko": "비교 요청"
+            },
+            "note": {
+              "en": "Prices or fares",
+              "ko": "가격·항공권"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "check",
+            "type": "logic",
+            "label": {
+              "en": "Page opened?",
+              "ko": "페이지 열림?"
+            },
+            "note": {
+              "en": "Source actually read",
+              "ko": "원문을 실제로 읽음"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "shown",
+            "type": "page",
+            "label": {
+              "en": "Price with link",
+              "ko": "링크 붙은 가격"
+            },
+            "note": {
+              "en": "Seller and date",
+              "ko": "판매자·날짜"
+            },
+            "x": 26,
+            "y": 232,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "unread",
+            "type": "page",
+            "label": {
+              "en": "No source yet",
+              "ko": "출처 없음"
+            },
+            "note": {
+              "en": "IO says so plainly",
+              "ko": "IO가 밝힘"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "open",
+            "type": "action",
+            "label": {
+              "en": "Open the page",
+              "ko": "페이지 열기"
+            },
+            "note": {
+              "en": "IO reads it now",
+              "ko": "IO가 지금 읽음"
+            },
+            "x": 376,
+            "y": 245,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "stamp",
+            "type": "action",
+            "label": {
+              "en": "Add price, date",
+              "ko": "가격·날짜 추가"
+            },
+            "note": {
+              "en": "In the answer",
+              "ko": "답변에 붙임"
+            },
+            "x": 376,
+            "y": 340,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "checker",
+            "type": "automation",
+            "label": {
+              "en": "Link checker",
+              "ko": "링크 확인"
+            },
+            "note": {
+              "en": "Rechecks daily",
+              "ko": "매일 재확인"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "check"
+          },
+          {
+            "from": "check",
+            "to": "shown",
+            "mark": "yes"
+          },
+          {
+            "from": "check",
+            "to": "unread",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "unread",
+            "to": "open"
+          },
+          {
+            "from": "open",
+            "to": "stamp"
+          },
+          {
+            "from": "stamp",
+            "to": "shown",
+            "fs": "l",
+            "ts": "l",
+            "via": [
+              [
+                8,
+                361
+              ],
+              [
+                8,
+                266
+              ]
+            ],
+            "mark": "yes"
+          },
+          {
+            "from": "open",
+            "to": "checker",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                266
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-lead",
+          "name": {
+            "en": "Answers with a source link",
+            "ko": "출처 링크가 붙은 답변"
+          },
+          "activity": {
+            "en": "Share of price answers that carry a page link.",
+            "ko": "가격 답변 중 페이지 링크를 단 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-links",
+            "name": {
+              "en": "Price links shown",
+              "ko": "표시된 가격 링크"
+            },
+            "activity": {
+              "en": "Prices shown with a link each week.",
+              "ko": "매주 링크와 함께 보여준 가격입니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "tr-missing",
+            "name": {
+              "en": "No-source notices",
+              "ko": "출처 없음 안내"
+            },
+            "activity": {
+              "en": "Times IO said it could not read a page.",
+              "ko": "IO가 페이지를 못 읽었다고 말한 횟수입니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "tr-ab",
+            "name": {
+              "en": "A/B link placement",
+              "ko": "링크 위치 A/B"
+            },
+            "activity": {
+              "en": "Tests a link on the price against a footer line.",
+              "ko": "가격 옆 링크와 답변 끝 출처 줄을 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-ga",
+            "name": {
+              "en": "Link click events",
+              "ko": "링크 클릭 이벤트"
+            },
+            "activity": {
+              "en": "Sends every tap on a source link to analytics.",
+              "ko": "출처 링크 클릭을 분석 도구로 보냅니다."
+            },
+            "integration": "googleanalytics"
+          }
+        ]
+      }
+    }
+  ]
+}

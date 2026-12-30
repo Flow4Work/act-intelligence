@@ -24,18 +24,18 @@ export const initial:Task[]=[
     "start": 1,
     "end": 1,
     "kind": "research",
-    "en": "Preview the Act app",
-    "ko": "Act 앱 먼저 체험하기",
+    "en": "Preview the IO app",
+    "ko": "IO 앱 먼저 체험하기",
     "channels": [
       "product",
       "docs"
     ],
     "steps": [
-      "Walk through the Act app, site and pitch end to end.",
+      "Walk through the IO app, site and pitch end to end.",
       "Note what the agent-first communication app promises users."
     ],
     "stepsKo": [
-      "Act 앱과 사이트, 소개 자료를 처음부터 끝까지 살펴봅니다.",
+      "IO 앱과 사이트, 소개 자료를 처음부터 끝까지 살펴봅니다.",
       "에이전트 중심 커뮤니케이션 앱이 사용자에게 약속하는 바를 적어 둡니다."
     ],
     "status": "planned",
@@ -47,8 +47,8 @@ export const initial:Task[]=[
     "start": 2,
     "end": 9,
     "kind": "analytics",
-    "en": "Build the group KPI baseline",
-    "ko": "그룹 KPI 기준선 정리",
+    "en": "Build the IO KPI baseline",
+    "ko": "IO KPI 기준선 정리",
     "channels": [
       "analytics",
       "docs"
@@ -70,18 +70,18 @@ export const initial:Task[]=[
     "start": 8,
     "end": 16,
     "kind": "research",
-    "en": "Interview business owners",
-    "ko": "사업 오너 인터뷰 진행",
+    "en": "Interview early IO users",
+    "ko": "초기 IO 사용자 인터뷰",
     "channels": [
       "gmail",
       "docs"
     ],
     "steps": [
-      "Interview each business owner about goals and blockers.",
+      "Ask early users what they want IO to do and where they get stuck.",
       "Write one page of recurring problems and quick wins."
     ],
     "stepsKo": [
-      "각 사업 오너를 만나 목표와 막힌 지점을 묻습니다.",
+      "초기 사용자에게 IO로 무엇을 원하는지, 어디서 막히는지 묻습니다.",
       "반복되는 문제와 빠른 성과를 한 장으로 정리합니다."
     ],
     "status": "planned",
@@ -96,18 +96,18 @@ export const initial:Task[]=[
     "start": 2,
     "end": 10,
     "kind": "planning",
-    "en": "Map Group priorities and owners",
-    "ko": "그룹 우선순위와 오너 정리",
+    "en": "Map IO priorities and owners",
+    "ko": "IO 우선순위와 오너 정리",
     "channels": [
       "docs",
       "slack"
     ],
     "steps": [
-      "List this quarter's Group priorities with one owner each.",
+      "List this quarter's IO priorities with one owner each.",
       "Flag priorities without a clear owner or deadline."
     ],
     "stepsKo": [
-      "이번 분기 그룹 우선순위를 오너 한 명씩 지정해 정리합니다.",
+      "이번 분기 IO 우선순위를 오너 한 명씩 지정해 정리합니다.",
       "오너나 기한이 불명확한 항목에 표시를 달아 둡니다."
     ],
     "status": "planned",
@@ -176,11 +176,11 @@ export const initial:Task[]=[
       "x"
     ],
     "steps": [
-      "Cut a 60-second demo of the Act app experience.",
+      "Cut a 60-second demo of the IO app experience.",
       "Post it on the Act site and social profiles."
     ],
     "stepsKo": [
-      "Act 앱 경험을 60초로 보여 주는 데모를 만듭니다.",
+      "IO 앱 경험을 60초로 보여 주는 데모를 만듭니다.",
       "홈페이지와 소셜 채널에 같은 영상을 올립니다."
     ],
     "status": "planned",
@@ -439,18 +439,18 @@ export const initial:Task[]=[
     "start": 12,
     "end": 88,
     "kind": "monitoring",
-    "en": "Run the monthly business review",
-    "ko": "월간 사업 리뷰 운영",
+    "en": "Run the monthly growth review",
+    "ko": "월간 성장 리뷰 운영",
     "channels": [
       "analytics",
       "docs"
     ],
     "steps": [
-      "Hold a monthly performance review per business.",
+      "Review IO's growth numbers every month.",
       "Record decisions and assign follow-up actions."
     ],
     "stepsKo": [
-      "사업별 성과를 매달 한 자리에서 비교해 점검합니다.",
+      "매달 IO의 성장 숫자를 점검합니다.",
       "결정 사항을 기록하고 후속 조치를 오너에게 배정합니다."
     ],
     "status": "planned",
@@ -522,8 +522,8 @@ export const initial:Task[]=[
     "start": 18,
     "end": 30,
     "kind": "analytics",
-    "en": "Ship the group KPI dashboard",
-    "ko": "그룹 KPI 대시보드 구축",
+    "en": "Ship the IO KPI dashboard",
+    "ko": "IO KPI 대시보드 구축",
     "channels": [
       "analytics",
       "docs"
@@ -544,7 +544,7 @@ export const initial:Task[]=[
   }
 ];
 
-const roadmapVersion = "20261229-act-v1";
+const roadmapVersion = "20261230-act-v2";
 
 /** Reads the saved plan only when it belongs to this roadmap revision; otherwise restores the generated defaults. */
 export function readStoredStrategyTasks(): Task[] {
@@ -571,8 +571,8 @@ export const planDetails:Record<string,{priority:string;evidence:string;evidence
     "evidenceKo": "",
     "hypothesis": "",
     "hypothesisKo": "",
-    "brief": "Walk through the Act app, the public site and the pitch end to end so every later task starts from the same picture of the product.",
-    "briefKo": "Act 앱과 공개 웹사이트, 소개 자료를 끝까지 살펴보고 이후 모든 작업이 같은 그림에서 출발하게 합니다.",
+    "brief": "Walk through the IO app, the public site and the pitch end to end so every later task starts from the same picture of the product.",
+    "briefKo": "IO 앱과 공개 웹사이트, 소개 자료를 끝까지 살펴보고 이후 모든 작업이 같은 그림에서 출발하게 합니다.",
     "kpi": "Orientation completed with a written list of open questions.",
     "kpiKo": "오리엔테이션 완료 및 미해결 질문 목록 작성.",
     "gate": "",
@@ -585,10 +585,10 @@ export const planDetails:Record<string,{priority:string;evidence:string;evidence
     "evidenceKo": "",
     "hypothesis": "",
     "hypothesisKo": "",
-    "brief": "Pull the numbers Act already tracks across the portfolio, note who owns each one and where data is missing, then agree the baseline later targets build on.",
-    "briefKo": "포트폴리오 전반에서 이미 추적 중인 숫자와 담당자, 비어 있는 데이터를 정리하고 이후 목표의 기준이 될 기준선을 합의합니다.",
-    "kpi": "One baseline sheet covering every active business with an owner per metric.",
-    "kpiKo": "사업별 지표와 담당자를 담은 기준선 시트 한 장 완성.",
+    "brief": "Pull the growth numbers IO already tracks, note who owns each one and where data is missing, then agree the baseline later targets build on.",
+    "briefKo": "IO에서 이미 추적 중인 성장 숫자와 담당자, 비어 있는 데이터를 정리하고 이후 목표의 기준이 될 기준선을 합의합니다.",
+    "kpi": "One baseline sheet covering IO's growth metrics with an owner per metric.",
+    "kpiKo": "IO 지표와 담당자를 담은 기준선 시트 한 장 완성.",
     "gate": "Signed off by the CEO office before targets are set.",
     "gateKo": "목표 설정 전 CEO 오피스 승인 필요.",
     "url": "/"
@@ -599,10 +599,10 @@ export const planDetails:Record<string,{priority:string;evidence:string;evidence
     "evidenceKo": "",
     "hypothesis": "",
     "hypothesisKo": "",
-    "brief": "Meet each business and function owner for thirty minutes to hear their goals, blockers and where ownership is unclear.",
-    "briefKo": "각 사업·기능 오너를 30분씩 만나 목표와 막힌 지점, 오너십이 불분명한 영역을 듣습니다.",
-    "kpi": "Interviews done across product, technology, finance, people and operations owners.",
-    "kpiKo": "제품·기술·재무·인사·운영 오너 인터뷰 완료.",
+    "brief": "Meet early IO users for thirty minutes to hear what they want IO to do and where they get stuck.",
+    "briefKo": "초기 IO 사용자를 30분씩 만나 IO로 무엇을 하려는지, 어디서 막히는지 듣습니다.",
+    "kpi": "Interviews done with early IO users across a range of use cases.",
+    "kpiKo": "다양한 사용 사례의 초기 IO 사용자 인터뷰 완료.",
     "gate": "",
     "gateKo": "",
     "url": "/"
@@ -613,8 +613,8 @@ export const planDetails:Record<string,{priority:string;evidence:string;evidence
     "evidenceKo": "",
     "hypothesis": "",
     "hypothesisKo": "",
-    "brief": "Turn Act's Group priorities into one list where every item has an owner, a due date and a definition of done.",
-    "briefKo": "Act의 그룹 우선순위를 오너와 기한, 완료 기준이 붙은 하나의 목록으로 정리합니다.",
+    "brief": "Turn IO's top priorities into one list where every item has an owner, a due date and a definition of done.",
+    "briefKo": "IO의 우선순위를 오너와 기한, 완료 기준이 붙은 하나의 목록으로 정리합니다.",
     "kpi": "Priority list with every item assigned an owner and deadline.",
     "kpiKo": "모든 항목에 오너와 기한이 지정된 우선순위 목록.",
     "gate": "Reviewed with the CEO in week two.",
@@ -645,8 +645,8 @@ export const planDetails:Record<string,{priority:string;evidence:string;evidence
     "briefKo": "에이전트 중심 커뮤니케이션 앱의 다음 시장을 공개 데이터로 추정하고 수요와 진입 비용 순으로 줄 세웁니다.",
     "kpi": "Three markets sized and ranked with a source for every figure.",
     "kpiKo": "근거를 붙여 세 개 시장 규모 추정 및 순위화.",
-    "gate": "Reviewed in the monthly business review.",
-    "gateKo": "월간 사업 리뷰에서 검토.",
+    "gate": "Reviewed in the monthly growth review.",
+    "gateKo": "월간 성장 리뷰에서 검토.",
     "url": "/market-research/opportunities"
   },
   "video-demo": {
@@ -655,8 +655,8 @@ export const planDetails:Record<string,{priority:string;evidence:string;evidence
     "evidenceKo": "",
     "hypothesis": "",
     "hypothesisKo": "",
-    "brief": "Cut a 60-second demo that shows how the Act app turns everyday conversations into organised tasks with minimal prompting.",
-    "briefKo": "일상 대화가 최소한의 프롬프트로 정리되는 Act 앱 경험을 60초 데모로 담습니다.",
+    "brief": "Cut a 60-second demo that shows how the IO app turns everyday conversations into organised tasks with minimal prompting.",
+    "briefKo": "일상 대화가 최소한의 프롬프트로 정리되는 IO 앱 경험을 60초 데모로 담습니다.",
     "kpi": "Demo published on the site and social profiles with play and completion measured.",
     "kpiKo": "사이트·소셜 게시 및 재생·완주 측정.",
     "gate": "",
@@ -795,8 +795,8 @@ export const planDetails:Record<string,{priority:string;evidence:string;evidence
     "evidenceKo": "",
     "hypothesis": "",
     "hypothesisKo": "",
-    "brief": "Once a month compare actual performance against each business plan, record decisions and assign follow-up actions to owners.",
-    "briefKo": "한 달에 한 번 사업별 계획 대비 실적을 비교하고 결정과 후속 조치를 기록합니다.",
+    "brief": "Once a month compare IO's actual growth numbers against the plan, record decisions and assign follow-up actions to owners.",
+    "briefKo": "한 달에 한 번 IO의 계획 대비 실제 성장 수치를 비교하고 결정과 후속 조치를 기록합니다.",
     "kpi": "Monthly review held three times in the quarter, each with dated action items.",
     "kpiKo": "분기 중 월간 리뷰 3회 진행 및 기한 있는 후속 과제 기록.",
     "gate": "",
@@ -837,8 +837,8 @@ export const planDetails:Record<string,{priority:string;evidence:string;evidence
     "evidenceKo": "",
     "hypothesis": "",
     "hypothesisKo": "",
-    "brief": "Build one group dashboard on the agreed baseline so owners and the CEO office look at the same numbers every week.",
-    "briefKo": "합의한 기준선으로 그룹 대시보드 하나를 만들어 오너와 CEO 오피스가 같은 숫자를 보게 합니다.",
+    "brief": "Build one IO dashboard on the agreed baseline so owners and the CEO office look at the same numbers every week.",
+    "briefKo": "합의한 기준선으로 IO 대시보드 하나를 만들어 오너와 CEO 오피스가 같은 숫자를 보게 합니다.",
     "kpi": "Dashboard live with every baseline metric refreshed weekly.",
     "kpiKo": "기준 지표 전부를 주간 갱신하는 대시보드 가동.",
     "gate": "",

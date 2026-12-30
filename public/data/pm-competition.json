@@ -11,7 +11,7 @@
     "columns": [
       {
         "id": "act",
-        "name": "Act",
+        "name": "IO",
         "own": true
       },
       {

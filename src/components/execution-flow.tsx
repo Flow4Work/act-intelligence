@@ -8,7 +8,7 @@ import {Choice} from './ui';
 import {roleChannels} from '@/lib/role-channel-links';
 import {workflowForTask} from '@/lib/role-agent-model';
 import './execution-flow.css';
-export const serviceNames:Record<string,string>={product:'Act',brand:'Act',chatgpt:'ChatGPT',instagram:'Instagram',gmail:'Gmail',claude:'Claude',youtube:'YouTube',tiktok:'TikTok',analytics:'PostHog (measurement plan)',googleads:'Google Ads',slack:'Slack',docs:'Written documents',reddit:'Reddit',discord:'Discord',x:'X',twitch:'Twitch',steam:'Steam',itchio:'itch.io',github:'GitHub',producthunt:'Product Hunt',threads:'Threads',roblox:'Roblox',unity:'Unity',bluesky:'Bluesky'};
+export const serviceNames:Record<string,string>={product:'IO',brand:'Act',chatgpt:'ChatGPT',instagram:'Instagram',gmail:'Gmail',claude:'Claude',youtube:'YouTube',tiktok:'TikTok',analytics:'PostHog (measurement plan)',googleads:'Google Ads',slack:'Slack',docs:'Written documents',reddit:'Reddit',discord:'Discord',x:'X',twitch:'Twitch',steam:'Steam',itchio:'itch.io',github:'GitHub',producthunt:'Product Hunt',threads:'Threads',roblox:'Roblox',unity:'Unity',bluesky:'Bluesky'};
 Object.assign(serviceNames,Object.fromEntries(Object.entries(roleChannels).map(([key,tool])=>[key,key==='analytics'?'PostHog (measurement plan)':tool.name])));
 const channelKeys=Object.keys(serviceNames);
 const svgMarks=new Set(['docs','reddit','discord','x','twitch','steam','itchio','github','producthunt','threads','roblox','unity','bluesky']);

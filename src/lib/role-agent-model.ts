@@ -9,8 +9,8 @@ export const workflows: Workflow[] = [
       "주간 운영 리듬"
     ],
     "steps": [
-      "Each Monday pull the group dashboard, list open priorities with owners and blockers, agree the week's top three moves and send a written follow-up to owners.",
-      "매주 월요일 그룹 대시보드를 열어 오너와 막힌 지점을 목록으로 정리하고, 이번 주 최우선 과제 세 가지를 정한 뒤 오너에게 서면 후속 노트를 보냅니다."
+      "Each Monday pull the IO dashboard, list open priorities with owners and blockers, agree the week's top three moves and send a written follow-up to owners.",
+      "매주 월요일 IO 대시보드를 열어 오너와 막힌 지점을 목록으로 정리하고, 이번 주 최우선 과제 세 가지를 정한 뒤 오너에게 서면 후속 노트를 보냅니다."
     ],
     "measurement": [
       "Weekly reviews held and share of logged decisions closed on time.",
@@ -25,16 +25,16 @@ export const workflows: Workflow[] = [
   {
     "id": "business-review",
     "name": [
-      "Monthly business review",
-      "월간 사업 리뷰"
+      "Monthly growth review",
+      "월간 성장 리뷰"
     ],
     "steps": [
-      "Each month compare plan versus actuals per business, talk to owners about the gaps and write decisions with owners and dates.",
-      "매달 사업별 계획과 실적을 비교하고, 격차에 대해 오너와 이야기한 뒤 오너와 기한이 붙은 결정을 기록합니다."
+      "Each month compare IO's growth numbers against the plan, talk to owners about the gaps and write decisions with owners and dates.",
+      "매달 IO의 계획과 성장 수치를 비교하고, 격차에 대해 오너와 이야기한 뒤 오너와 기한이 붙은 결정을 기록합니다."
     ],
     "measurement": [
-      "Businesses reviewed on schedule and action items closed before the next review.",
-      "예정대로 검토한 사업 수와 다음 리뷰 전 종결된 후속 과제 수."
+      "Reviews held on schedule and action items closed before the next review.",
+      "예정대로 진행한 리뷰 수와 다음 리뷰 전 종결된 후속 과제 수."
     ],
     "channels": [
       "analytics",

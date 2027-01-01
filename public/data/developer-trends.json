@@ -1,85 +1,84 @@
 {
-  "collectedAt": "2026-12-29",
+  "collectedAt": "2027-01-01",
   "source": "Google Trends",
-  "sourceUrl": "https://trends.google.com/trends/explore",
+  "sourceUrl": "https://trends.google.com/trends/explore?date=2026-11-01%202026-12-30&q=meta%20muse%2Cclaude%20duet%2Cchatgpt%20dot%2Cai%20calls%2Cmuse%20ai%20whatsapp&hl=en-US",
   "geo": "Worldwide",
+  "title": {
+    "en": "Newly Emerging Proactive Agent Demand",
+    "ko": "새로 떠오르는 능동형 에이전트 수요"
+  },
   "window": {
     "last": [
-      "2026-11-27",
-      "2026-12-26"
+      "2026-12-01",
+      "2026-12-30"
     ],
     "prev": [
-      "2026-10-28",
-      "2026-11-26"
+      "2026-11-01",
+      "2026-11-30"
     ]
   },
-  "metric": "Google Trends search interest index (five queries compared, 60-day peak = 100), 30-day average",
-  "metricKo": "구글 트렌드 검색 관심도 지수(5개 키워드 비교, 최근 60일 최고치=100), 30일 평균",
-  "tested": 195,
-  "note": "Google Trends search interest, five queries on one scale, average of the last 30 days (Nov 27 - Dec 26, 2026) vs the previous 30 days (Oct 28 - Nov 26, 2026). Act builds proactive AI-native applications and its first app is an agent-first mobile communication app, plus an AI Phone line. 195 English queries were measured around what buyers of agentic assistants search: AI call agents, AI sales and reception agents, AI agents for work and business, agentic inbox / scheduling / email assistants, AI phone terms and AI to-do terms. Holiday-window head terms were flat or down (ai assistant app -8%, ai personal assistant +0.3%, ai receptionist -23%, ai email assistant -33%, agentic workflow -26%, ai phone assistant -1%), and low-volume terms that were zero for all of October and early November were dropped as artifacts. The five shown are the clean month-over-month risers from one joint run: ai agents for small business +313.5%, ai call agent +208.7%, ai agents for work +161.7%, ai agent for business +148.5%, ai sales agent +123.9%.",
-  "title": {
-    "en": "Newly Emerging AI Agent Demand",
-    "ko": "새로 떠오르는 AI 에이전트 수요"
-  },
+  "metric": "Google Trends search interest index (5 queries on one scale, peak = 100), 30-day daily average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(5개 키워드 한 척도, 최고치=100), 30일 일 평균",
+  "note": "One 5-keyword Google Trends comparison (2026-11-01 to 2026-12-30, worldwide, English, US English locale). Daily average of 2026-12-01 to 2026-12-30 vs 2026-11-01 to 2026-11-30. Researched Act first (act.info: proactive AI-native apps; io is an AI messaging assistant on iMessage and WhatsApp, plus an AI Phone line; posting: Chief of Staff) and swept rising related queries in the proactive-assistant space. December brought the three proactive consumer assistants to the same lane - Meta Muse (with Muse on WhatsApp), Anthropic Claude Duet (out of preview Dec 10) and OpenAI ChatGPT dots (rolled out to Plus Dec 2) - while AI calls kept climbing. Generic AI agent head terms (ai agent, ai assistant) were flat or down and were dropped.",
   "fields": [
     {
       "id": "field-1",
-      "query": "ai call agent",
-      "en": "AI call agent",
-      "ko": "AI 콜 에이전트",
-      "shortEn": "AI call agent",
-      "shortKo": "AI 콜 에이전트",
-      "prev": 11.93,
-      "last": 36.83,
-      "growth": 208.7,
+      "query": "muse ai whatsapp",
+      "en": "Muse on WhatsApp",
+      "ko": "WhatsApp의 Muse",
+      "shortEn": "Muse on WhatsApp",
+      "shortKo": "WhatsApp Muse",
+      "prev": 0.33,
+      "last": 1.6,
+      "growth": 384.8,
       "breakout": false
     },
     {
       "id": "field-2",
-      "query": "ai sales agent",
-      "en": "AI sales agent",
-      "ko": "AI 세일즈 에이전트",
-      "shortEn": "AI sales agent",
-      "shortKo": "AI 세일즈 에이전트",
-      "prev": 19.1,
-      "last": 42.77,
-      "growth": 123.9,
+      "query": "chatgpt dot",
+      "en": "ChatGPT dot",
+      "ko": "ChatGPT 닷(dot)",
+      "shortEn": "ChatGPT dot",
+      "shortKo": "ChatGPT 닷",
+      "prev": 1.93,
+      "last": 6.57,
+      "growth": 240.4,
       "breakout": false
     },
     {
       "id": "field-3",
-      "query": "ai agents for work",
-      "en": "AI agents for work",
-      "ko": "업무용 AI 에이전트",
-      "shortEn": "Work AI agents",
-      "shortKo": "업무 AI 에이전트",
-      "prev": 23.93,
-      "last": 62.63,
-      "growth": 161.7,
+      "query": "claude duet",
+      "en": "Claude Duet",
+      "ko": "Claude 듀엣",
+      "shortEn": "Claude Duet",
+      "shortKo": "Claude 듀엣",
+      "prev": 7.2,
+      "last": 22.3,
+      "growth": 209.7,
       "breakout": false
     },
     {
       "id": "field-4",
-      "query": "ai agent for business",
-      "en": "AI agent for business",
-      "ko": "비즈니스 AI 에이전트",
-      "shortEn": "Business AI agent",
-      "shortKo": "비즈니스 AI 에이전트",
-      "prev": 16.57,
-      "last": 41.17,
-      "growth": 148.5,
+      "query": "meta muse",
+      "en": "Meta Muse",
+      "ko": "Meta 뮤즈",
+      "shortEn": "Meta Muse",
+      "shortKo": "Meta 뮤즈",
+      "prev": 10.4,
+      "last": 29.47,
+      "growth": 183.4,
       "breakout": false
     },
     {
       "id": "field-5",
-      "query": "ai agents for small business",
-      "en": "AI agents for small business",
-      "ko": "중소기업 AI 에이전트",
-      "shortEn": "SMB AI agents",
-      "shortKo": "중소기업 AI 에이전트",
-      "prev": 12.43,
-      "last": 51.4,
-      "growth": 313.5,
+      "query": "ai calls",
+      "en": "AI calls",
+      "ko": "AI 통화",
+      "shortEn": "AI calls",
+      "shortKo": "AI 통화",
+      "prev": 4.2,
+      "last": 7.23,
+      "growth": 72.1,
       "breakout": false
     }
   ]
